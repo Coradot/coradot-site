@@ -52,3 +52,7 @@ a.card{display:block;text-decoration:none;color:#1F2A24}
 .sec:not(.alt) a.card{background:#fff}
 a.card:hover b{color:#1E7A52}
 @media(max-width:640px){.article h1{font-size:31px}.article h2{font-size:23px}.helps{padding:4px 18px 18px}}
+
+summary{min-height:44px;display:flex;align-items:center}
+footer a{display:inline-block;padding:10px 0}
+@media(max-width:640px){.menu a{padding:12px 12px}.menu{gap:2px}.nav{padding:14px 0}}

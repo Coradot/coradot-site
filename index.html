@@ -52,14 +52,17 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://coradot.com/#organization","name":"Coradot","legalName":"Coradot Technologies, Inc.","url":"https://coradot.com/","logo":"https://coradot.com/logo.png","email":"hello@coradot.com","address":{"@type":"PostalAddress","streetAddress":"8 The Green, Ste R","addressLocality":"Dover","addressRegion":"DE","postalCode":"19901","addressCountry":"US"},"sameAs":["https://www.linkedin.com/company/coradot"]},{"@type":"WebSite","@id":"https://coradot.com/#website","name":"Coradot","url":"https://coradot.com/","publisher":{"@id":"https://coradot.com/#organization"}},{"@type":"SoftwareApplication","name":"Coradot","applicationCategory":"BusinessApplication","operatingSystem":"Web","description":"Transaction management for real estate brokerages: approved forms, e-signatures, deadlines and broker review from signed agreement to close.","publisher":{"@id":"https://coradot.com/#organization"},"offers":{"@type":"Offer","price":"799","priceCurrency":"USD","description":"Essential plan platform base per month; agent seats and completed Streams billed separately","url":"https://coradot.com/pricing.html"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is Coradot a CRM or an e-signature tool?","acceptedAnswer":{"@type":"Answer","text":"Neither alone. Coradot runs the full transaction, from the signed agreement to closing, with e-signatures built in."}},{"@type":"Question","name":"Can agents change our forms?","acceptedAnswer":{"@type":"Answer","text":"No. Brokers and form owners control which forms and which versions are available."}},{"@type":"Question","name":"What does the broker control?","acceptedAnswer":{"@type":"Answer","text":"Which forms and versions agents can use, who reviews what, and when a file can move. The control starts when a Stream opens: a purchase Stream opens only from a buyer representation agreement the broker has approved."}},{"@type":"Question","name":"How is Coradot priced?","acceptedAnswer":{"@type":"Answer","text":"Billing is to the brokerage: a monthly platform base set by the size of the brokerage, $49 per agent seat and $49 per completed Stream. Agents are never billed. See the pricing page for the plans."}},{"@type":"Question","name":"How does onboarding work?","acceptedAnswer":{"@type":"Answer","text":"We set up your brokerage, approved forms, roles and review points, then add your agents."}}]}]}</script>
 </head>
 <body>
-<div class="wrap">
+<header><div class="wrap">
   <nav class="nav"><a class="logo" href="/">Coradot</a><div class="menu"><a href="/" class="on">Home</a><a href="/product.html">Product</a><a href="/pricing.html">Pricing</a><a href="/about.html">About</a><a href="/contact.html">Contact</a><a href="https://app.coradot.com/signin">Sign in</a><a class="cta" href="/#demo">Request a demo</a></div></nav>
-</div>
-<section class="sec"><div class="wrap">
-  <h1>Every transaction, supervised start to finish.</h1>
+</div></header>
+<main>
+<section class="sec"><div class="wrap" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:32px;align-items:center">
+  <div><h1>Every transaction, supervised start to finish.</h1>
   <p class="lede">Approved forms, signatures, deadlines and broker oversight in one governed workspace. Cora works from your brokerage's own forms and policies, and flags what she can't verify.</p>
   <p class="lede" style="margin-top:-8px"><b>A Stream</b> is one transaction file, from signed agreement to close, with every form, deadline and approval in one place.</p>
   <a class="btn" href="#demo">Request a demo</a> &nbsp; <a href="/product.html">See how it works</a>
+  </div>
+  <img src="/stream-workspace.jpg" width="800" height="506" alt="A Coradot Stream: the purchase workspace with its privacy boundary, progress from intake to closed, and its list of obligations" style="width:100%;height:auto;border-radius:14px;border:1px solid #C6D2C8;box-shadow:0 10px 30px rgba(31,42,36,.12)" loading="eager">
 </div></section>
 <section class="sec alt"><div class="wrap">
   <h2>Transaction information lives in too many places.</h2>
@@ -114,15 +117,11 @@
   <p class="lede">30 minutes. A listing and a purchase in your market, the broker view and onboarding.</p>
 <div style="width: 100%; max-width: 760px; text-align: left; background: #FFFFFF; border-radius: 24px; padding: 36px">
 <div id="cd-form-wrap">
-<form id="cd-demo-form" novalidate style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px">
-<div style="display: flex; flex-direction: column; gap: 6px"><label for="cd-first" style="font-size: 14px; font-weight: 600">First name</label><input id="cd-first" name="first" required autocomplete="given-name" style="border: 1px solid #C6D2C8; border-radius: 8px; padding: 12px 14px; min-height: 46px; font-size: 16px; background: #FFFFFF; color: #1F2A24"></div>
-<div style="display: flex; flex-direction: column; gap: 6px"><label for="cd-last" style="font-size: 14px; font-weight: 600">Last name</label><input id="cd-last" name="last" required autocomplete="family-name" style="border: 1px solid #C6D2C8; border-radius: 8px; padding: 12px 14px; min-height: 46px; font-size: 16px; background: #FFFFFF; color: #1F2A24"></div>
+<form id="cd-demo-form" novalidate style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px">
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="cd-first" style="font-size: 14px; font-weight: 600">Your name</label><input id="cd-first" name="first" required autocomplete="name" style="border: 1px solid #C6D2C8; border-radius: 8px; padding: 12px 14px; min-height: 46px; font-size: 16px; background: #FFFFFF; color: #1F2A24"></div>
 <div style="display: flex; flex-direction: column; gap: 6px"><label for="cd-email" style="font-size: 14px; font-weight: 600">Work email</label><input id="cd-email" name="email" type="email" required autocomplete="email" style="border: 1px solid #C6D2C8; border-radius: 8px; padding: 12px 14px; min-height: 46px; font-size: 16px; background: #FFFFFF; color: #1F2A24"></div>
 <div style="display: flex; flex-direction: column; gap: 6px"><label for="cd-company" style="font-size: 14px; font-weight: 600">Brokerage or organization</label><input id="cd-company" name="company" required autocomplete="organization" style="border: 1px solid #C6D2C8; border-radius: 8px; padding: 12px 14px; min-height: 46px; font-size: 16px; background: #FFFFFF; color: #1F2A24"></div>
-<div style="display: flex; flex-direction: column; gap: 6px"><label for="cd-role" style="font-size: 14px; font-weight: 600">Your role</label><select id="cd-role" name="role" required style="border: 1px solid #C6D2C8; border-radius: 8px; padding: 12px 14px; min-height: 46px; font-size: 16px; background: #FFFFFF; color: #1F2A24"><option value="">Choose one</option><option>Broker / owner</option><option>Managing broker</option><option>Operations or compliance</option><option>Agent or team lead</option><option>Transaction coordinator</option><option>MLS, association or form owner</option></select></div>
 <div style="display: flex; flex-direction: column; gap: 6px"><label for="cd-size" style="font-size: 14px; font-weight: 600">Number of agents</label><select id="cd-size" name="size" style="border: 1px solid #C6D2C8; border-radius: 8px; padding: 12px 14px; min-height: 46px; font-size: 16px; background: #FFFFFF; color: #1F2A24"><option value="">Choose one</option><option>1–10</option><option>11–50</option><option>51–200</option><option>201–1,000</option><option>1,000+</option></select></div>
-<div style="display: flex; flex-direction: column; gap: 6px; grid-column: 1 / -1"><label for="cd-state" style="font-size: 14px; font-weight: 600">Primary market</label><input id="cd-state" name="market" placeholder="e.g. Montgomery County, MD" style="border: 1px solid #C6D2C8; border-radius: 8px; padding: 12px 14px; min-height: 46px; font-size: 16px; background: #FFFFFF; color: #1F2A24"></div>
-<div style="display: flex; flex-direction: column; gap: 6px; grid-column: 1 / -1"><label for="cd-msg" style="font-size: 14px; font-weight: 600">Anything we should know? <span style="font-weight: 400; color: #566259">(optional)</span></label><textarea id="cd-msg" name="message" rows="3" style="border: 1px solid #C6D2C8; border-radius: 8px; padding: 12px 14px; font-size: 16px; resize: vertical; background: #FFFFFF; color: #1F2A24"></textarea></div>
 <div style="grid-column: 1 / -1; display: flex; flex-direction: column; gap: 12px">
 <button type="submit" style="background: #1F2A24; color: #FFFFFF; border: none; border-radius: 10px; padding: 16px 24px; min-height: 52px; font-size: 17px; font-weight: 700; cursor: pointer; font-family: inherit">Request my demo</button>
 <p style="font-size: 13px; line-height: 1.5; color: #566259; margin: 0">We'll use these details only to schedule your demo and will never sell them. To have it deleted, email <a href="mailto:hello@coradot.com">hello@coradot.com</a>.</p>
@@ -141,6 +140,7 @@
 </div>
 </div>
 </div></section>
+</main>
 <footer><div class="wrap"><div class="row">
   <span>&copy; 2026 Coradot Technologies, Inc. &middot; 8 The Green, Ste R, Dover, DE 19901</span>
   <span style="display:flex;gap:20px;flex-wrap:wrap"><a href="/guides.html">Guides</a><a href="https://app.coradot.com/legal#privacy">Privacy</a><a href="https://app.coradot.com/legal#terms">Terms</a><a href="https://www.linkedin.com/company/coradot">LinkedIn</a><a href="mailto:hello@coradot.com">hello@coradot.com</a></span>
@@ -154,8 +154,8 @@
   var errEl = document.getElementById('cd-error');
   form.addEventListener('submit', function (e) {
     e.preventDefault();
-    var bad = null, MSG = { first: 'Enter your first name.', last: 'Enter your last name.', email: 'Enter a work email like name@brokerage.com.', company: 'Enter your brokerage or organization.', role: 'Choose your role.' };
-    ['first', 'last', 'email', 'company', 'role'].forEach(function (n) {
+    var bad = null, MSG = { first: 'Enter your name.', email: 'Enter a work email like name@brokerage.com.', company: 'Enter your brokerage or organization.' };
+    ['first', 'email', 'company'].forEach(function (n) {
       var el = form.elements[n], v = (el.value || '').trim(), ok = n === 'email' ? /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v) : !!v;
       var m = document.getElementById('cd-err-' + n);
       if (!m) { m = document.createElement('div'); m.id = 'cd-err-' + n; m.setAttribute('aria-live', 'polite'); m.style.cssText = 'color:#B42318;font-size:13px;line-height:1.4'; el.parentNode.appendChild(m); el.setAttribute('aria-describedby', m.id); }

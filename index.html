@@ -1,186 +1,1174 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<!-- Google Analytics 4 (G-LFZK9JT8XX): off for Global Privacy Control / Do Not Track; ads and Google signals off;
-     page address sent without its query string except utm_ campaign tags -->
-<script>
-(function () {
-  var n = navigator;
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  if (n.globalPrivacyControl === true || n.doNotTrack === '1' || window.doNotTrack === '1') return;
-  window.gtag = gtag;
-  gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'granted' });
-  var keep = new URLSearchParams();
-  try { new URLSearchParams(location.search).forEach(function (v, k) { if (/^utm_[a-z]+$/.test(k)) keep.set(k, v); }); } catch (e) {}
-  var q = keep.toString();
-  gtag('js', new Date());
-  gtag('config', 'G-LFZK9JT8XX', { page_location: location.origin + location.pathname + (q ? '?' + q : ''), allow_google_signals: false, allow_ad_personalization_signals: false });
-  var s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=G-LFZK9JT8XX';
-  document.head.appendChild(s);
-  document.addEventListener('click', function (e) {
-    var a = e.target.closest && e.target.closest('a[href]'); if (!a) return;
-    var h = a.getAttribute('href') || '';
-    if (/app\.coradot\.com\/signin/.test(h)) gtag('event', 'login_click');
-    else if (/^mailto:/.test(h)) gtag('event', 'contact_click', { method: 'email' });
-  });
-})();
-</script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Coradot — Every transaction, supervised start to finish.</title>
+  <meta name="description" content="Approved forms, signatures, deadlines and broker oversight in one governed workspace for real estate brokerages, agents, and form owners." />
+  <link rel="canonical" href="https://coradot.com/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Coradot: Real Estate Transaction Management for Brokerages</title>
-<meta name="description" content="Approved forms, e-signatures, deadlines and broker review in one workspace, from signed agreement to closing. Request a 30-minute demo.">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M25 8.5A11 11 0 1 0 25 23.5' fill='none' stroke='%231F2A24' stroke-width='2.6' stroke-linecap='round'/%3E%3Ccircle cx='25' cy='8.5' r='2.6' fill='%231E7A52'/%3E%3Ccircle cx='16' cy='16' r='2.6' fill='%231E7A52'/%3E%3Ccircle cx='25' cy='23.5' r='2.6' fill='%231F2A24'/%3E%3C/svg%3E">
-<link rel="canonical" href="https://coradot.com/">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Coradot">
-<meta property="og:title" content="Coradot: Real Estate Transaction Management for Brokerages">
-<meta property="og:description" content="Approved forms, e-signatures, deadlines and broker review in one workspace, from signed agreement to closing. Request a 30-minute demo.">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Coradot: Real Estate Transaction Management for Brokerages">
-<meta name="twitter:description" content="Approved forms, e-signatures, deadlines and broker review in one workspace, from signed agreement to closing. Request a 30-minute demo.">
-<meta property="og:url" content="https://coradot.com/">
-<meta property="og:image" content="https://coradot.com/og-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Coradot: transaction management for brokerages">
-<meta name="twitter:image" content="https://coradot.com/og-image.png">
-<link rel="icon" href="/favicon.ico" sizes="48x48">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="stylesheet" href="/styles.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://coradot.com/#organization","name":"Coradot","legalName":"Coradot Technologies, Inc.","url":"https://coradot.com/","logo":"https://coradot.com/logo.png","email":"hello@coradot.com","address":{"@type":"PostalAddress","streetAddress":"8 The Green, Ste R","addressLocality":"Dover","addressRegion":"DE","postalCode":"19901","addressCountry":"US"},"sameAs":["https://www.linkedin.com/company/coradot"]},{"@type":"WebSite","@id":"https://coradot.com/#website","name":"Coradot","url":"https://coradot.com/","publisher":{"@id":"https://coradot.com/#organization"}},{"@type":"SoftwareApplication","name":"Coradot","applicationCategory":"BusinessApplication","operatingSystem":"Web","description":"Transaction management for real estate brokerages: approved forms, e-signatures, deadlines and broker review from signed agreement to close.","publisher":{"@id":"https://coradot.com/#organization"},"offers":{"@type":"Offer","price":"799","priceCurrency":"USD","description":"Essential plan platform base per month; agent seats and completed Streams billed separately","url":"https://coradot.com/pricing.html"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is Coradot a CRM or an e-signature tool?","acceptedAnswer":{"@type":"Answer","text":"Neither alone. Coradot runs the full transaction, from the signed agreement to closing, with e-signatures built in."}},{"@type":"Question","name":"Can agents change our forms?","acceptedAnswer":{"@type":"Answer","text":"No. Brokers and form owners control which forms and which versions are available."}},{"@type":"Question","name":"What does the broker control?","acceptedAnswer":{"@type":"Answer","text":"Which forms and versions agents can use, who reviews what, and when a file can move. The control starts when a Stream opens: a purchase Stream opens only from a buyer representation agreement the broker has approved."}},{"@type":"Question","name":"How is Coradot priced?","acceptedAnswer":{"@type":"Answer","text":"Billing is to the brokerage: a monthly platform base set by the size of the brokerage, $49 per agent seat and $49 per completed Stream. Agents are never billed. See the pricing page for the plans."}},{"@type":"Question","name":"How does onboarding work?","acceptedAnswer":{"@type":"Answer","text":"We set up your brokerage, approved forms, roles and review points, then add your agents."}}]}]}</script>
+  <!-- Google Analytics (G-LFZK9JT8XX) with Global Privacy Control (GPC) respect -->
+  <script>
+    (function () {
+      var gpc = navigator.globalPrivacyControl === true || navigator.globalPrivacyControl === "1";
+      window.coradotTrack = function (eventName, params) {
+        if (gpc || typeof window.gtag !== "function") return;
+        window.gtag("event", eventName, params || {});
+      };
+      if (!gpc) {
+        var s = document.createElement("script");
+        s.async = true;
+        s.src = "https://www.googletagmanager.com/gtag/js?id=G-LFZK9JT8XX";
+        document.head.appendChild(s);
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function () { window.dataLayer.push(arguments); };
+        window.gtag("js", new Date());
+        window.gtag("config", "G-LFZK9JT8XX", { anonymize_ip: true });
+      }
+    })();
+  </script>
+
+  <style>
+    :root {
+      --bg-page: #F5F4EF;
+      --bg-alt: #EAE8DF;
+      --bg-card: #FFFFFF;
+      --bg-dark: #161B18;
+      --text-primary: #181A18;
+      --text-secondary: #535854;
+      --text-muted: #767C77;
+      --green-primary: #1B5E43;
+      --green-hover: #144732;
+      --green-tint: #E7F0EC;
+      --border-subtle: #DEDCD3;
+      --border-strong: #C9C6BA;
+      --amber-bg: #FEF5E7;
+      --amber-text: #8A5300;
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 16px;
+      --radius-pill: 999px;
+      --shadow-card: 0 2px 10px rgba(24, 26, 24, 0.04);
+      --shadow-elevated: 0 12px 32px rgba(24, 26, 24, 0.08);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; cursor: pointer; }
+
+    .container {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Navigation */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(245, 244, 239, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 72px;
+      gap: 16px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 20px;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+    }
+    .brand-mark {
+      width: 28px;
+      height: 28px;
+      border-radius: 7px;
+      background: var(--green-primary);
+      display: grid;
+      place-items: center;
+      color: #fff;
+      font-size: 14px;
+      font-weight: 700;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .nav-link {
+      padding: 8px 14px;
+      border-radius: var(--radius-pill);
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--text-secondary);
+      transition: background 0.15s, color 0.15s;
+    }
+    .nav-link:hover, .nav-link.active {
+      background: var(--bg-alt);
+      color: var(--text-primary);
+    }
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 10px 18px;
+      border-radius: var(--radius-pill);
+      font-size: 14px;
+      font-weight: 600;
+      border: 1px solid transparent;
+      transition: all 0.15s ease;
+    }
+    .btn-primary {
+      background: var(--green-primary);
+      color: #FFFFFF;
+    }
+    .btn-primary:hover {
+      background: var(--green-hover);
+    }
+    .btn-dark {
+      background: var(--text-primary);
+      color: #FFFFFF;
+    }
+    .btn-dark:hover {
+      background: #2C302C;
+    }
+    .btn-outline {
+      background: var(--bg-card);
+      border-color: var(--border-strong);
+      color: var(--text-primary);
+    }
+    .btn-outline:hover {
+      background: var(--bg-alt);
+    }
+    .btn-ghost {
+      background: transparent;
+      color: var(--text-secondary);
+      padding: 8px 12px;
+    }
+    .btn-ghost:hover {
+      color: var(--text-primary);
+    }
+
+    /* Views */
+    .view { display: none; }
+    .view.active { display: block; }
+
+    /* Sections */
+    section { padding: 72px 0; }
+    section.alt { background: var(--bg-alt); }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--green-primary);
+      background: var(--green-tint);
+      padding: 5px 12px;
+      border-radius: var(--radius-pill);
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-size: clamp(34px, 4.5vw, 52px);
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+    h2 {
+      font-size: clamp(26px, 3vw, 36px);
+      line-height: 1.15;
+      letter-spacing: -0.025em;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+    h3 {
+      font-size: 18px;
+      line-height: 1.3;
+      letter-spacing: -0.015em;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+    .lead {
+      font-size: 17px;
+      color: var(--text-secondary);
+      max-width: 640px;
+      margin-bottom: 28px;
+    }
+
+    /* Hero */
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 48px;
+      align-items: center;
+    }
+    .hero-subcopy {
+      font-size: 15px;
+      color: var(--text-secondary);
+      background: var(--bg-alt);
+      border-left: 3px solid var(--green-primary);
+      padding: 12px 16px;
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      margin-bottom: 28px;
+    }
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+    }
+    .link-underline {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--green-primary);
+      border-bottom: 1px solid var(--green-primary);
+      padding-bottom: 2px;
+    }
+
+    /* Interactive Stream Workspace Preview Card */
+    .stream-preview {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-elevated);
+      overflow: hidden;
+    }
+    .stream-topbar {
+      background: var(--bg-dark);
+      color: #fff;
+      padding: 14px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 13px;
+    }
+    .stream-badge {
+      background: rgba(27, 94, 67, 0.35);
+      border: 1px solid #2E8B63;
+      color: #A7F3D0;
+      padding: 3px 10px;
+      border-radius: var(--radius-pill);
+      font-size: 11px;
+      font-weight: 600;
+    }
+    .stream-body { padding: 20px; }
+    .stream-tabs {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 16px;
+      border-bottom: 1px solid var(--border-subtle);
+      padding-bottom: 12px;
+    }
+    .stream-tab {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-page);
+      color: var(--text-secondary);
+    }
+    .stream-tab.active {
+      background: var(--green-primary);
+      color: #fff;
+      border-color: var(--green-primary);
+    }
+    .stream-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 11px 12px;
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-sm);
+      margin-bottom: 8px;
+      font-size: 13px;
+      background: #FCFBF9;
+    }
+    .pill-ok {
+      background: var(--green-tint);
+      color: var(--green-primary);
+      font-weight: 600;
+      font-size: 11px;
+      padding: 3px 9px;
+      border-radius: var(--radius-pill);
+    }
+    .pill-flag {
+      background: var(--amber-bg);
+      color: var(--amber-text);
+      font-weight: 600;
+      font-size: 11px;
+      padding: 3px 9px;
+      border-radius: var(--radius-pill);
+    }
+
+    /* Grids & Cards */
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .grid-5 {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 14px;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 22px;
+      box-shadow: var(--shadow-card);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-elevated);
+    }
+    .card p {
+      font-size: 14px;
+      color: var(--text-secondary);
+    }
+    .step-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: var(--green-tint);
+      color: var(--green-primary);
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    /* Jurisdiction pills */
+    .state-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 16px;
+    }
+    .state-pill {
+      background: var(--bg-card);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-pill);
+      padding: 7px 14px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    /* Pricing Table & Calculator */
+    .pricing-table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--bg-card);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid var(--border-subtle);
+      font-size: 14px;
+    }
+    .pricing-table th, .pricing-table td {
+      padding: 14px 16px;
+      text-align: left;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+    .pricing-table th {
+      background: var(--bg-alt);
+      font-weight: 600;
+    }
+    .calc-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      margin-top: 32px;
+    }
+    .calc-controls {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin: 20px 0;
+    }
+    .calc-field label {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+    .calc-field input[type="range"] {
+      width: 100%;
+      accent-color: var(--green-primary);
+    }
+    .calc-result {
+      background: var(--bg-page);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+
+    /* Forms */
+    .form-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      max-width: 620px;
+      box-shadow: var(--shadow-card);
+    }
+    .form-group { margin-bottom: 16px; }
+    .form-group label {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+    .form-group input, .form-group select, .form-group textarea {
+      width: 100%;
+      padding: 11px 14px;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      font-family: inherit;
+      font-size: 14px;
+      background: #FCFBF9;
+    }
+    .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+      outline: 2px solid var(--green-primary);
+      border-color: var(--green-primary);
+    }
+    .status-banner {
+      display: none;
+      margin-top: 14px;
+      padding: 12px 14px;
+      border-radius: var(--radius-sm);
+      font-size: 13px;
+      font-weight: 500;
+    }
+    .status-banner.success {
+      display: block;
+      background: var(--green-tint);
+      color: var(--green-primary);
+      border: 1px solid var(--green-primary);
+    }
+    .status-banner.error {
+      display: block;
+      background: #FDECEC;
+      color: #8E1B1B;
+      border: 1px solid #D97777;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border-subtle);
+      background: var(--bg-alt);
+      padding: 40px 0;
+      font-size: 13px;
+      color: var(--text-secondary);
+    }
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+
+    @media (max-width: 960px) {
+      .hero-grid, .grid-4, .grid-3, .grid-5, .grid-2, .calc-controls {
+        grid-template-columns: 1fr;
+      }
+      .nav-links { display: none; }
+    }
+  </style>
 </head>
 <body>
-<header><div class="wrap">
-  <nav class="nav"><a class="logo" href="/">Coradot</a><div class="menu"><a href="/" class="on">Home</a><a href="/product.html">Product</a><a href="/pricing.html">Pricing</a><a href="/about.html">About</a><a href="/contact.html">Contact</a><a href="https://app.coradot.com/signin">Sign in</a><a class="cta" href="/#demo">Request a demo</a></div></nav>
-</div></header>
-<main>
-<section class="sec"><div class="wrap" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:32px;align-items:center">
-  <div><h1>Every transaction, supervised start to finish.</h1>
-  <p class="lede">Approved forms, signatures, deadlines and broker oversight in one governed workspace. Cora works from your brokerage's own forms and policies, and flags what she can't verify.</p>
-  <p class="lede" style="margin-top:-8px"><b>A Stream</b> is one transaction file, from signed agreement to close, with every form, deadline and approval in one place.</p>
-  <a class="btn" href="#demo">Request a demo</a> &nbsp; <a href="/product.html">See how it works</a>
-  </div>
-  <img src="/stream-workspace.jpg" width="800" height="506" alt="A Coradot Stream: the purchase workspace with its privacy boundary, progress from intake to closed, and its list of obligations" style="width:100%;height:auto;border-radius:14px;border:1px solid #C6D2C8;box-shadow:0 10px 30px rgba(31,42,36,.12)" loading="eager">
-</div></section>
-<section class="sec alt"><div class="wrap">
-  <h2>Transaction information lives in too many places.</h2>
-  <div class="grid" style="margin-top:20px">
-    <div class="box"><b>Outdated forms</b><p>Pulled from local folders, not the approved set.</p></div>
-    <div class="box"><b>Late surprises</b><p>Missed signatures and dates surface too late.</p></div>
-    <div class="box"><b>Oversight after the fact</b><p>Brokers see problems once they've formed.</p></div>
-    <div class="box"><b>Status you can't trust</b><p>It lives in inboxes, not the file.</p></div>
-  </div>
-</div></section>
-<section class="sec"><div class="wrap">
-  <h2>Who Coradot is for</h2>
-  <p class="lede" style="margin-bottom:20px">One workspace for the people who run a brokerage's transactions, and for the organizations whose forms they use.</p>
-  <div class="grid">
-    <div class="box"><b>Brokers and brokerages</b><p>Watch every active file, catch problems early and step in before closing. Approval gates, form governance, explained exceptions and license oversight.</p></div>
-    <div class="box"><b>Agents and teams</b><p>A clear path through each listing and purchase: Listing and Purchase Streams, built-in signatures, visible deadlines and a clean handoff to a transaction coordinator.</p></div>
-    <div class="box"><b>MLSs, associations and form owners</b><p>Know which version of your form is in use, everywhere. Version publishing, form provenance and an intact history of every change.</p></div>
-  </div>
-</div></section>
-<section class="sec alt"><div class="wrap">
-  <h2>From signed agreement to closing, in five steps</h2>
-  <div class="grid" style="margin-top:20px">
-    <div class="box"><b>1. Open a Stream</b><p>One Stream per side of the deal, opened from the signed listing or purchase agreement.</p></div>
-    <div class="box"><b>2. Use approved forms</b><p>Only the current versions your brokerage approved, with a checklist that follows the state, transaction type and property type.</p></div>
-    <div class="box"><b>3. Sign in one place</b><p>Signatures are built in and tied to the file, with every signer and the order they signed in recorded.</p></div>
-    <div class="box"><b>4. Broker review</b><p>Approve, flag or hold at the checkpoints that matter, while the deal is moving.</p></div>
-    <div class="box"><b>5. Close with a full record</b><p>Executed documents are locked, every approval and action is attributed, and each file ends with a completion certificate.</p></div>
-  </div>
-  <p style="margin-top:22px"><a href="/product.html">See how a Stream runs</a> &nbsp;&middot;&nbsp; <a href="/pricing.html">See pricing</a></p>
-</div></section>
-<section class="sec"><div class="wrap">
-  <h2>Guides for brokerages</h2>
-  <div class="grid" style="margin-top:20px">
-    <div class="box"><b><a href="/guides/real-estate-transaction-management.html">Real estate transaction management for brokerages</a></b><p>What a brokerage's process should cover, step by step, from signed agreement to a locked file.</p></div>
-    <div class="box"><b><a href="/guides/broker-compliance-file-review-checklist.html">Broker compliance and file review checklist</a></b><p>What to check on every listing and purchase file, from the signed agreement to commission.</p></div>
-    <div class="box"><b><a href="/guides/contract-deadlines-and-contingencies.html">Tracking contract deadlines and contingencies</a></b><p>What starts the clock and a routine that keeps every deadline current.</p></div>
-    <div class="box"><b><a href="/guides/e-signatures-and-document-packages.html">E-signatures and document packages</a></b><p>What to require so every executed file is complete, provable and easy to review.</p></div>
-    <div class="box"><b><a href="/guides/keeping-every-party-aligned-through-closing.html">Keep agents, lenders and title aligned</a></b><p>One directory, shared facts and logged messages, from contract to settlement.</p></div>
-  </div>
-</div></section>
-<section class="sec alt"><div class="wrap">
-  <h2>Questions brokers ask</h2>
-  <details><summary>Is Coradot a CRM or an e-signature tool?</summary><p>Neither alone. Coradot runs the full transaction, from the signed agreement to closing, with e-signatures built in.</p></details>
-  <details><summary>Can agents change our forms?</summary><p>No. Brokers and form owners control which forms and which versions are available.</p></details>
-  <details><summary>What does the broker control?</summary><p>Which forms and versions agents can use, who reviews what, and when a file can move. The control starts when a Stream opens: a purchase Stream opens only from a buyer representation agreement the broker has approved.</p></details>
-  <details><summary>How is Coradot priced?</summary><p>Billing is to the brokerage: a monthly platform base set by the size of the brokerage, $49 per agent seat and $49 per completed Stream. Agents are never billed. See the pricing page for the plans.</p></details>
-  <details><summary>How does onboarding work?</summary><p>We set up your brokerage, approved forms, roles and review points, then add your agents.</p></details>
-</div></section>
-<section class="sec"><div class="wrap">
-  <div class="credit"><h2>Your first 3 completed Streams are on us.</h2><p style="margin:0">Every new brokerage on a Coradot license has the completed-Stream fee waived on its first 3 Streams. <a href="/pricing.html" style="color:#1F2A24">See pricing</a></p></div>
-  <h2 id="demo" style="scroll-margin-top:20px">See Coradot on a real file.</h2>
-  <p class="lede">30 minutes. A listing and a purchase in your market, the broker view and onboarding.</p>
-<div style="width: 100%; max-width: 760px; text-align: left; background: #FFFFFF; border-radius: 24px; padding: 36px">
-<div id="cd-form-wrap">
-<form id="cd-demo-form" novalidate style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px">
-<div style="display: flex; flex-direction: column; gap: 6px"><label for="cd-first" style="font-size: 14px; font-weight: 600">Your name</label><input id="cd-first" name="first" required autocomplete="name" style="border: 1px solid #C6D2C8; border-radius: 8px; padding: 12px 14px; min-height: 46px; font-size: 16px; background: #FFFFFF; color: #1F2A24"></div>
-<div style="display: flex; flex-direction: column; gap: 6px"><label for="cd-email" style="font-size: 14px; font-weight: 600">Work email</label><input id="cd-email" name="email" type="email" required autocomplete="email" style="border: 1px solid #C6D2C8; border-radius: 8px; padding: 12px 14px; min-height: 46px; font-size: 16px; background: #FFFFFF; color: #1F2A24"></div>
-<div style="display: flex; flex-direction: column; gap: 6px"><label for="cd-company" style="font-size: 14px; font-weight: 600">Brokerage or organization</label><input id="cd-company" name="company" required autocomplete="organization" style="border: 1px solid #C6D2C8; border-radius: 8px; padding: 12px 14px; min-height: 46px; font-size: 16px; background: #FFFFFF; color: #1F2A24"></div>
-<div style="display: flex; flex-direction: column; gap: 6px"><label for="cd-size" style="font-size: 14px; font-weight: 600">Number of agents</label><select id="cd-size" name="size" style="border: 1px solid #C6D2C8; border-radius: 8px; padding: 12px 14px; min-height: 46px; font-size: 16px; background: #FFFFFF; color: #1F2A24"><option value="">Choose one</option><option>1–10</option><option>11–50</option><option>51–200</option><option>201–1,000</option><option>1,000+</option></select></div>
-<div style="grid-column: 1 / -1; display: flex; flex-direction: column; gap: 12px">
-<button type="submit" style="background: #1F2A24; color: #FFFFFF; border: none; border-radius: 10px; padding: 16px 24px; min-height: 52px; font-size: 17px; font-weight: 700; cursor: pointer; font-family: inherit">Request my demo</button>
-<p style="font-size: 13px; line-height: 1.5; color: #566259; margin: 0">We'll use these details only to schedule your demo and will never sell them. To have it deleted, email <a href="mailto:hello@coradot.com">hello@coradot.com</a>.</p>
-</div>
-<input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
-<p id="cd-error" role="alert" hidden style="grid-column:1/-1;margin:0;color:#B42318;font-size:14px;line-height:1.5">We couldn't send your request just now. Please try again, or email <a href="mailto:hello@coradot.com">hello@coradot.com</a> and we'll set up your demo.</p>
-</form>
-</div>
-<div id="cd-thanks" hidden>
-<div role="status" style="display: flex; flex-direction: column; align-items: flex-start; gap: 16px; padding: 24px 0">
-<div style="width: 56px; height: 56px; border-radius: 50%; background: #DDEBC8; display: flex; align-items: center; justify-content: center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1E7A52" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></div>
-<h3 style="font-family: 'Bricolage Grotesque', Georgia, serif; font-weight: 500; font-size: 30px; margin: 0">Thanks. We'll be in touch.</h3>
-<p style="font-size: 17px; line-height: 1.6; color: #566259; margin: 0">Someone from our team will email you within one business day to find a time.</p>
-<button type="button" id="cd-reset" style="background: transparent; color: #1E7A52; border: 1px solid #1E7A52; border-radius: 10px; padding: 12px 20px; min-height: 44px; font-size: 15px; font-weight: 600; cursor: pointer; font-family: inherit">Submit another request</button>
-</div>
-</div>
-</div>
-</div></section>
-</main>
-<footer><div class="wrap"><div class="row">
-  <span>&copy; 2026 Coradot Technologies, Inc. &middot; 8 The Green, Ste R, Dover, DE 19901</span>
-  <span style="display:flex;gap:20px;flex-wrap:wrap"><a href="/guides.html">Guides</a><a href="https://app.coradot.com/legal#privacy">Privacy</a><a href="https://app.coradot.com/legal#terms">Terms</a><a href="https://www.linkedin.com/company/coradot">LinkedIn</a><a href="mailto:hello@coradot.com">hello@coradot.com</a></span>
-</div></div></footer>
-<script>
-(function () {
-  var form = document.getElementById('cd-demo-form');
-  var wrap = document.getElementById('cd-form-wrap');
-  var thanks = document.getElementById('cd-thanks');
-  // Demo requests are sent to the Coradot app, which emails hello@coradot.com.
-  var errEl = document.getElementById('cd-error');
-  form.addEventListener('submit', function (e) {
-    e.preventDefault();
-    var bad = null, MSG = { first: 'Enter your name.', email: 'Enter a work email like name@brokerage.com.', company: 'Enter your brokerage or organization.' };
-    ['first', 'email', 'company'].forEach(function (n) {
-      var el = form.elements[n], v = (el.value || '').trim(), ok = n === 'email' ? /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v) : !!v;
-      var m = document.getElementById('cd-err-' + n);
-      if (!m) { m = document.createElement('div'); m.id = 'cd-err-' + n; m.setAttribute('aria-live', 'polite'); m.style.cssText = 'color:#B42318;font-size:13px;line-height:1.4'; el.parentNode.appendChild(m); el.setAttribute('aria-describedby', m.id); }
-      m.textContent = ok ? '' : MSG[n]; el.setAttribute('aria-invalid', ok ? 'false' : 'true'); el.style.borderColor = ok ? '#C6D2C8' : '#B42318';
-      if (!ok && !bad) bad = el;
+
+  <!-- Navigation -->
+  <header>
+    <div class="container nav-inner">
+      <a href="#home" class="brand" data-route="home">
+        <span class="brand-mark">C</span>
+        <span>Coradot</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#home" class="nav-link active" data-route="home">Home</a>
+        <a href="#product" class="nav-link" data-route="product">Product</a>
+        <a href="#pricing" class="nav-link" data-route="pricing">Pricing</a>
+        <a href="#about" class="nav-link" data-route="about">About</a>
+        <a href="#contact" class="nav-link" data-route="contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="https://app.coradot.com/signin" class="btn btn-ghost" onclick="coradotTrack('login_click', { location: 'header' })">Sign in</a>
+        <a href="#demo" class="btn btn-dark" data-route="demo">Request a demo</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- VIEW: HOME -->
+  <main id="view-home" class="view active">
+    <section>
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Agreement-to-Close Brokerage OS</span>
+          <h1>Every transaction, supervised start to finish.</h1>
+          <p class="lead">
+            Approved forms, signatures, deadlines and broker oversight in one governed workspace.
+            Cora works from your brokerage's own forms and policies, and flags what she can't verify.
+          </p>
+          <div class="hero-subcopy">
+            <strong>A Stream</strong> is one transaction file, from signed agreement to close, with every form, deadline and approval in one place.
+          </div>
+          <div class="hero-cta-row">
+            <a href="#demo" class="btn btn-primary" data-route="demo">Request a demo</a>
+            <a href="#how-it-works" class="link-underline">See how it works</a>
+          </div>
+        </div>
+
+        <!-- Interactive Live Stream Preview -->
+        <div class="stream-preview" aria-label="Interactive Stream Workspace Preview">
+          <div class="stream-topbar">
+            <span><strong>Stream #408</strong> · 4140 Parker Rd, Washington, DC</span>
+            <span class="stream-badge">Supervised · Step 4 of 5</span>
+          </div>
+          <div class="stream-body">
+            <div class="stream-tabs">
+              <button class="stream-tab active" type="button" onclick="switchPreviewTab('forms', this)">Approved Forms (4)</button>
+              <button class="stream-tab" type="button" onclick="switchPreviewTab('review', this)">Broker Gate</button>
+              <button class="stream-tab" type="button" onclick="switchPreviewTab('deadlines', this)">Deadlines</button>
+            </div>
+            <div id="preview-content">
+              <div class="stream-row">
+                <span><strong>DC Buyer Representation Agreement</strong> · v2026.2</span>
+                <span class="pill-ok">5-Point Approved</span>
+              </div>
+              <div class="stream-row">
+                <span><strong>GCAAR Regional Sales Contract</strong> · Ratified</span>
+                <span class="pill-ok">Terms Locked</span>
+              </div>
+              <div class="stream-row">
+                <span><strong>Jurisdictional Disclosure Addendum</strong></span>
+                <span class="pill-flag">Flagged: Buyer #2 Role Unsigned</span>
+              </div>
+              <div class="stream-row">
+                <span><strong>Coradot Signature Envelope</strong> · SHA-256 Chain</span>
+                <span class="pill-ok">3 of 3 Signed</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt">
+      <div class="container">
+        <h2>Transaction information lives in too many places.</h2>
+        <p class="lead">When agreements, versions, and approvals sit in separate folders and inboxes, compliance issues surface after the fact.</p>
+        <div class="grid-4">
+          <div class="card">
+            <h3>Outdated forms</h3>
+            <p>Pulled from local folders, not the brokerage's approved set.</p>
+          </div>
+          <div class="card">
+            <h3>Late surprises</h3>
+            <p>Missed signatures and contract dates surface too late.</p>
+          </div>
+          <div class="card">
+            <h3>Oversight after the fact</h3>
+            <p>Brokers see problems once they've formed.</p>
+          </div>
+          <div class="card">
+            <h3>Status you can't trust</h3>
+            <p>It lives in inboxes, not the file.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="who">
+      <div class="container">
+        <h2>Who Coradot is for</h2>
+        <p class="lead">One workspace for the people who run a brokerage's transactions, and for the organizations whose forms they use.</p>
+        <div class="grid-3">
+          <div class="card">
+            <h3>Brokers and brokerages</h3>
+            <p style="margin-bottom: 18px;">Watch every active file, catch problems early and step in before closing. Approval gates, form governance, explained exceptions and licence oversight.</p>
+            <a href="https://app.coradot.com/signin" class="link-underline" onclick="coradotTrack('login_click', { role: 'broker' })">Sign in to the Broker OS &rarr;</a>
+          </div>
+          <div class="card">
+            <h3>Agents and teams</h3>
+            <p style="margin-bottom: 18px;">A clear path through each listing and purchase. Listing and Purchase Streams, built-in signatures, visible deadlines and a clean handoff to a transaction coordinator.</p>
+            <a href="https://app.coradot.com/signin" class="link-underline" onclick="coradotTrack('login_click', { role: 'agent' })">Sign in to your workspace &rarr;</a>
+          </div>
+          <div class="card">
+            <h3>MLSs, associations and form owners</h3>
+            <p style="margin-bottom: 18px;">Know which version of your form is in use, everywhere. Version publishing, form provenance and an intact history of every change.</p>
+            <a href="https://app.coradot.com/signin" class="link-underline" onclick="coradotTrack('login_click', { role: 'form_owner' })">Sign in to the Form Owner console &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="how-it-works" class="alt">
+      <div class="container">
+        <h2>From signed agreement to closing, in five steps</h2>
+        <p class="lead">Every buyer-side or seller-side transaction follows an enforced sequence with broker checkpoints built in.</p>
+        <div class="grid-5">
+          <div class="card">
+            <span class="step-num">1</span>
+            <h3>Open a Stream</h3>
+            <p>One Stream per side of the deal, opened from the signed listing or purchase agreement.</p>
+          </div>
+          <div class="card">
+            <span class="step-num">2</span>
+            <h3>Use approved forms</h3>
+            <p>Only the current versions your brokerage approved, with a checklist that follows the state, transaction type and property type.</p>
+          </div>
+          <div class="card">
+            <span class="step-num">3</span>
+            <h3>Sign in one place</h3>
+            <p>Signatures are built in and tied to the file, with every signer and the order they signed in recorded.</p>
+          </div>
+          <div class="card">
+            <span class="step-num">4</span>
+            <h3>Broker review</h3>
+            <p>Approve, flag or hold at the checkpoints that matter while the deal is moving.</p>
+          </div>
+          <div class="card">
+            <span class="step-num">5</span>
+            <h3>Close with a full record</h3>
+            <p>Executed documents are locked, every approval and action is attributed, and each file ends with a completion certificate.</p>
+          </div>
+        </div>
+        <div style="margin-top: 24px; display: flex; gap: 20px;">
+          <a href="#product" class="link-underline" data-route="product">See how a Stream runs</a>
+          <a href="#pricing" class="link-underline" data-route="pricing">See pricing</a>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2>Guides for brokerages</h2>
+        <p class="lead">Practical standards for brokerage compliance, deadline management, and auditable transaction files.</p>
+        <div class="grid-3">
+          <div class="card">
+            <h3>Real estate transaction management for brokerages</h3>
+            <p>What a brokerage's process should cover, step by step, from signed agreement to a locked file.</p>
+          </div>
+          <div class="card">
+            <h3>Broker compliance and file review checklist</h3>
+            <p>What to check on every listing and purchase file, from the signed agreement to commission.</p>
+          </div>
+          <div class="card">
+            <h3>Tracking contract deadlines and contingencies</h3>
+            <p>What starts the clock and a routine that keeps every deadline current.</p>
+          </div>
+          <div class="card">
+            <h3>E-signatures and document packages</h3>
+            <p>What to require so every executed file is complete, provable and easy to review.</p>
+          </div>
+          <div class="card">
+            <h3>Keep agents, lenders and title aligned</h3>
+            <p>One directory, shared facts and logged messages, from contract to closing.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- VIEW: PRODUCT -->
+  <main id="view-product" class="view">
+    <section>
+      <div class="container">
+        <span class="eyebrow">Product Capabilities</span>
+        <h1>Built for broker control from agreement to close.</h1>
+        <p class="lead">
+          Coradot enforces brokerage policies directly inside the workflow—combining jurisdictional checklists,
+          585 regulator forms, tamper-evident signatures, and dedicated portals for clients, title, and vendors.
+        </p>
+
+        <div class="grid-2" style="margin-top: 32px;">
+          <div class="card">
+            <h3>Transactions (Streams)</h3>
+            <p style="margin-bottom: 12px;">One governed file per buyer-side or seller-side transaction, with sections, forms, deadlines, and an attributed owner.</p>
+            <ul style="padding-left: 18px; font-size: 14px; color: var(--text-secondary);">
+              <li>Checklists resolved by state, county, transaction kind, and property type</li>
+              <li>585 forms across supported states using the regulator's own wording</li>
+              <li>Calculated deadline dates with email reminders to agent and client</li>
+              <li>Contingency tracking and server-enforced transaction coordinator delegation</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Broker Governance &amp; Gates</h3>
+            <p style="margin-bottom: 12px;">The broker stays in control of every step, every form, and every signature—nothing a non-broker does can approve its own work.</p>
+            <ul style="padding-left: 18px; font-size: 14px; color: var(--text-secondary);">
+              <li>Five-point buyer agreement review required before a purchase Stream advances</li>
+              <li>Firm form selection: choose approved versions and add custom brokerage forms</li>
+              <li>Roster and licensing checks: jurisdictions open only when licences are active</li>
+              <li>Ratified transactions are immutable—file terms are locked against edits</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Forms &amp; Coradot Signature</h3>
+            <p style="margin-bottom: 12px;">Envelopes with consent, field placement, signing by link, a completion certificate, and an HMAC tamper-evident chain.</p>
+            <ul style="padding-left: 18px; font-size: 14px; color: var(--text-secondary);">
+              <li>Exact regulator PDFs filled directly onto published forms</li>
+              <li>Form Owner Console for publishing versions, geographic scope, and grace periods</li>
+              <li>Agent-completed disclosure pilot (starting with Texas seller's disclosure)</li>
+              <li>SHA-256 final document hash and completion certificate on every envelope</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Client, Title, Association &amp; Vendor Portals</h3>
+            <p style="margin-bottom: 12px;">Keep every party aligned without giving outside participants unrestricted access to internal brokerage files.</p>
+            <ul style="padding-left: 18px; font-size: 14px; color: var(--text-secondary);">
+              <li><strong>My Transaction:</strong> Private client page for steps, messages, and shared documents</li>
+              <li><strong>Title &amp; Lender Portal:</strong> Private link delivering the verified file package</li>
+              <li><strong>Condo &amp; Association Upload:</strong> Request and receive association docs onto the file</li>
+              <li><strong>Vendor Workspace &amp; CoverHome Link:</strong> Accept jobs, submit invoices, and opt-in deal handoffs</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top: 28px;">
+          <h3>Where Coradot works today</h3>
+          <p>Active jurisdictional checklists and regulator form libraries are live in 9 jurisdictions:</p>
+          <div class="state-pills">
+            <span class="state-pill">District of Columbia</span>
+            <span class="state-pill">Maryland</span>
+            <span class="state-pill">Virginia</span>
+            <span class="state-pill">Texas</span>
+            <span class="state-pill">Colorado</span>
+            <span class="state-pill">Louisiana</span>
+            <span class="state-pill">Oklahoma</span>
+            <span class="state-pill">Utah</span>
+            <span class="state-pill">Wisconsin</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- VIEW: PRICING -->
+  <main id="view-pricing" class="view">
+    <section>
+      <div class="container">
+        <span class="eyebrow">Brokerage Pricing · Price Book v12</span>
+        <h1>Billed to the brokerage. Never deducted from commissions.</h1>
+        <p class="lead">
+          Every charge is billed to the brokerage on one master account. Agents are never billed, never asked for a payment method,
+          and your first 3 completed Streams are waived within 60 days of approval.
+        </p>
+
+        <div style="overflow-x: auto;">
+          <table class="pricing-table">
+            <thead>
+              <tr>
+                <th>Plan Feature</th>
+                <th>Essential<br><span style="font-weight: 400; color: var(--text-secondary);">1–50 agents</span></th>
+                <th>Growth<br><span style="font-weight: 400; color: var(--text-secondary);">51–200 agents</span></th>
+                <th>Scale<br><span style="font-weight: 400; color: var(--text-secondary);">201–500 agents</span></th>
+                <th>Enterprise<br><span style="font-weight: 400; color: var(--text-secondary);">501+ agents</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Platform base / month</strong></td>
+                <td><strong>$799</strong></td>
+                <td><strong>$1,499</strong></td>
+                <td><strong>$2,999</strong></td>
+                <td><strong>Custom</strong></td>
+              </tr>
+              <tr>
+                <td><strong>Agent seat / month</strong></td>
+                <td>$49</td>
+                <td>$49</td>
+                <td>$49</td>
+                <td>$49</td>
+              </tr>
+              <tr>
+                <td><strong>Completed Stream (per side)</strong></td>
+                <td>$49</td>
+                <td>$49</td>
+                <td>$49</td>
+                <td>$49</td>
+              </tr>
+              <tr>
+                <td><strong>First 3 completed Streams</strong></td>
+                <td>Waived</td>
+                <td>Waived</td>
+                <td>Waived</td>
+                <td>Waived</td>
+              </tr>
+              <tr>
+                <td><strong>Signature envelopes / month</strong></td>
+                <td>100 included ($1.50 extra)</td>
+                <td>300 included ($1.50 extra)</td>
+                <td>750 included ($1.50 extra)</td>
+                <td>Contracted</td>
+              </tr>
+              <tr>
+                <td><strong>Implementation (one time)</strong></td>
+                <td>$2,500 (Self-service)</td>
+                <td>$7,500 (Light)</td>
+                <td>$15,000 (Optional)</td>
+                <td>From $30,000</td>
+              </tr>
+              <tr>
+                <td><strong>Included capabilities</strong></td>
+                <td>Core intake, verified form selection, broker queue, basic Stream launch</td>
+                <td>Advanced workflows, roles, exports and signature</td>
+                <td>Automation, analytics, integrations</td>
+                <td>SSO, API, custom reporting, enterprise onboarding</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Interactive Monthly Brokerage Estimator -->
+        <div class="calc-box">
+          <h3>Interactive Monthly Brokerage Estimator</h3>
+          <p style="font-size: 14px; color: var(--text-secondary);">Estimate your monthly brokerage total based on enabled agent seats, completed sides, and monthly Signature envelopes.</p>
+
+          <div class="calc-controls">
+            <div class="calc-field">
+              <label for="calc-agents">Enabled Agent Seats: <span id="val-agents">20</span></label>
+              <input type="range" id="calc-agents" min="1" max="500" value="20" oninput="updatePricingCalc()" />
+            </div>
+            <div class="calc-field">
+              <label for="calc-streams">Completed Streams / mo: <span id="val-streams">6</span></label>
+              <input type="range" id="calc-streams" min="0" max="200" value="6" oninput="updatePricingCalc()" />
+            </div>
+            <div class="calc-field">
+              <label for="calc-envelopes">Signature Envelopes / mo: <span id="val-envelopes">90</span></label>
+              <input type="range" id="calc-envelopes" min="0" max="1500" step="10" value="90" oninput="updatePricingCalc()" />
+            </div>
+          </div>
+
+          <div style="margin-bottom: 16px;">
+            <label style="font-size: 13px; font-weight: 600; display: inline-flex; align-items: center; gap: 8px; cursor: pointer;">
+              <input type="checkbox" id="calc-launch" onchange="updatePricingCalc()" />
+              Apply New Brokerage Launch Credit (waives first 3 completed Streams)
+            </label>
+          </div>
+
+          <div class="calc-result">
+            <div>
+              <div style="font-size: 12px; font-weight: 600; color: var(--green-primary); text-transform: uppercase;" id="calc-tier">Essential Plan (1–50 seats)</div>
+              <div style="font-size: 13px; color: var(--text-secondary); margin-top: 4px;" id="calc-breakdown">$799 base + 20 seats ($980) + 6 completed Streams ($294) + $0 envelope overage</div>
+            </div>
+            <div style="text-align: right;">
+              <div style="font-size: 28px; font-weight: 700;" id="calc-total">$2,073 / mo</div>
+              <div style="font-size: 12px; color: var(--text-muted);">USD · Excluding taxes &amp; one-time implementation</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top: 24px;">
+          <h3>Enterprise OS Custom (MLSs, Associations &amp; National Brands)</h3>
+          <p>White-label deployment, dedicated Cora rule configuration, custom infrastructure, and service levels—priced by statement of work starting from <strong>$100,000</strong>.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- VIEW: ABOUT -->
+  <main id="view-about" class="view">
+    <section>
+      <div class="container">
+        <span class="eyebrow">About Coradot</span>
+        <h1>Transaction governance designed for real estate supervision.</h1>
+        <p class="lead">
+          Brokerages carry legal and regulatory responsibility for every listing and purchase file, yet most transaction tools
+          treat oversight as an afterthought once documents are already signed.
+        </p>
+        <div class="grid-2">
+          <div class="card">
+            <h3>Supervision by design</h3>
+            <p>Coradot structures every buyer and seller side as a governed Stream. Checklists match the exact jurisdiction and property type, buyer agreements pass a five-point broker check before purchase workflows proceed, and ratified terms are protected from silent edits.</p>
+          </div>
+          <div class="card">
+            <h3>Form provenance &amp; verifiable records</h3>
+            <p>Form owners publish official versions with clear effective dates and grace periods, while Coradot Signature seals every envelope with a SHA-256 document hash, tamper-evident event chain, and completion certificate.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- VIEW: CONTACT -->
+  <main id="view-contact" class="view">
+    <section>
+      <div class="container">
+        <span class="eyebrow">Contact</span>
+        <h1>Get in touch with the Coradot team.</h1>
+        <p class="lead">Questions about brokerage onboarding, form-owner publishing, or MLS partnerships? Reach us directly or schedule a live walkthrough.</p>
+        <div class="grid-2">
+          <div class="card">
+            <h3>Direct Email</h3>
+            <p style="margin-bottom: 14px;">For brokerage inquiries, form-owner partnerships, and general support:</p>
+            <a href="mailto:hello@coradot.com" class="btn btn-outline" onclick="coradotTrack('contact_click', { location: 'contact_page' })">hello@coradot.com</a>
+          </div>
+          <div class="card">
+            <h3>Existing Users &amp; Portals</h3>
+            <p style="margin-bottom: 14px;">Sign in to your Brokerage OS, Agent Workspace, Client Transaction page, or Form Owner Console:</p>
+            <a href="https://app.coradot.com/signin" class="btn btn-primary" onclick="coradotTrack('login_click', { location: 'contact_page' })">Go to app.coradot.com/signin</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- VIEW: REQUEST A DEMO -->
+  <main id="view-demo" class="view">
+    <section>
+      <div class="container">
+        <span class="eyebrow">Book a Demo</span>
+        <h1>See how a governed Stream runs.</h1>
+        <p class="lead">Tell us about your brokerage, team, or organization and we will walk through live Streams, broker approval gates, and jurisdictional checklists.</p>
+
+        <div class="form-card">
+          <form id="demo-request-form" onsubmit="submitDemoRequest(event)">
+            <div class="form-group">
+              <label for="demo-name">Full name *</label>
+              <input type="text" id="demo-name" name="name" required placeholder="Jordan Taylor" />
+            </div>
+            <div class="form-group">
+              <label for="demo-email">Work email *</label>
+              <input type="email" id="demo-email" name="email" required placeholder="jordan@brokerage.com" />
+            </div>
+            <div class="form-group">
+              <label for="demo-firm">Brokerage or organization *</label>
+              <input type="text" id="demo-firm" name="company" required placeholder="Capitol Realty Group" />
+            </div>
+            <div class="form-group">
+              <label for="demo-role">Role *</label>
+              <select id="demo-role" name="role" required>
+                <option value="broker_owner">Managing Broker / Brokerage Owner</option>
+                <option value="agent_team">Agent / Team Lead</option>
+                <option value="tc">Transaction Coordinator</option>
+                <option value="form_owner">MLS / Association / Form Owner</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="demo-notes">States &amp; approximate agent count (optional)</label>
+              <textarea id="demo-notes" name="notes" rows="3" placeholder="e.g., 45 agents across DC, MD, and VA"></textarea>
+            </div>
+            <button type="submit" id="demo-submit-btn" class="btn btn-primary" style="width: 100%;">Request a demo</button>
+            <div id="demo-status" class="status-banner" role="status"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <strong>Coradot</strong> · Supervised real estate transaction management
+      </div>
+      <div>
+        <a href="mailto:hello@coradot.com" class="link-underline" onclick="coradotTrack('contact_click', { location: 'footer' })">hello@coradot.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Hash-based multi-view router for GitHub Pages (coradot.com)
+    var validViews = ["home", "product", "pricing", "about", "contact", "demo"];
+
+    function navigateTo(route) {
+      var target = validViews.indexOf(route) !== -1 ? route : "home";
+      validViews.forEach(function (v) {
+        var el = document.getElementById("view-" + v);
+        if (el) el.classList.toggle("active", v === target);
+      });
+      document.querySelectorAll(".nav-link").forEach(function (link) {
+        link.classList.toggle("active", link.getAttribute("data-route") === target);
+      });
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    document.querySelectorAll("[data-route]").forEach(function (el) {
+      el.addEventListener("click", function (e) {
+        var route = el.getAttribute("data-route");
+        if (route) {
+          e.preventDefault();
+          history.replaceState(null, "", "#" + route);
+          navigateTo(route);
+        }
+      });
     });
-    if (bad) { bad.focus(); return; }
-    if (form.elements['_honey'] && form.elements['_honey'].value) { wrap.hidden = true; thanks.hidden = false; return; }   // a bot filled the hidden field
-    var btn = form.querySelector('button[type="submit"]'), label = btn.textContent;
-    btn.disabled = true; btn.textContent = 'Sending\u2026'; errEl.hidden = true;
-    var data = {};
-    new FormData(form).forEach(function (v, k) { if (k !== '_honey') data[k] = v; });
-    try { var q = new URLSearchParams(location.search); ['utm_source','utm_medium','utm_campaign','utm_term','utm_content'].forEach(function (k) { if (q.get(k)) data[k] = q.get(k); }); if (document.referrer) data.referrer = new URL(document.referrer).hostname; data.landing = location.pathname; } catch (_) {}
-    data._honey = (form.elements['_honey'] && form.elements['_honey'].value) || '';
-    fetch('https://app.coradot.com/api/public/demo-request', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) })
-      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
-      .then(function (x) { if (x.ok && x.j.ok) { wrap.hidden = true; thanks.hidden = false; if (window.gtag) gtag('event', 'generate_lead', { form: 'demo_request' }); } else { throw new Error('not accepted'); } })
-      .catch(function () { errEl.hidden = false; })
-      .then(function () { btn.disabled = false; btn.textContent = label; });
-  });
-  document.getElementById('cd-reset').addEventListener('click', function () {
-    form.reset(); thanks.hidden = true; wrap.hidden = false;
-  });
-})();
-</script>
-<script src="/menu.js" defer></script>
+
+    window.addEventListener("hashchange", function () {
+      var hash = window.location.hash.replace("#", "");
+      if (validViews.indexOf(hash) !== -1) navigateTo(hash);
+    });
+
+    if (window.location.hash) {
+      var initial = window.location.hash.replace("#", "");
+      if (validViews.indexOf(initial) !== -1) navigateTo(initial);
+    }
+
+    // Interactive Stream Preview Tabs on Home
+    var previewTabs = {
+      forms: [
+        { title: "DC Buyer Representation Agreement · v2026.2", badge: "5-Point Approved", ok: true },
+        { title: "GCAAR Regional Sales Contract · Ratified", badge: "Terms Locked", ok: true },
+        { title: "Jurisdictional Disclosure Addendum", badge: "Flagged: Missing Initial", ok: false },
+        { title: "Coradot Signature Envelope · SHA-256 Chain", badge: "3 of 3 Signed", ok: true }
+      ],
+      review: [
+        { title: "Broker Gate 1: Buyer Agreement 5-Point Check", badge: "Verified by Broker", ok: true },
+        { title: "Broker Gate 2: Licence & Jurisdiction Check (DC)", badge: "Active & Verified", ok: true },
+        { title: "Broker Gate 3: Pre-Close Exception Hold", badge: "1 Flag Pending", ok: false }
+      ],
+      deadlines: [
+        { title: "Earnest Money Deposit Receipt", badge: "Completed on Time", ok: true },
+        { title: "Home Inspection Contingency Window", badge: "Cleared · Sept 18", ok: true },
+        { title: "Settlement & Completion Certificate", badge: "Scheduled · Oct 02", ok: true }
+      ]
+    };
+
+    function switchPreviewTab(key, btn) {
+      document.querySelectorAll(".stream-tab").forEach(function (t) { t.classList.remove("active"); });
+      btn.classList.add("active");
+      var rows = previewTabs[key] || previewTabs.forms;
+      var container = document.getElementById("preview-content");
+      container.innerHTML = rows.map(function (r) {
+        return '<div class="stream-row"><span><strong>' + r.title + '</strong></span>' +
+          '<span class="' + (r.ok ? 'pill-ok' : 'pill-flag') + '">' + r.badge + '</span></div>';
+      }).join("");
+    }
+
+    // Price Book v12 Calculator
+    function updatePricingCalc() {
+      var agents = parseInt(document.getElementById("calc-agents").value, 10);
+      var streams = parseInt(document.getElementById("calc-streams").value, 10);
+      var envelopes = parseInt(document.getElementById("calc-envelopes").value, 10);
+      var launchCredit = document.getElementById("calc-launch").checked;
+
+      document.getElementById("val-agents").textContent = agents;
+      document.getElementById("val-streams").textContent = streams;
+      document.getElementById("val-envelopes").textContent = envelopes;
+
+      var tierName = "Essential Plan (1–50 seats)";
+      var base = 799;
+      var includedEnv = 100;
+
+      if (agents > 200) {
+        tierName = "Scale Plan (201–500 seats)";
+        base = 2999;
+        includedEnv = 750;
+      } else if (agents > 50) {
+        tierName = "Growth Plan (51–200 seats)";
+        base = 1499;
+        includedEnv = 300;
+      }
+
+      var seatCost = agents * 49;
+      var billableStreams = launchCredit ? Math.max(0, streams - 3) : streams;
+      var streamCost = billableStreams * 49;
+      var extraEnv = Math.max(0, envelopes - includedEnv);
+      var envCost = extraEnv * 1.5;
+      var total = base + seatCost + streamCost + envCost;
+
+      document.getElementById("calc-tier").textContent = tierName;
+      document.getElementById("calc-breakdown").textContent =
+        "$" + base.toLocaleString() + " base + " + agents + " seats ($" + seatCost.toLocaleString() + ") + " +
+        billableStreams + " billed Streams ($" + streamCost.toLocaleString() + ") + $" + envCost.toLocaleString() + " envelope overage";
+      document.getElementById("calc-total").textContent = "$" + total.toLocaleString() + " / mo";
+    }
+
+    // Live Demo Request Submission -> POST https://app.coradot.com/api/public/demo-request
+    function submitDemoRequest(e) {
+      e.preventDefault();
+      var btn = document.getElementById("demo-submit-btn");
+      var statusEl = document.getElementById("demo-status");
+      btn.disabled = true;
+      btn.textContent = "Submitting...";
+      statusEl.className = "status-banner";
+      statusEl.textContent = "";
+
+      var payload = {
+        name: document.getElementById("demo-name").value.trim(),
+        email: document.getElementById("demo-email").value.trim(),
+        company: document.getElementById("demo-firm").value.trim(),
+        role: document.getElementById("demo-role").value,
+        notes: document.getElementById("demo-notes").value.trim()
+      };
+
+      fetch("https://app.coradot.com/api/public/demo-request", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload)
+      })
+        .then(function (res) {
+          if (!res.ok) throw new Error("Server returned " + res.status);
+          coradotTrack("generate_lead", { role: payload.role });
+          statusEl.className = "status-banner success";
+          statusEl.textContent = "Demo request received. Our team will reach out to " + payload.email + " shortly.";
+          document.getElementById("demo-request-form").reset();
+        })
+        .catch(function () {
+          statusEl.className = "status-banner error";
+          statusEl.textContent = "We could not submit the form from this browser origin. Please email hello@coradot.com directly and we will schedule your demo right away.";
+        })
+        .finally(function () {
+          btn.disabled = false;
+          btn.textContent = "Request a demo";
+        });
+    }
+  </script>
 </body>
 </html>

@@ -13,7 +13,7 @@
   window.gtag = gtag;
   gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'granted' });
   var keep = new URLSearchParams();
-  try { new URLSearchParams(location.search).forEach(function (v, k) { if (/^utm_[a-z]+$/.test(k)) keep.set(k, v); }); } catch (e) {}
+  new URLSearchParams(location.search).forEach(function (v, k) { if (/^utm_[a-z]+$/.test(k)) keep.set(k, v); });
   var q = keep.toString();
   gtag('js', new Date());
   gtag('config', 'G-LFZK9JT8XX', { page_location: location.origin + location.pathname + (q ? '?' + q : ''), allow_google_signals: false, allow_ad_personalization_signals: false });
@@ -23,23 +23,22 @@
     var a = e.target.closest && e.target.closest('a[href]'); if (!a) return;
     var h = a.getAttribute('href') || '';
     if (/app\.coradot\.com\/signin/.test(h)) gtag('event', 'login_click');
-    else if (/^mailto:/.test(h)) gtag('event', 'contact_click', { method: 'email' });
   });
 })();
 </script>
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Coradot: Real Estate Transaction Management for Brokerages</title>
-<meta name="description" content="Approved forms, e-signatures, deadlines and broker review in one workspace, from signed agreement to closing. Request a 30-minute demo.">
+<title>Coradot: Your Brokerage. Every Transaction. One Accountable System.</title>
+<meta name="description" content="Coradot gives brokerages control over the whole transaction lifecycle, from executed agreement to closing. Built for independent firms of about 10 to 50 agents.">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M25 8.5A11 11 0 1 0 25 23.5' fill='none' stroke='%231F2A24' stroke-width='2.6' stroke-linecap='round'/%3E%3Ccircle cx='25' cy='8.5' r='2.6' fill='%231E7A52'/%3E%3Ccircle cx='16' cy='16' r='2.6' fill='%231E7A52'/%3E%3Ccircle cx='25' cy='23.5' r='2.6' fill='%231F2A24'/%3E%3C/svg%3E">
 <link rel="canonical" href="https://coradot.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Coradot">
-<meta property="og:title" content="Coradot: Real Estate Transaction Management for Brokerages">
-<meta property="og:description" content="Approved forms, e-signatures, deadlines and broker review in one workspace, from signed agreement to closing. Request a 30-minute demo.">
+<meta property="og:title" content="Coradot: Your Brokerage. Every Transaction. One Accountable System.">
+<meta property="og:description" content="Coradot gives brokerages control over the whole transaction lifecycle, from executed agreement to closing. Built for independent firms of about 10 to 50 agents.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Coradot: Real Estate Transaction Management for Brokerages">
-<meta name="twitter:description" content="Approved forms, e-signatures, deadlines and broker review in one workspace, from signed agreement to closing. Request a 30-minute demo.">
+<meta name="twitter:title" content="Coradot: Your Brokerage. Every Transaction. One Accountable System.">
+<meta name="twitter:description" content="Coradot gives brokerages control over the whole transaction lifecycle, from executed agreement to closing. Built for independent firms of about 10 to 50 agents.">
 <meta property="og:url" content="https://coradot.com/">
 <meta property="og:image" content="https://coradot.com/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -49,51 +48,90 @@
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/styles.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://coradot.com/#organization","name":"Coradot","legalName":"Coradot Technologies, Inc.","url":"https://coradot.com/","logo":"https://coradot.com/logo.png","email":"hello@coradot.com","address":{"@type":"PostalAddress","streetAddress":"8 The Green, Ste R","addressLocality":"Dover","addressRegion":"DE","postalCode":"19901","addressCountry":"US"},"sameAs":["https://www.linkedin.com/company/coradot"]},{"@type":"WebSite","@id":"https://coradot.com/#website","name":"Coradot","url":"https://coradot.com/","publisher":{"@id":"https://coradot.com/#organization"}},{"@type":"SoftwareApplication","name":"Coradot","applicationCategory":"BusinessApplication","operatingSystem":"Web","description":"Transaction management for real estate brokerages: approved forms, e-signatures, deadlines and broker review from signed agreement to close.","publisher":{"@id":"https://coradot.com/#organization"},"offers":{"@type":"Offer","price":"799","priceCurrency":"USD","description":"Essential plan platform base per month; agent seats and completed Streams billed separately","url":"https://coradot.com/pricing.html"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is Coradot a CRM or an e-signature tool?","acceptedAnswer":{"@type":"Answer","text":"Neither alone. Coradot runs the full transaction, from the signed agreement to closing, with e-signatures built in."}},{"@type":"Question","name":"Can agents change our forms?","acceptedAnswer":{"@type":"Answer","text":"No. Brokers and form owners control which forms and which versions are available."}},{"@type":"Question","name":"What does the broker control?","acceptedAnswer":{"@type":"Answer","text":"Which forms and versions agents can use, who reviews what, and when a file can move. The control starts when a Stream opens: a purchase Stream opens only from a buyer representation agreement the broker has approved."}},{"@type":"Question","name":"How is Coradot priced?","acceptedAnswer":{"@type":"Answer","text":"Billing is to the brokerage: a monthly platform base set by the size of the brokerage, $49 per agent seat and $49 per completed Stream. Agents are never billed. See the pricing page for the plans."}},{"@type":"Question","name":"How does onboarding work?","acceptedAnswer":{"@type":"Answer","text":"We set up your brokerage, approved forms, roles and review points, then add your agents."}}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://coradot.com/#organization","name":"Coradot","legalName":"Coradot Technologies, Inc.","url":"https://coradot.com/","logo":"https://coradot.com/logo.png","email":"hello@coradot.com","address":{"@type":"PostalAddress","streetAddress":"8 The Green, Ste R","addressLocality":"Dover","addressRegion":"DE","postalCode":"19901","addressCountry":"US"},"sameAs":["https://www.linkedin.com/company/coradot"]},{"@type":"WebSite","@id":"https://coradot.com/#website","name":"Coradot","url":"https://coradot.com/","publisher":{"@id":"https://coradot.com/#organization"}},{"@type":"SoftwareApplication","name":"Coradot","applicationCategory":"BusinessApplication","operatingSystem":"Web","description":"Coradot gives independent brokerages control over every transaction, from the executed agreement to closing, in one accountable record.","publisher":{"@id":"https://coradot.com/#organization"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is Coradot a CRM or an e-signature tool?","acceptedAnswer":{"@type":"Answer","text":"Neither alone. Coradot runs the full transaction, from the signed agreement to closing, with e-signatures built in."}},{"@type":"Question","name":"What does the broker control?","acceptedAnswer":{"@type":"Answer","text":"Which forms and versions agents can use, who reviews what, and when a file can move. The control starts when a Stream opens: a purchase Stream opens only from a buyer representation agreement the broker has approved."}},{"@type":"Question","name":"What can the broker see before closing?","acceptedAnswer":{"@type":"Answer","text":"Incomplete checklists and open signatures on the file, deadlines visible to the broker with reminders ahead of what is due, and files waiting to be approved, flagged, or held. Cora works from your brokerage's own forms and policies, cites her sources, and flags what she can't verify."}},{"@type":"Question","name":"How is Coradot priced?","acceptedAnswer":{"@type":"Answer","text":"Priced per brokerage, and sized for independent firms of about 10 to 50 agents. Every charge is billed to the brokerage. Agents are never billed, and Coradot never deducts from a commission. Setup for a firm of this size is guided configuration, not a long implementation project. See the pricing page."}},{"@type":"Question","name":"How does onboarding work?","acceptedAnswer":{"@type":"Answer","text":"We set up your brokerage, approved forms, roles and review points, then add your agents."}},{"@type":"Question","name":"Can agents change our forms?","acceptedAnswer":{"@type":"Answer","text":"No. Brokers and form owners control which forms and which versions are available."}}]}]}</script>
 </head>
 <body>
 <header><div class="wrap">
-  <nav class="nav"><a class="logo" href="/">Coradot</a><div class="menu"><a href="/" class="on">Home</a><a href="/product.html">Product</a><a href="/pricing.html">Pricing</a><a href="/about.html">About</a><a href="/contact.html">Contact</a><a href="https://app.coradot.com/signin">Sign in</a><a class="cta" href="/#demo">Request a demo</a></div></nav>
+  <nav class="nav"><a class="logo" href="/">Coradot</a><div class="menu"><a href="/" class="on">Home</a><a href="/product.html">Product</a><a href="/pricing.html">Pricing</a><a href="/about.html">About</a><a href="/contact.html">Contact</a><a href="https://app.coradot.com/signin">Sign in</a><a class="cta" href="/book.html" target="_blank" rel="noopener">Book a demo</a></div></nav>
 </div></header>
 <main>
-<section class="sec"><div class="wrap" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:32px;align-items:center">
-  <div><h1>Every transaction, supervised start to finish.</h1>
-  <p class="lede">Approved forms, signatures, deadlines and broker oversight in one governed workspace. Cora works from your brokerage's own forms and policies, and flags what she can't verify.</p>
-  <p class="lede" style="margin-top:-8px"><b>A Stream</b> is one transaction file, from signed agreement to close, with every form, deadline and approval in one place.</p>
-  <a class="btn" href="#demo">Request a demo</a> &nbsp; <a href="/product.html">See how it works</a>
+<section class="sec"><div class="wrap">
+  <p class="kicker">For independent brokerages of about 10 to 50 agents</p>
+  <h1>Your brokerage. Every transaction. One accountable system.</h1>
+  <p class="lede">Coradot gives brokerages control over the whole transaction lifecycle, from executed agreement to closing.</p>
+  <p class="lede" style="margin-top:-8px">A Stream is one transaction file, from the executed agreement to closing. You get operational control of every file, an accountable record of every approval, and lower transaction risk, because the broker can see the file and step in before closing.</p>
+  <ul class="checks">
+    <li>Every file accounted for</li>
+    <li>Every deadline visible</li>
+    <li>Every required signature tracked</li>
+    <li>Every approval documented</li>
+    <li>Every exception flagged</li>
+    <li>Every transaction kept in an auditable record</li>
+  </ul>
+  <div class="hero-actions">
+    <a class="btn" href="/book.html" target="_blank" rel="noopener">Book a demo</a>
+    <a class="btn-ghost" href="#demo" data-cta="contact">Send a message</a>
   </div>
-  <img src="/stream-workspace.jpg" width="800" height="506" alt="A Coradot Stream: the purchase workspace with its privacy boundary, progress from intake to closed, and its list of obligations" style="width:100%;height:auto;border-radius:14px;border:1px solid #C6D2C8;box-shadow:0 10px 30px rgba(31,42,36,.12)" loading="eager">
+  <p class="more-links"><a href="/product.html#agents">Agents and teams</a><a href="/product.html#form-owners">MLSs, associations, and form owners</a></p>
 </div></section>
 <section class="sec alt"><div class="wrap">
-  <h2>Transaction information lives in too many places.</h2>
-  <div class="grid" style="margin-top:20px">
+  <h2>A file nobody can account for is a transaction risk.</h2>
+  <p class="lede">When the transaction lives in too many places, the broker finds out late.</p>
+  <div class="grid">
     <div class="box"><b>Outdated forms</b><p>Pulled from local folders, not the approved set.</p></div>
     <div class="box"><b>Late surprises</b><p>Missed signatures and dates surface too late.</p></div>
-    <div class="box"><b>Oversight after the fact</b><p>Brokers see problems once they've formed.</p></div>
+    <div class="box"><b>Oversight after the fact</b><p>Brokers see problems once they have formed.</p></div>
     <div class="box"><b>Status you can't trust</b><p>It lives in inboxes, not the file.</p></div>
   </div>
 </div></section>
 <section class="sec"><div class="wrap">
-  <h2>Who Coradot is for</h2>
-  <p class="lede" style="margin-bottom:20px">One workspace for the people who run a brokerage's transactions, and for the organizations whose forms they use.</p>
+  <h2>What the broker sees before closing.</h2>
+  <p class="lede">Coradot puts incomplete files, deadlines, and transactions that need the broker on the file itself, while there is still time to step in.</p>
   <div class="grid">
-    <div class="box"><b>Brokers and brokerages</b><p>Watch every active file, catch problems early and step in before closing. Approval gates, form governance, explained exceptions and license oversight.</p></div>
-    <div class="box"><b>Agents and teams</b><p>A clear path through each listing and purchase: Listing and Purchase Streams, built-in signatures, visible deadlines and a clean handoff to a transaction coordinator.</p></div>
-    <div class="box"><b>MLSs, associations and form owners</b><p>Know which version of your form is in use, everywhere. Version publishing, form provenance and an intact history of every change.</p></div>
+    <div class="box"><b>Incomplete files</b><p>Each Stream has a checklist that follows the jurisdiction, listing or purchase, and the property type. Signing status is written back to the file, so a missing document or a required signature still open is visible before closing.</p></div>
+    <div class="box"><b>Deadlines that need attention</b><p>Deadlines sit on the Stream, visible to the agent, the transaction coordinator, and the broker. Daily reminders go out ahead of what is due, so a date is not left in someone's calendar.</p></div>
+    <div class="box"><b>Transactions that need the broker</b><p>The broker approves, flags, or holds at the checkpoints that matter. License oversight is in the broker view. A purchase Stream opens only from a buyer representation agreement the broker has approved.</p></div>
+    <div class="box"><b>What Cora catches</b><p>Cora works from your brokerage's own forms and policies. She cites her sources, and she flags what she can't verify.</p></div>
+  </div>
+  <p class="more-links"><a href="/product.html">See how a Stream runs</a></p>
+</div></section>
+<!-- SHOW PRODUCT SCREENS: remove the hidden attribute when real screenshots replace the TODO images. Do not publish mockups. -->
+<section class="sec alt" id="product-screens" hidden><div class="wrap">
+  <h2>The brokerage view.</h2>
+  <p class="lede">Real product screens will replace these empty frames.</p>
+  <div class="shots">
+    <!-- SCREENSHOT SLOT: broker dashboard. Replace this img src with a real screenshot. Keep alt text as TODO until the real screen is described. Do not use a mockup. -->
+    <figure class="shot">
+      <img width="640" height="400" alt="TODO: screenshot of the broker dashboard" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='640' height='400'%3E%3Crect width='640' height='400' fill='%23E7EEE8'/%3E%3C/svg%3E">
+      <figcaption>Placeholder: broker dashboard</figcaption>
+    </figure>
+    <!-- SCREENSHOT SLOT: transaction workspace. Replace this img src with a real screenshot. Keep alt text as TODO until the real screen is described. Do not use a mockup. -->
+    <figure class="shot">
+      <img width="640" height="400" alt="TODO: screenshot of the transaction workspace" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='640' height='400'%3E%3Crect width='640' height='400' fill='%23E7EEE8'/%3E%3C/svg%3E">
+      <figcaption>Placeholder: transaction workspace</figcaption>
+    </figure>
+    <!-- SCREENSHOT SLOT: missing documents. Replace this img src with a real screenshot. Keep alt text as TODO until the real screen is described. Do not use a mockup. -->
+    <figure class="shot">
+      <img width="640" height="400" alt="TODO: screenshot of missing documents" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='640' height='400'%3E%3Crect width='640' height='400' fill='%23E7EEE8'/%3E%3C/svg%3E">
+      <figcaption>Placeholder: missing documents</figcaption>
+    </figure>
+    <!-- SCREENSHOT SLOT: approval workflow. Replace this img src with a real screenshot. Keep alt text as TODO until the real screen is described. Do not use a mockup. -->
+    <figure class="shot">
+      <img width="640" height="400" alt="TODO: screenshot of the approval workflow" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='640' height='400'%3E%3Crect width='640' height='400' fill='%23E7EEE8'/%3E%3C/svg%3E">
+      <figcaption>Placeholder: approval workflow</figcaption>
+    </figure>
+  </div>
+</div></section>
+<section class="sec" id="systems"><div class="wrap">
+  <h2>Your other systems stay. The transaction file moves.</h2>
+  <p class="lede">Coradot is the accountable record of the transaction. It sits beside the systems your brokerage already uses.</p>
+  <div class="grid">
+    <div class="box"><b>What you keep</b><p>Coradot is not a CRM, and it is not only an e-signature tool. Lender, title, and escrow keep working from their side of the deal, through private links. The file records what was shared and when it was downloaded. Agents are never billed, and Coradot never deducts from a commission.</p></div>
+    <div class="box"><b>What moves into the file</b><p>The transaction itself. Approved forms in the current version, signatures tied to the file, deadlines the agent, the transaction coordinator, and the broker can all see, and broker review at the checkpoints that matter. Today that work is split across a shared drive, a separate signature account, a personal calendar, and an inbox.</p></div>
+    <div class="box"><b>How files come in</b><p>During setup we configure your brokerage, the forms you approve, roles, and review points, then add your agents. A Stream opens from the signed listing or purchase agreement, one Stream per side of the deal.</p></div>
   </div>
 </div></section>
 <section class="sec alt"><div class="wrap">
-  <h2>From signed agreement to closing, in five steps</h2>
-  <div class="grid" style="margin-top:20px">
-    <div class="box"><b>1. Open a Stream</b><p>One Stream per side of the deal, opened from the signed listing or purchase agreement.</p></div>
-    <div class="box"><b>2. Use approved forms</b><p>Only the current versions your brokerage approved, with a checklist that follows the state, transaction type and property type.</p></div>
-    <div class="box"><b>3. Sign in one place</b><p>Signatures are built in and tied to the file, with every signer and the order they signed in recorded.</p></div>
-    <div class="box"><b>4. Broker review</b><p>Approve, flag or hold at the checkpoints that matter, while the deal is moving.</p></div>
-    <div class="box"><b>5. Close with a full record</b><p>Executed documents are locked, every approval and action is attributed, and each file ends with a completion certificate.</p></div>
-  </div>
-  <p style="margin-top:22px"><a href="/product.html">See how a Stream runs</a> &nbsp;&middot;&nbsp; <a href="/pricing.html">See pricing</a></p>
-</div></section>
-<section class="sec"><div class="wrap">
   <h2>Guides for brokerages</h2>
   <div class="grid" style="margin-top:20px">
     <div class="box"><b><a href="/guides/real-estate-transaction-management.html">Real estate transaction management for brokerages</a></b><p>What a brokerage's process should cover, step by step, from signed agreement to a locked file.</p></div>
@@ -103,39 +141,51 @@
     <div class="box"><b><a href="/guides/keeping-every-party-aligned-through-closing.html">Keep agents, lenders and title aligned</a></b><p>One directory, shared facts and logged messages, from contract to settlement.</p></div>
   </div>
 </div></section>
-<section class="sec alt"><div class="wrap">
+<section class="sec"><div class="wrap">
   <h2>Questions brokers ask</h2>
   <details><summary>Is Coradot a CRM or an e-signature tool?</summary><p>Neither alone. Coradot runs the full transaction, from the signed agreement to closing, with e-signatures built in.</p></details>
-  <details><summary>Can agents change our forms?</summary><p>No. Brokers and form owners control which forms and which versions are available.</p></details>
   <details><summary>What does the broker control?</summary><p>Which forms and versions agents can use, who reviews what, and when a file can move. The control starts when a Stream opens: a purchase Stream opens only from a buyer representation agreement the broker has approved.</p></details>
-  <details><summary>How is Coradot priced?</summary><p>Billing is to the brokerage: a monthly platform base set by the size of the brokerage, $49 per agent seat and $49 per completed Stream. Agents are never billed. See the pricing page for the plans.</p></details>
+  <details><summary>What can the broker see before closing?</summary><p>Incomplete checklists and open signatures on the file, deadlines visible to the broker with reminders ahead of what is due, and files waiting to be approved, flagged, or held. Cora works from your brokerage's own forms and policies, cites her sources, and flags what she can't verify.</p></details>
+  <details><summary>How is Coradot priced?</summary><p>Priced per brokerage, and sized for independent firms of about 10 to 50 agents. Every charge is billed to the brokerage. Agents are never billed, and Coradot never deducts from a commission. Setup for a firm of this size is guided configuration, not a long implementation project. <a href="/pricing.html">See the pricing page</a>.</p></details>
   <details><summary>How does onboarding work?</summary><p>We set up your brokerage, approved forms, roles and review points, then add your agents.</p></details>
+  <details><summary>Can agents change our forms?</summary><p>No. Brokers and form owners control which forms and which versions are available.</p></details>
 </div></section>
-<section class="sec"><div class="wrap">
-  <div class="credit"><h2>Your first 3 completed Streams are on us.</h2><p style="margin:0">Every new brokerage on a Coradot license has the completed-Stream fee waived on its first 3 Streams. <a href="/pricing.html" style="color:#1F2A24">See pricing</a></p></div>
-  <h2 id="demo" style="scroll-margin-top:20px">See Coradot on a real file.</h2>
-  <p class="lede">30 minutes. A listing and a purchase in your market, the broker view and onboarding.</p>
-<div style="width: 100%; max-width: 760px; text-align: left; background: #FFFFFF; border-radius: 24px; padding: 36px">
-<div id="cd-form-wrap">
-<form id="cd-demo-form" novalidate style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px">
-<div style="display: flex; flex-direction: column; gap: 6px"><label for="cd-first" style="font-size: 14px; font-weight: 600">Your name</label><input id="cd-first" name="first" required autocomplete="name" style="border: 1px solid #C6D2C8; border-radius: 8px; padding: 12px 14px; min-height: 46px; font-size: 16px; background: #FFFFFF; color: #1F2A24"></div>
-<div style="display: flex; flex-direction: column; gap: 6px"><label for="cd-email" style="font-size: 14px; font-weight: 600">Work email</label><input id="cd-email" name="email" type="email" required autocomplete="email" style="border: 1px solid #C6D2C8; border-radius: 8px; padding: 12px 14px; min-height: 46px; font-size: 16px; background: #FFFFFF; color: #1F2A24"></div>
-<div style="display: flex; flex-direction: column; gap: 6px"><label for="cd-company" style="font-size: 14px; font-weight: 600">Brokerage or organization</label><input id="cd-company" name="company" required autocomplete="organization" style="border: 1px solid #C6D2C8; border-radius: 8px; padding: 12px 14px; min-height: 46px; font-size: 16px; background: #FFFFFF; color: #1F2A24"></div>
-<div style="display: flex; flex-direction: column; gap: 6px"><label for="cd-size" style="font-size: 14px; font-weight: 600">Number of agents</label><select id="cd-size" name="size" style="border: 1px solid #C6D2C8; border-radius: 8px; padding: 12px 14px; min-height: 46px; font-size: 16px; background: #FFFFFF; color: #1F2A24"><option value="">Choose one</option><option>1–10</option><option>11–50</option><option>51–200</option><option>201–1,000</option><option>1,000+</option></select></div>
-<div style="grid-column: 1 / -1; display: flex; flex-direction: column; gap: 12px">
-<button type="submit" style="background: #1F2A24; color: #FFFFFF; border: none; border-radius: 10px; padding: 16px 24px; min-height: 52px; font-size: 17px; font-weight: 700; cursor: pointer; font-family: inherit">Request my demo</button>
-<p style="font-size: 13px; line-height: 1.5; color: #566259; margin: 0">We'll use these details only to schedule your demo and will never sell them. To have it deleted, email <a href="mailto:hello@coradot.com">hello@coradot.com</a>.</p>
+<!-- SHOW WALKTHROUGH: remove the hidden attribute when a real recording is embedded in the slot below. Do not ship a fake video. -->
+<section class="sec" id="walkthrough" hidden><div class="wrap">
+  <h2>Watch a short walkthrough.</h2>
+  <p class="lede">About 5 minutes with the product, with no meeting. The recording is not embedded on this page yet.</p>
+  <!-- WALKTHROUGH SLOT: about 5 minutes. Replace this placeholder with a real embed of the product walkthrough. Do not ship a fake video. -->
+  <div class="video-slot">
+    <p class="kicker">Walkthrough placeholder</p>
+    <p>TODO: product walkthrough video, about 5 minutes. A real recording will be embedded here.</p>
+  </div>
+</div></section>
+<section class="sec" id="demo" style="border-top:1px solid #E3EBDD"><div class="wrap">
+  <h2>See Coradot on a real file.</h2>
+  <p class="lede">30 minutes. A listing and a purchase in your market, the broker view and onboarding. Book a time, or send your details below.</p>
+  <p class="more-links"><a href="/book.html" target="_blank" rel="noopener">Book a demo</a></p>
+<div class="cd-contact" style="width:100%;max-width:760px;text-align:left;background:#FFFFFF;border-radius:24px;padding:36px">
+<div class="cd-form-wrap">
+<form data-contact-form novalidate style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px">
+<div style="display:flex;flex-direction:column;gap:6px"><label for="cd-name" style="font-size:14px;font-weight:600">Your name</label><input id="cd-name" name="name" required autocomplete="name" style="border:1px solid #C6D2C8;border-radius:8px;padding:12px 14px;min-height:46px;font-size:16px;background:#FFFFFF;color:#1F2A24"></div>
+<div style="display:flex;flex-direction:column;gap:6px"><label for="cd-email" style="font-size:14px;font-weight:600">Work email</label><input id="cd-email" name="email" type="email" required autocomplete="email" style="border:1px solid #C6D2C8;border-radius:8px;padding:12px 14px;min-height:46px;font-size:16px;background:#FFFFFF;color:#1F2A24"></div>
+<div style="display:flex;flex-direction:column;gap:6px"><label for="cd-brokerage" style="font-size:14px;font-weight:600">Brokerage</label><input id="cd-brokerage" name="brokerage" required autocomplete="organization" style="border:1px solid #C6D2C8;border-radius:8px;padding:12px 14px;min-height:46px;font-size:16px;background:#FFFFFF;color:#1F2A24"></div>
+<div style="display:flex;flex-direction:column;gap:6px"><label for="cd-agents" style="font-size:14px;font-weight:600">Number of agents</label><select id="cd-agents" name="agentCount" style="border:1px solid #C6D2C8;border-radius:8px;padding:12px 14px;min-height:46px;font-size:16px;background:#FFFFFF;color:#1F2A24"><option value="">Choose one</option><option>1 to 10</option><option>11 to 50</option><option>51 to 200</option><option>201 to 1,000</option><option>1,000+</option></select></div>
+<div style="grid-column:1/-1;display:flex;flex-direction:column;gap:6px"><label for="cd-message" style="font-size:14px;font-weight:600">Message</label><textarea id="cd-message" name="message" required rows="4" style="border:1px solid #C6D2C8;border-radius:8px;padding:12px 14px;min-height:120px;font-size:16px;font-family:inherit;background:#FFFFFF;color:#1F2A24"></textarea></div>
+<div style="grid-column:1/-1;display:flex;flex-direction:column;gap:12px">
+<button type="submit" style="background:#1F2A24;color:#FFFFFF;border:none;border-radius:10px;padding:16px 24px;min-height:52px;font-size:17px;font-weight:700;cursor:pointer;font-family:inherit">Send message</button>
+<p style="font-size:13px;line-height:1.5;color:#566259;margin:0">We'll use these details only to reply to you and will never sell them. To have them deleted, email <a href="mailto:hello@coradot.com">hello@coradot.com</a>.</p>
 </div>
-<input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
-<p id="cd-error" role="alert" hidden style="grid-column:1/-1;margin:0;color:#B42318;font-size:14px;line-height:1.5">We couldn't send your request just now. Please try again, or email <a href="mailto:hello@coradot.com">hello@coradot.com</a> and we'll set up your demo.</p>
+<input class="cd-website" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+<p class="cd-error" role="alert" hidden style="grid-column:1/-1;margin:0;color:#B42318;font-size:14px;line-height:1.5">We couldn't send your message from the site. Email <a class="cd-fallback" href="mailto:yvonne@coradot.com">yvonne@coradot.com</a> and we will write back.</p>
 </form>
 </div>
-<div id="cd-thanks" hidden>
-<div role="status" style="display: flex; flex-direction: column; align-items: flex-start; gap: 16px; padding: 24px 0">
-<div style="width: 56px; height: 56px; border-radius: 50%; background: #DDEBC8; display: flex; align-items: center; justify-content: center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1E7A52" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></div>
-<h3 style="font-family: 'Bricolage Grotesque', Georgia, serif; font-weight: 500; font-size: 30px; margin: 0">Thanks. We'll be in touch.</h3>
-<p style="font-size: 17px; line-height: 1.6; color: #566259; margin: 0">Someone from our team will email you within one business day to find a time.</p>
-<button type="button" id="cd-reset" style="background: transparent; color: #1E7A52; border: 1px solid #1E7A52; border-radius: 10px; padding: 12px 20px; min-height: 44px; font-size: 15px; font-weight: 600; cursor: pointer; font-family: inherit">Submit another request</button>
+<div class="cd-thanks" hidden>
+<div role="status" style="display:flex;flex-direction:column;align-items:flex-start;gap:16px;padding:24px 0">
+<div style="width:56px;height:56px;border-radius:50%;background:#DDEBC8;display:flex;align-items:center;justify-content:center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1E7A52" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></div>
+<h3 style="font-family:Georgia,serif;font-weight:500;font-size:30px;margin:0">Thanks. We'll be in touch.</h3>
+<p style="font-size:17px;line-height:1.6;color:#566259;margin:0">Someone from our team will email you within one business day.</p>
+<button type="button" class="cd-reset" style="background:transparent;color:#1E7A52;border:1px solid #1E7A52;border-radius:10px;padding:12px 20px;min-height:44px;font-size:15px;font-weight:600;cursor:pointer;font-family:inherit">Send another message</button>
 </div>
 </div>
 </div>
@@ -145,42 +195,7 @@
   <span>&copy; 2026 Coradot Technologies, Inc. &middot; 8 The Green, Ste R, Dover, DE 19901</span>
   <span style="display:flex;gap:20px;flex-wrap:wrap"><a href="/guides.html">Guides</a><a href="https://app.coradot.com/legal#privacy">Privacy</a><a href="https://app.coradot.com/legal#terms">Terms</a><a href="https://www.linkedin.com/company/coradot">LinkedIn</a><a href="mailto:hello@coradot.com">hello@coradot.com</a></span>
 </div></div></footer>
-<script>
-(function () {
-  var form = document.getElementById('cd-demo-form');
-  var wrap = document.getElementById('cd-form-wrap');
-  var thanks = document.getElementById('cd-thanks');
-  // Demo requests are sent to the Coradot app, which emails hello@coradot.com.
-  var errEl = document.getElementById('cd-error');
-  form.addEventListener('submit', function (e) {
-    e.preventDefault();
-    var bad = null, MSG = { first: 'Enter your name.', email: 'Enter a work email like name@brokerage.com.', company: 'Enter your brokerage or organization.' };
-    ['first', 'email', 'company'].forEach(function (n) {
-      var el = form.elements[n], v = (el.value || '').trim(), ok = n === 'email' ? /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v) : !!v;
-      var m = document.getElementById('cd-err-' + n);
-      if (!m) { m = document.createElement('div'); m.id = 'cd-err-' + n; m.setAttribute('aria-live', 'polite'); m.style.cssText = 'color:#B42318;font-size:13px;line-height:1.4'; el.parentNode.appendChild(m); el.setAttribute('aria-describedby', m.id); }
-      m.textContent = ok ? '' : MSG[n]; el.setAttribute('aria-invalid', ok ? 'false' : 'true'); el.style.borderColor = ok ? '#C6D2C8' : '#B42318';
-      if (!ok && !bad) bad = el;
-    });
-    if (bad) { bad.focus(); return; }
-    if (form.elements['_honey'] && form.elements['_honey'].value) { wrap.hidden = true; thanks.hidden = false; return; }   // a bot filled the hidden field
-    var btn = form.querySelector('button[type="submit"]'), label = btn.textContent;
-    btn.disabled = true; btn.textContent = 'Sending\u2026'; errEl.hidden = true;
-    var data = {};
-    new FormData(form).forEach(function (v, k) { if (k !== '_honey') data[k] = v; });
-    try { var q = new URLSearchParams(location.search); ['utm_source','utm_medium','utm_campaign','utm_term','utm_content'].forEach(function (k) { if (q.get(k)) data[k] = q.get(k); }); if (document.referrer) data.referrer = new URL(document.referrer).hostname; data.landing = location.pathname; } catch (_) {}
-    data._honey = (form.elements['_honey'] && form.elements['_honey'].value) || '';
-    fetch('https://app.coradot.com/api/public/demo-request', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) })
-      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
-      .then(function (x) { if (x.ok && x.j.ok) { wrap.hidden = true; thanks.hidden = false; if (window.gtag) gtag('event', 'generate_lead', { form: 'demo_request' }); } else { throw new Error('not accepted'); } })
-      .catch(function () { errEl.hidden = false; })
-      .then(function () { btn.disabled = false; btn.textContent = label; });
-  });
-  document.getElementById('cd-reset').addEventListener('click', function () {
-    form.reset(); thanks.hidden = true; wrap.hidden = false;
-  });
-})();
-</script>
+<script src="/contact-form.js" defer></script>
 <script src="/menu.js" defer></script>
 </body>
 </html>

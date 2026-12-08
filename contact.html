@@ -13,7 +13,7 @@
   window.gtag = gtag;
   gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'granted' });
   var keep = new URLSearchParams();
-  try { new URLSearchParams(location.search).forEach(function (v, k) { if (/^utm_[a-z]+$/.test(k)) keep.set(k, v); }); } catch (e) {}
+  new URLSearchParams(location.search).forEach(function (v, k) { if (/^utm_[a-z]+$/.test(k)) keep.set(k, v); });
   var q = keep.toString();
   gtag('js', new Date());
   gtag('config', 'G-LFZK9JT8XX', { page_location: location.origin + location.pathname + (q ? '?' + q : ''), allow_google_signals: false, allow_ad_personalization_signals: false });
@@ -23,22 +23,23 @@
     var a = e.target.closest && e.target.closest('a[href]'); if (!a) return;
     var h = a.getAttribute('href') || '';
     if (/app\.coradot\.com\/signin/.test(h)) gtag('event', 'login_click');
-    else if (/^mailto:/.test(h)) gtag('event', 'contact_click', { method: 'email' });
   });
 })();
 </script>
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Contact Coradot</title>
-<meta name="description" content="Questions about Coradot transaction management for your brokerage, MLS or association? Email hello@coradot.com or request a demo.">
+<meta name="description" content="Questions about Coradot for your brokerage? Email hello@coradot.com, send a message, or book a 30-minute demo.">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M25 8.5A11 11 0 1 0 25 23.5' fill='none' stroke='%231F2A24' stroke-width='2.6' stroke-linecap='round'/%3E%3Ccircle cx='25' cy='8.5' r='2.6' fill='%231E7A52'/%3E%3Ccircle cx='16' cy='16' r='2.6' fill='%231E7A52'/%3E%3Ccircle cx='25' cy='23.5' r='2.6' fill='%231F2A24'/%3E%3C/svg%3E">
 <link rel="canonical" href="https://coradot.com/contact.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Coradot">
 <meta property="og:title" content="Contact Coradot">
-<meta property="og:description" content="Questions about Coradot transaction management for your brokerage, MLS or association? Email hello@coradot.com or request a demo.">
+<meta property="og:description" content="Questions about Coradot for your brokerage? Email hello@coradot.com, send a message, or book a 30-minute demo.">
 <meta property="og:url" content="https://coradot.com/contact.html">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Contact Coradot">
+<meta name="twitter:description" content="Questions about Coradot for your brokerage? Email hello@coradot.com, send a message, or book a 30-minute demo.">
 <meta property="og:image" content="https://coradot.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -50,14 +51,15 @@
 </head>
 <body>
 <header><div class="wrap">
-  <nav class="nav"><a class="logo" href="/">Coradot</a><div class="menu"><a href="/">Home</a><a href="/product.html">Product</a><a href="/pricing.html">Pricing</a><a href="/about.html">About</a><a href="/contact.html" class="on">Contact</a><a href="https://app.coradot.com/signin">Sign in</a><a class="cta" href="/#demo">Request a demo</a></div></nav>
+  <nav class="nav"><a class="logo" href="/">Coradot</a><div class="menu"><a href="/">Home</a><a href="/product.html">Product</a><a href="/pricing.html">Pricing</a><a href="/about.html">About</a><a href="/contact.html" class="on">Contact</a><a href="https://app.coradot.com/signin">Sign in</a><a class="cta" href="/book.html" target="_blank" rel="noopener">Book a demo</a></div></nav>
 </div></header>
 <main>
 <section class="sec"><div class="wrap">
   <h1>Contact.</h1>
-  <p class="lede">The fastest way to reach us is a demo request. For anything else, email us.</p>
+  <p class="lede">Book a demo, send a message, or email us.</p>
   <div class="grid">
-    <div class="box"><b>Request a demo</b><p>30 minutes on a real file in your market. <a href="/#demo">Send a request</a></p></div>
+    <div class="box"><b>Book a demo</b><p>30 minutes on a real file in your market. <a href="/book.html" target="_blank" rel="noopener">Book a demo</a></p></div>
+    <div class="box"><b>Send a message</b><p>Tell us about your brokerage. <a href="#contact-form" data-cta="contact">Go to the form</a></p></div>
     <div class="box"><b>Email</b><p><a href="mailto:hello@coradot.com">hello@coradot.com</a></p></div>
     <div class="box"><b>Address</b><p>Coradot Technologies, Inc.<br>8 The Green, Ste R, Dover, DE 19901</p></div>
   </div>
@@ -70,15 +72,47 @@
     <li>Roughly how many agents are on your roster.</li>
     <li>Which forms and which transaction types you run today.</li>
   </ul>
-  <p style="margin-top:18px">We answer within one business day. If you would like to see Coradot on a real file, <a href="/#demo">request a demo</a>.</p>
+  <p style="margin-top:18px">We answer within one business day.</p>
+  <p class="more-links"><a href="/book.html" target="_blank" rel="noopener">Book a demo</a><a href="#contact-form" data-cta="contact">Send your details</a></p>
 </div></section>
 
+<section class="sec" id="contact-form"><div class="wrap">
+  <h2>Send a message.</h2>
+  <p class="lede">Tell us about your brokerage. We write back within one business day.</p>
+<div class="cd-contact" style="width:100%;max-width:760px;text-align:left;background:#FFFFFF;border-radius:24px;padding:36px">
+<div class="cd-form-wrap">
+<form data-contact-form novalidate style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px">
+<div style="display:flex;flex-direction:column;gap:6px"><label for="ct-name" style="font-size:14px;font-weight:600">Your name</label><input id="ct-name" name="name" required autocomplete="name" style="border:1px solid #C6D2C8;border-radius:8px;padding:12px 14px;min-height:46px;font-size:16px;background:#FFFFFF;color:#1F2A24"></div>
+<div style="display:flex;flex-direction:column;gap:6px"><label for="ct-email" style="font-size:14px;font-weight:600">Work email</label><input id="ct-email" name="email" type="email" required autocomplete="email" style="border:1px solid #C6D2C8;border-radius:8px;padding:12px 14px;min-height:46px;font-size:16px;background:#FFFFFF;color:#1F2A24"></div>
+<div style="display:flex;flex-direction:column;gap:6px"><label for="ct-brokerage" style="font-size:14px;font-weight:600">Brokerage</label><input id="ct-brokerage" name="brokerage" required autocomplete="organization" style="border:1px solid #C6D2C8;border-radius:8px;padding:12px 14px;min-height:46px;font-size:16px;background:#FFFFFF;color:#1F2A24"></div>
+<div style="display:flex;flex-direction:column;gap:6px"><label for="ct-agents" style="font-size:14px;font-weight:600">Number of agents</label><select id="ct-agents" name="agentCount" style="border:1px solid #C6D2C8;border-radius:8px;padding:12px 14px;min-height:46px;font-size:16px;background:#FFFFFF;color:#1F2A24"><option value="">Choose one</option><option>1 to 10</option><option>11 to 50</option><option>51 to 200</option><option>201 to 1,000</option><option>1,000+</option></select></div>
+<div style="grid-column:1/-1;display:flex;flex-direction:column;gap:6px"><label for="ct-message" style="font-size:14px;font-weight:600">Message</label><textarea id="ct-message" name="message" required rows="4" style="border:1px solid #C6D2C8;border-radius:8px;padding:12px 14px;min-height:120px;font-size:16px;font-family:inherit;background:#FFFFFF;color:#1F2A24"></textarea></div>
+<div style="grid-column:1/-1;display:flex;flex-direction:column;gap:12px">
+<button type="submit" style="background:#1F2A24;color:#FFFFFF;border:none;border-radius:10px;padding:16px 24px;min-height:52px;font-size:17px;font-weight:700;cursor:pointer;font-family:inherit">Send message</button>
+<p style="font-size:13px;line-height:1.5;color:#566259;margin:0">We'll use these details only to reply to you and will never sell them. To have them deleted, email <a href="mailto:hello@coradot.com">hello@coradot.com</a>.</p>
+</div>
+<input class="cd-website" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+<p class="cd-error" role="alert" hidden style="grid-column:1/-1;margin:0;color:#B42318;font-size:14px;line-height:1.5">We couldn't send your message from the site. Email <a class="cd-fallback" href="mailto:yvonne@coradot.com">yvonne@coradot.com</a> and we will write back.</p>
+</form>
+</div>
+<div class="cd-thanks" hidden>
+<div role="status" style="display:flex;flex-direction:column;align-items:flex-start;gap:16px;padding:24px 0">
+<div style="width:56px;height:56px;border-radius:50%;background:#DDEBC8;display:flex;align-items:center;justify-content:center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1E7A52" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></div>
+<h3 style="font-family:Georgia,serif;font-weight:500;font-size:30px;margin:0">Thanks. We'll be in touch.</h3>
+<p style="font-size:17px;line-height:1.6;color:#566259;margin:0">Someone from our team will email you within one business day.</p>
+<button type="button" class="cd-reset" style="background:transparent;color:#1E7A52;border:1px solid #1E7A52;border-radius:10px;padding:12px 20px;min-height:44px;font-size:15px;font-weight:600;cursor:pointer;font-family:inherit">Send another message</button>
+</div>
+</div>
+</div>
+
+</div></section>
 </main>
 <footer><div class="wrap"><div class="row">
   <span>&copy; 2026 Coradot Technologies, Inc. &middot; 8 The Green, Ste R, Dover, DE 19901</span>
   <span style="display:flex;gap:20px;flex-wrap:wrap"><a href="/guides.html">Guides</a><a href="https://app.coradot.com/legal#privacy">Privacy</a><a href="https://app.coradot.com/legal#terms">Terms</a><a href="https://www.linkedin.com/company/coradot">LinkedIn</a><a href="mailto:hello@coradot.com">hello@coradot.com</a></span>
 </div></div></footer>
 
+<script src="/contact-form.js" defer></script>
 <script src="/menu.js" defer></script>
 </body>
 </html>

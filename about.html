@@ -13,7 +13,7 @@
   window.gtag = gtag;
   gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'granted' });
   var keep = new URLSearchParams();
-  try { new URLSearchParams(location.search).forEach(function (v, k) { if (/^utm_[a-z]+$/.test(k)) keep.set(k, v); }); } catch (e) {}
+  new URLSearchParams(location.search).forEach(function (v, k) { if (/^utm_[a-z]+$/.test(k)) keep.set(k, v); });
   var q = keep.toString();
   gtag('js', new Date());
   gtag('config', 'G-LFZK9JT8XX', { page_location: location.origin + location.pathname + (q ? '?' + q : ''), allow_google_signals: false, allow_ad_personalization_signals: false });
@@ -23,22 +23,23 @@
     var a = e.target.closest && e.target.closest('a[href]'); if (!a) return;
     var h = a.getAttribute('href') || '';
     if (/app\.coradot\.com\/signin/.test(h)) gtag('event', 'login_click');
-    else if (/^mailto:/.test(h)) gtag('event', 'contact_click', { method: 'email' });
   });
 })();
 </script>
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>About Coradot: Transaction Management for Brokerages</title>
-<meta name="description" content="Coradot Technologies, Inc. builds one governed workspace where a brokerage runs every transaction from signed agreement to closing.">
+<title>About Coradot: One Accountable System for Brokerages</title>
+<meta name="description" content="Coradot Technologies, Inc. builds one accountable system for independent brokerages, from the executed agreement to closing.">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M25 8.5A11 11 0 1 0 25 23.5' fill='none' stroke='%231F2A24' stroke-width='2.6' stroke-linecap='round'/%3E%3Ccircle cx='25' cy='8.5' r='2.6' fill='%231E7A52'/%3E%3Ccircle cx='16' cy='16' r='2.6' fill='%231E7A52'/%3E%3Ccircle cx='25' cy='23.5' r='2.6' fill='%231F2A24'/%3E%3C/svg%3E">
 <link rel="canonical" href="https://coradot.com/about.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Coradot">
-<meta property="og:title" content="About Coradot: Transaction Management for Brokerages">
-<meta property="og:description" content="Coradot Technologies, Inc. builds one governed workspace where a brokerage runs every transaction from signed agreement to closing.">
+<meta property="og:title" content="About Coradot: One Accountable System for Brokerages">
+<meta property="og:description" content="Coradot Technologies, Inc. builds one accountable system for independent brokerages, from the executed agreement to closing.">
 <meta property="og:url" content="https://coradot.com/about.html">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="About Coradot: One Accountable System for Brokerages">
+<meta name="twitter:description" content="Coradot Technologies, Inc. builds one accountable system for independent brokerages, from the executed agreement to closing.">
 <meta property="og:image" content="https://coradot.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -50,23 +51,23 @@
 </head>
 <body>
 <header><div class="wrap">
-  <nav class="nav"><a class="logo" href="/">Coradot</a><div class="menu"><a href="/">Home</a><a href="/product.html">Product</a><a href="/pricing.html">Pricing</a><a href="/about.html" class="on">About</a><a href="/contact.html">Contact</a><a href="https://app.coradot.com/signin">Sign in</a><a class="cta" href="/#demo">Request a demo</a></div></nav>
+  <nav class="nav"><a class="logo" href="/">Coradot</a><div class="menu"><a href="/">Home</a><a href="/product.html">Product</a><a href="/pricing.html">Pricing</a><a href="/about.html" class="on">About</a><a href="/contact.html">Contact</a><a href="https://app.coradot.com/signin">Sign in</a><a class="cta" href="/book.html" target="_blank" rel="noopener">Book a demo</a></div></nav>
 </div></header>
 <main>
 <section class="sec"><div class="wrap">
   <h1>About Coradot.</h1>
-  <p class="lede">Coradot is the agreement-to-close operating system for brokerages. We build one governed workspace where a transaction runs from the signed agreement to the closing table.</p>
+  <p class="lede">Coradot Technologies, Inc. builds one accountable system for independent brokerages of about 10 to 50 agents. Coradot gives a brokerage control over the whole transaction lifecycle, from the executed agreement to closing.</p>
 </div></section>
 <section class="sec"><div class="wrap">
   <h2>What Coradot does</h2>
-  <p class="lede" style="margin-bottom:12px">Coradot gives a brokerage one governed place to run every transaction. Each side of a deal runs as a Stream, opened from the signed listing or purchase agreement, using only the forms the brokerage approved. Signatures, deadlines and the parties involved are tied to the file, the broker reviews at the checkpoints that matter, and every file closes with locked documents and a complete record.</p>
+  <p class="lede" style="margin-bottom:12px">Each side of a deal runs as a Stream, opened from the signed listing or purchase agreement, using only the forms the brokerage approved. Signatures, deadlines, and the parties involved are tied to the file. The broker approves, flags, or holds at the checkpoints that matter, and every file closes with locked documents and a complete record.</p>
   <h2 style="margin-top:28px">Who we serve</h2>
   <div class="grid" style="margin-top:12px">
     <div class="box"><b>Brokerages</b><p>Brokers and managing brokers who answer for every file their agents produce.</p></div>
     <div class="box"><b>Agents and transaction coordinators</b><p>The people who move each deal from agreement to closing and need one clear path to follow.</p></div>
     <div class="box"><b>MLSs, associations and form owners</b><p>The organizations whose forms brokerages use, and who need to know which version is in use.</p></div>
   </div>
-  <p style="margin-top:22px"><a href="/product.html">How it works</a> &nbsp;&middot;&nbsp; <a href="/pricing.html">Pricing</a> &nbsp;&middot;&nbsp; <a href="/guides.html">Guides for brokerages</a></p>
+  <p class="more-links" style="margin-top:22px"><a href="/product.html">How it works</a><a href="/pricing.html">Pricing</a><a href="/guides.html">Guides for brokerages</a></p>
 </div></section>
 <section class="sec alt"><div class="wrap">
   <h2>What we believe</h2>
@@ -74,7 +75,7 @@
     <div class="box"><b>The broker is in charge</b><p>Brokers decide which forms are used, who reviews what and when a file can move. The software enforces it.</p></div>
     <div class="box"><b>The file is the truth</b><p>Status, signatures, deadlines and approvals live in the transaction itself, not in inboxes.</p></div>
     <div class="box"><b>Records that hold up</b><p>Executed documents are locked, every action is attributable and every file ends with a complete record.</p></div>
-    <div class="box"><b>Plain pricing</b><p>One bill to the brokerage. Agents are never billed and commissions are never touched.</p></div>
+    <div class="box"><b>One bill to the brokerage</b><p>Agents are never billed and commissions are never touched. Priced per brokerage, and sized for independent firms of about 10 to 50 agents.</p></div>
   </div>
 </div></section>
 <section class="sec"><div class="wrap">
@@ -82,7 +83,7 @@
   <p class="lede" style="margin-bottom:6px">Coradot Technologies, Inc.</p>
   <p style="margin:0;color:#566259">8 The Green, Ste R, Dover, DE 19901</p>
   <p style="margin:16px 0 0"><a href="mailto:hello@coradot.com">hello@coradot.com</a></p>
-  <p style="margin-top:28px"><a class="btn" href="/#demo">Request a demo</a></p>
+  <p class="hero-actions" style="margin-top:28px"><a class="btn" href="/book.html" target="_blank" rel="noopener">Book a demo</a><a class="btn-ghost" href="/contact.html#contact-form" data-cta="contact">Send a message</a></p>
 </div></section>
 </main>
 <footer><div class="wrap"><div class="row">

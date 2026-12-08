@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book a demo</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<script src="/site-config.js"></script>
+<script>
+var bookingUrl = window.CORADOT_BOOK_DEMO_URL || "";
+if (bookingUrl.indexOf("https://") === 0 && bookingUrl.indexOf("PLACEHOLDER") === -1) location.replace(bookingUrl);
+</script>
+</head>
+<body>
+<main style="padding:24px;font:16px/1.55 system-ui,-apple-system,sans-serif;color:#1F2A24">
+<p>Opening the booking page.</p>
+<p><a id="book-demo" rel="noopener" style="display:inline-flex;align-items:center;min-height:44px;color:#1E7A52">Book a demo</a></p>
+</main>
+<script>
+var link = document.getElementById("book-demo");
+var bookingUrl = window.CORADOT_BOOK_DEMO_URL || "";
+if (link && bookingUrl) link.href = bookingUrl;
+</script>
+</body>
+</html>

@@ -13,7 +13,7 @@
   window.gtag = gtag;
   gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'granted' });
   var keep = new URLSearchParams();
-  try { new URLSearchParams(location.search).forEach(function (v, k) { if (/^utm_[a-z]+$/.test(k)) keep.set(k, v); }); } catch (e) {}
+  new URLSearchParams(location.search).forEach(function (v, k) { if (/^utm_[a-z]+$/.test(k)) keep.set(k, v); });
   var q = keep.toString();
   gtag('js', new Date());
   gtag('config', 'G-LFZK9JT8XX', { page_location: location.origin + location.pathname + (q ? '?' + q : ''), allow_google_signals: false, allow_ad_personalization_signals: false });
@@ -23,22 +23,23 @@
     var a = e.target.closest && e.target.closest('a[href]'); if (!a) return;
     var h = a.getAttribute('href') || '';
     if (/app\.coradot\.com\/signin/.test(h)) gtag('event', 'login_click');
-    else if (/^mailto:/.test(h)) gtag('event', 'contact_click', { method: 'email' });
   });
 })();
 </script>
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Coradot Pricing: Transaction Management Plans</title>
-<meta name="description" content="Plans from $799 a month base plus $49 per agent seat. Agents are never billed, and the first 3 completed Streams are waived.">
+<title>Coradot Pricing for Independent Brokerages</title>
+<meta name="description" content="Priced per brokerage and sized for independent firms of about 10 to 50 agents. One bill to the brokerage. Guided setup, not a long implementation project.">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M25 8.5A11 11 0 1 0 25 23.5' fill='none' stroke='%231F2A24' stroke-width='2.6' stroke-linecap='round'/%3E%3Ccircle cx='25' cy='8.5' r='2.6' fill='%231E7A52'/%3E%3Ccircle cx='16' cy='16' r='2.6' fill='%231E7A52'/%3E%3Ccircle cx='25' cy='23.5' r='2.6' fill='%231F2A24'/%3E%3C/svg%3E">
 <link rel="canonical" href="https://coradot.com/pricing.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Coradot">
-<meta property="og:title" content="Coradot Pricing: Transaction Management Plans">
-<meta property="og:description" content="Plans from $799 a month base plus $49 per agent seat. Agents are never billed, and the first 3 completed Streams are waived.">
+<meta property="og:title" content="Coradot Pricing for Independent Brokerages">
+<meta property="og:description" content="Priced per brokerage and sized for independent firms of about 10 to 50 agents. One bill to the brokerage. Guided setup, not a long implementation project.">
 <meta property="og:url" content="https://coradot.com/pricing.html">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Coradot Pricing for Independent Brokerages">
+<meta name="twitter:description" content="Priced per brokerage and sized for independent firms of about 10 to 50 agents. One bill to the brokerage. Guided setup, not a long implementation project.">
 <meta property="og:image" content="https://coradot.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -50,40 +51,23 @@
 </head>
 <body>
 <header><div class="wrap">
-  <nav class="nav"><a class="logo" href="/">Coradot</a><div class="menu"><a href="/">Home</a><a href="/product.html">Product</a><a href="/pricing.html" class="on">Pricing</a><a href="/about.html">About</a><a href="/contact.html">Contact</a><a href="https://app.coradot.com/signin">Sign in</a><a class="cta" href="/#demo">Request a demo</a></div></nav>
+  <nav class="nav"><a class="logo" href="/">Coradot</a><div class="menu"><a href="/">Home</a><a href="/product.html">Product</a><a href="/pricing.html" class="on">Pricing</a><a href="/about.html">About</a><a href="/contact.html">Contact</a><a href="https://app.coradot.com/signin">Sign in</a><a class="cta" href="/book.html" target="_blank" rel="noopener">Book a demo</a></div></nav>
 </div></header>
 <main>
 <section class="sec"><div class="wrap">
-  <h1>Pricing.</h1>
-  <p class="lede">Every charge is billed to the brokerage on one account. Agents are never billed, and Coradot never deducts from a commission.</p>
-  <div class="credit"><h2>Your first 3 completed Streams are on us, if you use them within 60 days of approval.</h2><p style="margin:0">Each new brokerage on a Coradot license has the $49 completed-Stream fee waived on its first 3 completed Streams. The platform base and agent seats bill as normal.</p></div>
-  <h2>How it adds up</h2>
-  <div class="grid" style="margin:16px 0 36px">
-    <div class="box"><b>Platform base</b><p>A monthly amount set by the size of your brokerage.</p></div>
-    <div class="box"><b>$49 per agent seat</b><p>Per enabled agent, per month, on every plan.</p></div>
-    <div class="box"><b>$49 per completed Stream</b><p>For each buyer-side or seller-side Stream that is successfully completed.</p></div>
-    <div class="box"><b>Signature included</b><p>A pooled monthly allowance on every plan. $1.50 for each envelope beyond it.</p></div>
+  <h1>Pricing for independent brokerages.</h1>
+  <p class="lede">Coradot is priced per brokerage, and sized for independent firms of about 10 to 50 agents. Setup for a firm of this size is guided configuration of your brokerage, approved forms, roles, and review points. It is not a long implementation project.</p>
+  <h2>One bill, to the brokerage</h2>
+  <div class="grid" style="margin:16px 0 28px">
+    <div class="box"><b>Billed to the brokerage</b><p>Every charge is on one brokerage account. Agents are never billed.</p></div>
+    <div class="box"><b>Commissions stay put</b><p>Coradot never deducts from a commission.</p></div>
+    <div class="box"><b>Sized for the firm</b><p>The agreement follows the size of the brokerage. This page is written for firms of about 10 to 50 agents.</p></div>
+    <div class="box"><b>Guided setup</b><p>We set up your brokerage, approved forms, roles, and review points, then add your agents.</p></div>
   </div>
-  <h2>Broker plans</h2>
-  <div class="scroll"><table>
-    <tr><th></th><th>Essential</th><th>Growth</th><th>Scale</th><th>Enterprise</th></tr>
-    <tr><td>Best for</td><td>Boutique brokerages</td><td>Growing brokerages</td><td>Regional brokerages</td><td>Large and multi-office firms</td></tr>
-    <tr><td>Agent seats</td><td>1 &ndash; 50</td><td>51 &ndash; 200</td><td>201 &ndash; 500</td><td>501 and up</td></tr>
-    <tr><td>Platform base / month</td><td>$799</td><td>$1,499</td><td>$2,999</td><td>Custom</td></tr>
-    <tr><td>Agent seat / month</td><td>$49</td><td>$49</td><td>$49</td><td>$49</td></tr>
-    <tr><td>Completed Stream</td><td>$49</td><td>$49</td><td>$49</td><td>$49</td></tr>
-    <tr><td>First 3 completed Streams</td><td>Waived</td><td>Waived</td><td>Waived</td><td>Waived</td></tr>
-    <tr><td>Signature envelopes / month</td><td>100</td><td>300</td><td>750</td><td>Contracted</td></tr>
-    <tr><td>Additional envelope</td><td>$1.50</td><td>$1.50</td><td>$1.50</td><td>Contracted</td></tr>
-    <tr><td>Implementation (one time)</td><td>$2,500</td><td>$7,500</td><td>$15,000</td><td>From $30,000</td></tr>
-    <tr><td>Onboarding</td><td>Guided setup</td><td>Light implementation</td><td>Optional implementation</td><td>Enterprise onboarding</td></tr>
-  </table></div>
-  <h2 style="margin-top:40px">An example</h2>
-  <p class="lede" style="margin-bottom:0">An Essential brokerage with 20 agents and 6 completed sides in a month: $799 base + 20 &times; $49 seats ($980) + 6 &times; $49 ($294) = <b>$2,073</b>. In its launch month, 3 of those sides are waived, so it is <b>$1,926</b>.</p>
-  <h2 style="margin-top:40px">For MLSs, associations and national brands: Enterprise OS</h2>
-  <p class="lede" style="margin-bottom:0">This is a separate offer from the Enterprise broker plan above: white-label, a dedicated Cora, custom infrastructure and service levels. Priced by statement of work, from $100,000.</p>
-  <p style="margin-top:32px"><a class="btn" href="/#demo">Request a demo</a></p>
-  <p style="color:#566259;font-size:14px;margin-top:24px">All prices are in US dollars. Taxes are added where required. Final terms are in the signed order form.</p>
+  <h2>Larger firms and form owners</h2>
+  <p class="lede">Brokerages above that range are scoped with you, including onboarding. MLSs, associations, and national brands are a separate offer, Enterprise OS: white-label, a dedicated Cora, custom infrastructure, and service levels, scoped with you.</p>
+  <p class="hero-actions"><a class="btn" href="/book.html" target="_blank" rel="noopener">Book a demo</a><a class="btn-ghost" href="/contact.html#contact-form" data-cta="contact">Send a message</a></p>
+  <p style="color:#566259;font-size:15px;margin-top:24px">Charges are in US dollars. Taxes are added where required. Final terms are in the signed order form. A demo is 30 minutes on a listing and a purchase in your market, with the broker view and onboarding.</p>
 </div></section>
 </main>
 <footer><div class="wrap"><div class="row">

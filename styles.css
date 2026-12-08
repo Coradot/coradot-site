@@ -71,8 +71,8 @@ a.card:hover b{color:#1E7A52}
 .video-slot p{margin:0;max-width:62ch;font-size:17px;line-height:1.5}
 .video-slot .kicker{color:#DDEBC8}
 #walkthrough,#demo,#product-screens,#systems,#agents,#form-owners{scroll-margin-top:20px}
-#cd-form-wrap a,details a{display:inline-flex;align-items:center;min-height:44px}
-a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #1E7A52;outline-offset:3px}
+.cd-form-wrap a,details a{display:inline-flex;align-items:center;min-height:44px}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid #1E7A52;outline-offset:3px}
 a[href="/book.html"]{position:relative}
 .sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 @media(max-width:640px){

@@ -23,7 +23,6 @@
     var a = e.target.closest && e.target.closest('a[href]'); if (!a) return;
     var h = a.getAttribute('href') || '';
     if (/app\.coradot\.com\/signin/.test(h)) gtag('event', 'login_click');
-    else if (/^mailto:/.test(h)) gtag('event', 'contact_click', { method: 'email' });
   });
 })();
 </script>
@@ -45,7 +44,7 @@
 <meta name="twitter:image" content="https://coradot.com/og-image.png">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Keep Agents, Lenders and Title Aligned to Closing: Coradot">
 <meta name="twitter:description" content="How brokerages keep agents, clients, lenders and title on the same page through closing: one directory, shared facts, milestones and clean handoffs.">
 <link rel="stylesheet" href="/styles.css">

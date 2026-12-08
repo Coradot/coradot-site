@@ -1,5 +1,5 @@
 /* Phone navigation: under 640px the links fold into a Menu button; "Book a demo" stays visible.
-   The booking URL itself is only in /book.html. */
+   The booking URL itself is the one line in /site-config.js, read by /book.html. */
 (function () {
   var nav = document.querySelector('.nav'), menu = nav && nav.querySelector('.menu');
   if (menu) {
@@ -21,7 +21,12 @@
     a.appendChild(s);
   });
   document.addEventListener('click', function (e) {
-    var a = e.target.closest && e.target.closest('a[href="/book.html"]');
-    if (a && window.gtag) gtag('event', 'book_demo_click');
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a || !window.gtag) return;
+    var h = a.getAttribute('href') || '';
+    var cta = a.getAttribute('data-cta') || '';
+    if (h.indexOf('/book.html') !== -1 || cta === 'book_demo') gtag('event', 'book_demo');
+    else if (/walkthrough/.test(h) || cta === 'watch_walkthrough') gtag('event', 'watch_walkthrough');
+    else if (/^mailto:/.test(h) || cta === 'contact') gtag('event', 'contact');
   });
 })();

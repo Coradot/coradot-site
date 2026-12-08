@@ -23,7 +23,6 @@
     var a = e.target.closest && e.target.closest('a[href]'); if (!a) return;
     var h = a.getAttribute('href') || '';
     if (/app\.coradot\.com\/signin/.test(h)) gtag('event', 'login_click');
-    else if (/^mailto:/.test(h)) gtag('event', 'contact_click', { method: 'email' });
   });
 })();
 </script>
@@ -161,27 +160,28 @@
   <h2 id="demo" style="margin-top:40px">See Coradot on a real file.</h2>
   <p class="lede">30 minutes. A listing and a purchase in your market, the broker view and onboarding. Book a time, or send your details below.</p>
   <p class="more-links"><a href="/book.html" target="_blank" rel="noopener">Book a demo</a></p>
-<div style="width: 100%; max-width: 760px; text-align: left; background: #FFFFFF; border-radius: 24px; padding: 36px">
-<div id="cd-form-wrap">
-<form id="cd-demo-form" novalidate style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px">
-<div style="display: flex; flex-direction: column; gap: 6px"><label for="cd-first" style="font-size: 14px; font-weight: 600">Your name</label><input id="cd-first" name="first" required autocomplete="name" style="border: 1px solid #C6D2C8; border-radius: 8px; padding: 12px 14px; min-height: 46px; font-size: 16px; background: #FFFFFF; color: #1F2A24"></div>
-<div style="display: flex; flex-direction: column; gap: 6px"><label for="cd-email" style="font-size: 14px; font-weight: 600">Work email</label><input id="cd-email" name="email" type="email" required autocomplete="email" style="border: 1px solid #C6D2C8; border-radius: 8px; padding: 12px 14px; min-height: 46px; font-size: 16px; background: #FFFFFF; color: #1F2A24"></div>
-<div style="display: flex; flex-direction: column; gap: 6px"><label for="cd-company" style="font-size: 14px; font-weight: 600">Brokerage or organization</label><input id="cd-company" name="company" required autocomplete="organization" style="border: 1px solid #C6D2C8; border-radius: 8px; padding: 12px 14px; min-height: 46px; font-size: 16px; background: #FFFFFF; color: #1F2A24"></div>
-<div style="display: flex; flex-direction: column; gap: 6px"><label for="cd-size" style="font-size: 14px; font-weight: 600">Number of agents</label><select id="cd-size" name="size" style="border: 1px solid #C6D2C8; border-radius: 8px; padding: 12px 14px; min-height: 46px; font-size: 16px; background: #FFFFFF; color: #1F2A24"><option value="">Choose one</option><option>1 to 10</option><option>11 to 50</option><option>51 to 200</option><option>201 to 1,000</option><option>1,000+</option></select></div>
-<div style="grid-column: 1 / -1; display: flex; flex-direction: column; gap: 12px">
-<button type="submit" style="background: #1F2A24; color: #FFFFFF; border: none; border-radius: 10px; padding: 16px 24px; min-height: 52px; font-size: 17px; font-weight: 700; cursor: pointer; font-family: inherit">Request my demo</button>
-<p style="font-size: 13px; line-height: 1.5; color: #566259; margin: 0">We'll use these details only to schedule your demo and will never sell them. To have it deleted, email <a href="mailto:hello@coradot.com">hello@coradot.com</a>.</p>
+<div class="cd-contact" style="width:100%;max-width:760px;text-align:left;background:#FFFFFF;border-radius:24px;padding:36px">
+<div class="cd-form-wrap">
+<form data-contact-form novalidate style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px">
+<div style="display:flex;flex-direction:column;gap:6px"><label for="cd-name" style="font-size:14px;font-weight:600">Your name</label><input id="cd-name" name="name" required autocomplete="name" style="border:1px solid #C6D2C8;border-radius:8px;padding:12px 14px;min-height:46px;font-size:16px;background:#FFFFFF;color:#1F2A24"></div>
+<div style="display:flex;flex-direction:column;gap:6px"><label for="cd-email" style="font-size:14px;font-weight:600">Work email</label><input id="cd-email" name="email" type="email" required autocomplete="email" style="border:1px solid #C6D2C8;border-radius:8px;padding:12px 14px;min-height:46px;font-size:16px;background:#FFFFFF;color:#1F2A24"></div>
+<div style="display:flex;flex-direction:column;gap:6px"><label for="cd-brokerage" style="font-size:14px;font-weight:600">Brokerage</label><input id="cd-brokerage" name="brokerage" required autocomplete="organization" style="border:1px solid #C6D2C8;border-radius:8px;padding:12px 14px;min-height:46px;font-size:16px;background:#FFFFFF;color:#1F2A24"></div>
+<div style="display:flex;flex-direction:column;gap:6px"><label for="cd-agents" style="font-size:14px;font-weight:600">Number of agents</label><select id="cd-agents" name="agentCount" style="border:1px solid #C6D2C8;border-radius:8px;padding:12px 14px;min-height:46px;font-size:16px;background:#FFFFFF;color:#1F2A24"><option value="">Choose one</option><option>1 to 10</option><option>11 to 50</option><option>51 to 200</option><option>201 to 1,000</option><option>1,000+</option></select></div>
+<div style="grid-column:1/-1;display:flex;flex-direction:column;gap:6px"><label for="cd-message" style="font-size:14px;font-weight:600">Message</label><textarea id="cd-message" name="message" required rows="4" style="border:1px solid #C6D2C8;border-radius:8px;padding:12px 14px;min-height:120px;font-size:16px;font-family:inherit;background:#FFFFFF;color:#1F2A24"></textarea></div>
+<div style="grid-column:1/-1;display:flex;flex-direction:column;gap:12px">
+<button type="submit" style="background:#1F2A24;color:#FFFFFF;border:none;border-radius:10px;padding:16px 24px;min-height:52px;font-size:17px;font-weight:700;cursor:pointer;font-family:inherit">Send message</button>
+<p style="font-size:13px;line-height:1.5;color:#566259;margin:0">We'll use these details only to reply to you and will never sell them. To have them deleted, email <a href="mailto:hello@coradot.com">hello@coradot.com</a>.</p>
 </div>
-<input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
-<p id="cd-error" role="alert" hidden style="grid-column:1/-1;margin:0;color:#B42318;font-size:14px;line-height:1.5">We couldn't send your request from the site. Email <a id="cd-fallback" href="mailto:yvonne@coradot.com">yvonne@coradot.com</a> and we will set up your demo.</p>
+<input class="cd-website" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+<p class="cd-error" role="alert" hidden style="grid-column:1/-1;margin:0;color:#B42318;font-size:14px;line-height:1.5">We couldn't send your message from the site. Email <a class="cd-fallback" href="mailto:yvonne@coradot.com">yvonne@coradot.com</a> and we will write back.</p>
 </form>
 </div>
-<div id="cd-thanks" hidden>
-<div role="status" style="display: flex; flex-direction: column; align-items: flex-start; gap: 16px; padding: 24px 0">
-<div style="width: 56px; height: 56px; border-radius: 50%; background: #DDEBC8; display: flex; align-items: center; justify-content: center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1E7A52" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></div>
-<h3 style="font-family: Georgia, serif; font-weight: 500; font-size: 30px; margin: 0">Thanks. We'll be in touch.</h3>
-<p style="font-size: 17px; line-height: 1.6; color: #566259; margin: 0">Someone from our team will email you within one business day to find a time.</p>
-<button type="button" id="cd-reset" style="background: transparent; color: #1E7A52; border: 1px solid #1E7A52; border-radius: 10px; padding: 12px 20px; min-height: 44px; font-size: 15px; font-weight: 600; cursor: pointer; font-family: inherit">Submit another request</button>
+<div class="cd-thanks" hidden>
+<div role="status" style="display:flex;flex-direction:column;align-items:flex-start;gap:16px;padding:24px 0">
+<div style="width:56px;height:56px;border-radius:50%;background:#DDEBC8;display:flex;align-items:center;justify-content:center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1E7A52" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></div>
+<h3 style="font-family:Georgia,serif;font-weight:500;font-size:30px;margin:0">Thanks. We'll be in touch.</h3>
+<p style="font-size:17px;line-height:1.6;color:#566259;margin:0">Someone from our team will email you within one business day.</p>
+<button type="button" class="cd-reset" style="background:transparent;color:#1E7A52;border:1px solid #1E7A52;border-radius:10px;padding:12px 20px;min-height:44px;font-size:15px;font-weight:600;cursor:pointer;font-family:inherit">Send another message</button>
 </div>
 </div>
 </div>
@@ -191,60 +191,7 @@
   <span>&copy; 2026 Coradot Technologies, Inc. &middot; 8 The Green, Ste R, Dover, DE 19901</span>
   <span style="display:flex;gap:20px;flex-wrap:wrap"><a href="/guides.html">Guides</a><a href="https://app.coradot.com/legal#privacy">Privacy</a><a href="https://app.coradot.com/legal#terms">Terms</a><a href="https://www.linkedin.com/company/coradot">LinkedIn</a><a href="mailto:hello@coradot.com">hello@coradot.com</a></span>
 </div></div></footer>
-<script>
-(function () {
-  var form = document.getElementById('cd-demo-form');
-  var wrap = document.getElementById('cd-form-wrap');
-  var thanks = document.getElementById('cd-thanks');
-  // Posts to the Coradot contact API. An email key is not configured yet, so none is sent.
-  // If that request does not succeed, the browser opens a message to yvonne@coradot.com.
-  var errEl = document.getElementById('cd-error');
-  var fallbackLink = document.getElementById('cd-fallback');
-  form.addEventListener('submit', function (e) {
-    e.preventDefault();
-    var bad = null, MSG = { first: 'Enter your name.', email: 'Enter a work email like name@brokerage.com.', company: 'Enter your brokerage or organization.' };
-    ['first', 'email', 'company'].forEach(function (n) {
-      var el = form.elements[n], v = (el.value || '').trim(), ok = n === 'email' ? /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v) : !!v;
-      var m = document.getElementById('cd-err-' + n);
-      if (!m) { m = document.createElement('div'); m.id = 'cd-err-' + n; m.setAttribute('aria-live', 'polite'); m.style.cssText = 'color:#B42318;font-size:13px;line-height:1.4'; el.parentNode.appendChild(m); el.setAttribute('aria-describedby', m.id); }
-      m.textContent = ok ? '' : MSG[n]; el.setAttribute('aria-invalid', ok ? 'false' : 'true'); el.style.borderColor = ok ? '#C6D2C8' : '#B42318';
-      if (!ok && !bad) bad = el;
-    });
-    if (bad) { bad.focus(); return; }
-    if (form.elements['_honey'] && form.elements['_honey'].value) { wrap.hidden = true; thanks.hidden = false; return; }   // a bot filled the hidden field
-    var btn = form.querySelector('button[type="submit"]'), label = btn.textContent;
-    btn.disabled = true; btn.textContent = 'Sending\u2026'; errEl.hidden = true;
-    var data = {};
-    new FormData(form).forEach(function (v, k) { if (k !== '_honey') data[k] = v; });
-    var q = new URLSearchParams(location.search);
-    ['utm_source','utm_medium','utm_campaign','utm_term','utm_content'].forEach(function (k) { if (q.get(k)) data[k] = q.get(k); });
-    data.landing = location.pathname;
-    if (document.referrer) {
-      var ref = document.referrer.match(/^https?:\/\/([^\/]+)/i);
-      if (ref) data.referrer = ref[1];
-    }
-    data._honey = (form.elements['_honey'] && form.elements['_honey'].value) || '';
-    function fallback() {
-      var lines = ['Name: ' + (data.first || ''), 'Work email: ' + (data.email || ''), 'Brokerage or organization: ' + (data.company || ''), 'Number of agents: ' + (data.size || '')];
-      var href = 'mailto:yvonne@coradot.com?subject=' + encodeURIComponent('Coradot demo request') + '&body=' + encodeURIComponent(lines.join('\n'));
-      if (fallbackLink) fallbackLink.href = href;
-      errEl.hidden = false;
-      window.location.href = href;
-    }
-    fetch('https://app.coradot.com/api/contact', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) })
-      .then(function (r) {
-        if (!r.ok) { fallback(); return; }
-        wrap.hidden = true; thanks.hidden = false;
-        if (window.gtag) gtag('event', 'generate_lead', { form: 'contact' });
-      })
-      .catch(function () { fallback(); })
-      .then(function () { btn.disabled = false; btn.textContent = label; });
-  });
-  document.getElementById('cd-reset').addEventListener('click', function () {
-    form.reset(); thanks.hidden = true; wrap.hidden = false;
-  });
-})();
-</script>
+<script src="/contact-form.js" defer></script>
 <script src="/menu.js" defer></script>
 </body>
 </html>

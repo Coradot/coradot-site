@@ -23,7 +23,6 @@
     var a = e.target.closest && e.target.closest('a[href]'); if (!a) return;
     var h = a.getAttribute('href') || '';
     if (/app\.coradot\.com\/signin/.test(h)) gtag('event', 'login_click');
-    else if (/^mailto:/.test(h)) gtag('event', 'contact_click', { method: 'email' });
   });
 })();
 </script>
@@ -39,6 +38,8 @@
 <meta property="og:description" content="Priced per brokerage and sized for independent firms of about 10 to 50 agents. One bill to the brokerage. Guided setup, not a long implementation project.">
 <meta property="og:url" content="https://coradot.com/pricing.html">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Coradot Pricing for Independent Brokerages">
+<meta name="twitter:description" content="Priced per brokerage and sized for independent firms of about 10 to 50 agents. One bill to the brokerage. Guided setup, not a long implementation project.">
 <meta property="og:image" content="https://coradot.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">

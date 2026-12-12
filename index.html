@@ -330,6 +330,43 @@
       border-radius: var(--radius-pill);
     }
 
+    /* Hero fills the first screen; Cora's live dot; small-caps label */
+    #view-home > section:first-child { min-height: calc(100vh - 73px); display: flex; align-items: center; padding: 40px 0; }
+    #view-home > section:first-child .container { width: 100%; }
+    .eyebrow.sc { text-transform: none; font-variant: small-caps; font-size: 15px; letter-spacing: 0.07em; font-weight: 700; padding: 6px 16px; }
+    .live-dot { position: relative; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #34D399; flex: none; }
+    .live-dot::after { content: ""; position: absolute; inset: 0; border-radius: 50%; background: #34D399; animation: livepulse 1.8s ease-out infinite; }
+    @keyframes livepulse { 0% { transform: scale(1); opacity: .6; } 100% { transform: scale(3.3); opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .live-dot::after { animation: none; } }
+    .hero-grid { gap: 56px; }
+    .hero-grid h1 { font-size: clamp(36px, 4.6vw, 56px); line-height: 1.06; }
+    .hero-grid .lead { font-size: 18px; }
+    .cora-live { display: inline-flex; align-items: center; gap: 8px; background: rgba(27,94,67,.35); border: 1px solid #2E8B63; color: #A7F3D0; padding: 4px 12px; border-radius: 999px; font-size: 12px; font-weight: 600; }
+    .stream-preview .sp-head { background: var(--bg-dark); color: #fff; padding: 22px 24px; }
+    .sp-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; font-size: 12.5px; color: #B8C2BB; margin-bottom: 16px; }
+    .sp-head b { display: block; font-size: 22px; line-height: 1.2; margin-bottom: 4px; }
+    .sp-head small { color: #B8C2BB; font-size: 13.5px; }
+    .sp-bar { height: 6px; border-radius: 99px; background: rgba(255,255,255,.14); margin-top: 16px; overflow: hidden; }
+    .sp-bar i { display: block; height: 100%; width: 80%; background: #34D399; border-radius: 99px; }
+    .sp-body { padding: 22px 24px 24px; }
+    .sp-hint { font-size: 11.5px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 10px; }
+    .sp-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+    .sp-chip { font: 600 13px/1.2 inherit; padding: 8px 14px; border-radius: 999px; border: 1px solid var(--border-subtle); background: var(--bg-page); color: var(--text-secondary); cursor: pointer; }
+    .sp-chip.flag { background: var(--amber-bg); color: var(--amber-text); border-color: #F0D9A8; }
+    .sp-chip.on { background: var(--green-primary); color: #fff; border-color: var(--green-primary); }
+    .sp-chip.flag.on { background: var(--amber-text); border-color: var(--amber-text); }
+    .sp-chip:focus-visible { outline: 2px solid var(--green-primary); outline-offset: 2px; }
+    .sp-detail { border: 1px solid var(--border-subtle); border-radius: 12px; padding: 16px 18px; background: #FCFBF9; margin-bottom: 18px; min-height: 128px; }
+    .sp-detail .tag { display: inline-block; font-size: 11px; font-weight: 700; padding: 3px 10px; border-radius: 999px; margin-bottom: 8px; background: var(--green-tint); color: var(--green-primary); }
+    .sp-detail .tag.flag { background: var(--amber-bg); color: var(--amber-text); }
+    .sp-detail b { display: block; font-size: 15.5px; margin-bottom: 4px; }
+    .sp-detail p { font-size: 14px; color: var(--text-secondary); margin: 0; line-height: 1.55; }
+    .sp-gates { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+    .sp-gate { border: 1px solid var(--border-subtle); border-radius: 10px; padding: 10px 6px; text-align: center; font-size: 12px; font-weight: 600; color: var(--text-secondary); background: #FCFBF9; }
+    .sp-gate small { display: block; font-weight: 500; color: var(--text-muted); font-size: 11px; margin-top: 2px; }
+    .sp-gate.ok { color: var(--green-primary); } .sp-gate.warn { color: var(--amber-text); border-color: #F0D9A8; background: var(--amber-bg); }
+    @media (max-width: 900px) { #view-home > section:first-child { min-height: 0; padding: 32px 0 48px; } .sp-gates { grid-template-columns: repeat(2, 1fr); } }
+
     /* Grids & Cards */
     .grid-4 {
       display: grid;
@@ -555,7 +592,7 @@
     <section>
       <div class="container hero-grid">
         <div>
-          <span class="eyebrow">Agreement-to-Close Brokerage OS</span>
+          <span class="eyebrow sc">Agreement-to-Close Brokerage OS</span>
           <h1>Every transaction, supervised start to finish.</h1>
           <p class="lead">
             Approved forms, signatures, deadlines and broker oversight in one governed workspace.
@@ -570,35 +607,28 @@
           </div>
         </div>
 
-        <!-- Interactive Live Stream Preview -->
-        <div class="stream-preview" aria-label="Interactive Stream Workspace Preview">
-          <div class="stream-topbar">
-            <span><strong>Stream #408</strong> · 4140 Parker Rd, Washington, DC</span>
-            <span class="stream-badge">Supervised · Step 4 of 5</span>
+        <!-- Interactive sample Stream (sample data) -->
+        <div class="stream-preview" aria-label="Sample Stream workspace">
+          <div class="sp-head">
+            <div class="sp-top"><span>Coradot / Streams / Buyer</span><span class="cora-live"><span class="live-dot" aria-hidden="true"></span>Cora active</span></div>
+            <b>4140 Parker Rd, Washington, DC</b>
+            <small>Sample Stream #408 · Buyer side · Supervised · Step 4 of 5</small>
+            <div class="sp-bar" role="img" aria-label="Step 4 of 5"><i></i></div>
           </div>
-          <div class="stream-body">
-            <div class="stream-tabs">
-              <button class="stream-tab active" type="button" onclick="switchPreviewTab('forms', this)">Approved Forms (4)</button>
-              <button class="stream-tab" type="button" onclick="switchPreviewTab('review', this)">Broker Gate</button>
-              <button class="stream-tab" type="button" onclick="switchPreviewTab('deadlines', this)">Deadlines</button>
+          <div class="sp-body">
+            <div class="sp-hint">Click an item to see how it is supervised</div>
+            <div class="sp-chips" id="sp-chips">
+              <button type="button" class="sp-chip flag on" data-k="flag">Signature check: initials missing</button>
+              <button type="button" class="sp-chip" data-k="rep">Buyer Representation Agreement</button>
+              <button type="button" class="sp-chip" data-k="contract">Sales Contract</button>
+              <button type="button" class="sp-chip" data-k="env">Signature envelope</button>
             </div>
-            <div id="preview-content">
-              <div class="stream-row">
-                <span><strong>DC Buyer Representation Agreement</strong> · v2026.2</span>
-                <span class="pill-ok">5-Point Approved</span>
-              </div>
-              <div class="stream-row">
-                <span><strong>GCAAR Regional Sales Contract</strong> · Ratified</span>
-                <span class="pill-ok">Terms Locked</span>
-              </div>
-              <div class="stream-row">
-                <span><strong>Jurisdictional Disclosure Addendum</strong></span>
-                <span class="pill-flag">Flagged: Buyer #2 Role Unsigned</span>
-              </div>
-              <div class="stream-row">
-                <span><strong>Coradot Signature Envelope</strong> · SHA-256 Chain</span>
-                <span class="pill-ok">3 of 3 Signed</span>
-              </div>
+            <div class="sp-detail" id="sp-detail" aria-live="polite"></div>
+            <div class="sp-gates">
+              <div class="sp-gate ok">Opened<small>Forms in use</small></div>
+              <div class="sp-gate ok">Forms set<small>4 of 4 approved</small></div>
+              <div class="sp-gate warn">Signatures<small>1 initial needed</small></div>
+              <div class="sp-gate">Broker gate<small>Waiting</small></div>
             </div>
           </div>
         </div>
@@ -687,7 +717,7 @@
         </div>
         <div style="margin-top: 24px; display: flex; gap: 20px;">
           <a href="#product" class="link-underline" data-route="product">See how a Stream runs</a>
-          <a href="#pricing" class="link-underline" data-route="pricing">See pricing</a>
+          <a href="#pricing" class="link-underline" data-route="pricing">Request pricing</a>
         </div>
       </div>
     </section>
@@ -802,120 +832,25 @@
   <main id="view-pricing" class="view">
     <section>
       <div class="container">
-        <span class="eyebrow">Brokerage Pricing · Price Book v12</span>
-        <h1>Billed to the brokerage. Never deducted from commissions.</h1>
-        <p class="lead">
-          Every charge is billed to the brokerage on one master account. Agents are never billed, never asked for a payment method,
-          and your first 3 completed Streams are waived within 60 days of approval.
-        </p>
-
-        <div style="overflow-x: auto;">
-          <table class="pricing-table">
-            <thead>
-              <tr>
-                <th>Plan Feature</th>
-                <th>Essential<br><span style="font-weight: 400; color: var(--text-secondary);">1–50 agents</span></th>
-                <th>Growth<br><span style="font-weight: 400; color: var(--text-secondary);">51–200 agents</span></th>
-                <th>Scale<br><span style="font-weight: 400; color: var(--text-secondary);">201–500 agents</span></th>
-                <th>Enterprise<br><span style="font-weight: 400; color: var(--text-secondary);">501+ agents</span></th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><strong>Platform base / month</strong></td>
-                <td><strong>$799</strong></td>
-                <td><strong>$1,499</strong></td>
-                <td><strong>$2,999</strong></td>
-                <td><strong>Custom</strong></td>
-              </tr>
-              <tr>
-                <td><strong>Agent seat / month</strong></td>
-                <td>$49</td>
-                <td>$49</td>
-                <td>$49</td>
-                <td>$49</td>
-              </tr>
-              <tr>
-                <td><strong>Completed Stream (per side)</strong></td>
-                <td>$49</td>
-                <td>$49</td>
-                <td>$49</td>
-                <td>$49</td>
-              </tr>
-              <tr>
-                <td><strong>First 3 completed Streams</strong></td>
-                <td>Waived</td>
-                <td>Waived</td>
-                <td>Waived</td>
-                <td>Waived</td>
-              </tr>
-              <tr>
-                <td><strong>Signature envelopes / month</strong></td>
-                <td>100 included ($1.50 extra)</td>
-                <td>300 included ($1.50 extra)</td>
-                <td>750 included ($1.50 extra)</td>
-                <td>Contracted</td>
-              </tr>
-              <tr>
-                <td><strong>Implementation (one time)</strong></td>
-                <td>$2,500 (Self-service)</td>
-                <td>$7,500 (Light)</td>
-                <td>$15,000 (Optional)</td>
-                <td>From $30,000</td>
-              </tr>
-              <tr>
-                <td><strong>Included capabilities</strong></td>
-                <td>Core intake, verified form selection, broker queue, basic Stream launch</td>
-                <td>Advanced workflows, roles, exports and signature</td>
-                <td>Automation, analytics, integrations</td>
-                <td>SSO, API, custom reporting, enterprise onboarding</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-
-        <!-- Interactive Monthly Brokerage Estimator -->
-        <div class="calc-box">
-          <h3>Interactive Monthly Brokerage Estimator</h3>
-          <p style="font-size: 14px; color: var(--text-secondary);">Estimate your monthly brokerage total based on enabled agent seats, completed sides, and monthly Signature envelopes.</p>
-
-          <div class="calc-controls">
-            <div class="calc-field">
-              <label for="calc-agents">Enabled Agent Seats: <span id="val-agents">20</span></label>
-              <input type="range" id="calc-agents" min="1" max="500" value="20" oninput="updatePricingCalc()" />
-            </div>
-            <div class="calc-field">
-              <label for="calc-streams">Completed Streams / mo: <span id="val-streams">6</span></label>
-              <input type="range" id="calc-streams" min="0" max="200" value="6" oninput="updatePricingCalc()" />
-            </div>
-            <div class="calc-field">
-              <label for="calc-envelopes">Signature Envelopes / mo: <span id="val-envelopes">90</span></label>
-              <input type="range" id="calc-envelopes" min="0" max="1500" step="10" value="90" oninput="updatePricingCalc()" />
-            </div>
-          </div>
-
-          <div style="margin-bottom: 16px;">
-            <label style="font-size: 13px; font-weight: 600; display: inline-flex; align-items: center; gap: 8px; cursor: pointer;">
-              <input type="checkbox" id="calc-launch" onchange="updatePricingCalc()" />
-              Apply New Brokerage Launch Credit (waives first 3 completed Streams)
-            </label>
-          </div>
-
-          <div class="calc-result">
-            <div>
-              <div style="font-size: 12px; font-weight: 600; color: var(--green-primary); text-transform: uppercase;" id="calc-tier">Essential Plan (1–50 seats)</div>
-              <div style="font-size: 13px; color: var(--text-secondary); margin-top: 4px;" id="calc-breakdown">$799 base + 20 seats ($980) + 6 completed Streams ($294) + $0 envelope overage</div>
-            </div>
-            <div style="text-align: right;">
-              <div style="font-size: 28px; font-weight: 700;" id="calc-total">$2,073 / mo</div>
-              <div style="font-size: 12px; color: var(--text-muted);">USD · Excluding taxes &amp; one-time implementation</div>
-            </div>
-          </div>
-        </div>
-
-        <div class="card" style="margin-top: 24px;">
-          <h3>Enterprise OS Custom (MLSs, Associations &amp; National Brands)</h3>
-          <p>White-label deployment, dedicated Cora rule configuration, custom infrastructure, and service levels—priced by statement of work starting from <strong>$100,000</strong>.</p>
+        <span class="eyebrow">Brokerage pricing</span>
+        <h1>Request brokerage pricing &amp; a demo.</h1>
+        <p class="lead">Pricing is set for your brokerage and your states. Tell us about your organization and we will send your pricing and walk you through a live Stream configured with your brokerage&rsquo;s forms.</p>
+        <div class="form-card">
+          <form id="pricing-request-form" onsubmit="submitPricingRequest(event)">
+            <div class="form-group"><label for="pr-name">Full name *</label><input type="text" id="pr-name" required placeholder="Jordan Mercer" /></div>
+            <div class="form-group"><label for="pr-email">Work email *</label><input type="email" id="pr-email" required placeholder="jordan@mercerrealty.com" /></div>
+            <div class="form-group"><label for="pr-org">Brokerage or organization *</label><input type="text" id="pr-org" required placeholder="Mercer Realty Group" /></div>
+            <div class="form-group"><label for="pr-size">Organization type &amp; size *</label>
+              <select id="pr-size" required>
+                <option value="broker_owner|Brokerage, 10 to 50 agents">Brokerage — 10 to 50 agents</option>
+                <option value="broker_owner|Brokerage, 51 to 250 agents">Brokerage — 51 to 250 agents</option>
+                <option value="broker_owner|Brokerage, 250+ agents">Brokerage — 250+ agents</option>
+                <option value="agent_team|Real estate team or transaction coordinator">Real Estate Team / Transaction Coordinator</option>
+                <option value="form_owner|MLS, association or form owner">MLS, Association, or Form Owner</option>
+              </select></div>
+            <button type="submit" id="pr-btn" class="btn btn-primary" style="width: 100%;">Request pricing &amp; schedule walkthrough</button>
+            <div id="pr-status" class="status-banner" role="status"></div>
+          </form>
         </div>
       </div>
     </section>
@@ -1060,75 +995,20 @@
       if (validViews.indexOf(initial) !== -1) navigateTo(initial);
     }
 
-    // Interactive Stream Preview Tabs on Home
-    var previewTabs = {
-      forms: [
-        { title: "DC Buyer Representation Agreement · v2026.2", badge: "5-Point Approved", ok: true },
-        { title: "GCAAR Regional Sales Contract · Ratified", badge: "Terms Locked", ok: true },
-        { title: "Jurisdictional Disclosure Addendum", badge: "Flagged: Missing Initial", ok: false },
-        { title: "Coradot Signature Envelope · SHA-256 Chain", badge: "3 of 3 Signed", ok: true }
-      ],
-      review: [
-        { title: "Broker Gate 1: Buyer Agreement 5-Point Check", badge: "Verified by Broker", ok: true },
-        { title: "Broker Gate 2: Licence & Jurisdiction Check (DC)", badge: "Active & Verified", ok: true },
-        { title: "Broker Gate 3: Pre-Close Exception Hold", badge: "1 Flag Pending", ok: false }
-      ],
-      deadlines: [
-        { title: "Earnest Money Deposit Receipt", badge: "Completed on Time", ok: true },
-        { title: "Home Inspection Contingency Window", badge: "Cleared · Sept 18", ok: true },
-        { title: "Settlement & Completion Certificate", badge: "Scheduled · Oct 02", ok: true }
-      ]
+    // Sample Stream on the home page: click an item to see how it is supervised
+    var SP = {
+      flag: { tag: 'Signature check', flag: true, t: 'Jurisdictional Disclosure Addendum', d: 'Buyer #2 initials are missing on Section C (page 2). The broker gate cannot be cleared until they are added. Cora flagged this for broker review.' },
+      rep: { tag: 'Approved', t: 'DC Buyer Representation Agreement · v2026.2', d: 'The current version from your brokerage\u2019s approved form set, in use on this file.' },
+      contract: { tag: 'Ratified · terms locked', t: 'GCAAR Regional Sales Contract', d: 'Ratified. The terms are locked, so any later change is recorded as a change.' },
+      env: { tag: '3 of 3 signed', t: 'Coradot Signature envelope', d: 'Every signer and the order they signed in are kept with the file, with a SHA-256 record chain.' }
     };
-
-    function switchPreviewTab(key, btn) {
-      document.querySelectorAll(".stream-tab").forEach(function (t) { t.classList.remove("active"); });
-      btn.classList.add("active");
-      var rows = previewTabs[key] || previewTabs.forms;
-      var container = document.getElementById("preview-content");
-      container.innerHTML = rows.map(function (r) {
-        return '<div class="stream-row"><span><strong>' + r.title + '</strong></span>' +
-          '<span class="' + (r.ok ? 'pill-ok' : 'pill-flag') + '">' + r.badge + '</span></div>';
-      }).join("");
+    function showSp(k) {
+      var x = SP[k], el = document.getElementById('sp-detail');
+      el.innerHTML = '<span class="tag' + (x.flag ? ' flag' : '') + '">' + x.tag + '</span><b>' + x.t + '</b><p>' + x.d + '</p>';
+      document.querySelectorAll('#sp-chips .sp-chip').forEach(function (c) { c.classList.toggle('on', c.getAttribute('data-k') === k); });
     }
-
-    // Price Book v12 Calculator
-    function updatePricingCalc() {
-      var agents = parseInt(document.getElementById("calc-agents").value, 10);
-      var streams = parseInt(document.getElementById("calc-streams").value, 10);
-      var envelopes = parseInt(document.getElementById("calc-envelopes").value, 10);
-      var launchCredit = document.getElementById("calc-launch").checked;
-
-      document.getElementById("val-agents").textContent = agents;
-      document.getElementById("val-streams").textContent = streams;
-      document.getElementById("val-envelopes").textContent = envelopes;
-
-      var tierName = "Essential Plan (1–50 seats)";
-      var base = 799;
-      var includedEnv = 100;
-
-      if (agents > 200) {
-        tierName = "Scale Plan (201–500 seats)";
-        base = 2999;
-        includedEnv = 750;
-      } else if (agents > 50) {
-        tierName = "Growth Plan (51–200 seats)";
-        base = 1499;
-        includedEnv = 300;
-      }
-
-      var seatCost = agents * 49;
-      var billableStreams = launchCredit ? Math.max(0, streams - 3) : streams;
-      var streamCost = billableStreams * 49;
-      var extraEnv = Math.max(0, envelopes - includedEnv);
-      var envCost = extraEnv * 1.5;
-      var total = base + seatCost + streamCost + envCost;
-
-      document.getElementById("calc-tier").textContent = tierName;
-      document.getElementById("calc-breakdown").textContent =
-        "$" + base.toLocaleString() + " base + " + agents + " seats ($" + seatCost.toLocaleString() + ") + " +
-        billableStreams + " billed Streams ($" + streamCost.toLocaleString() + ") + $" + envCost.toLocaleString() + " envelope overage";
-      document.getElementById("calc-total").textContent = "$" + total.toLocaleString() + " / mo";
-    }
+    document.getElementById('sp-chips').addEventListener('click', function (e) { var b = e.target.closest('.sp-chip'); if (b) showSp(b.getAttribute('data-k')); });
+    showSp('flag');
 
     // Live Demo Request Submission -> POST https://app.coradot.com/api/public/demo-request
     function submitDemoRequest(e) {
@@ -1168,6 +1048,22 @@
           btn.disabled = false;
           btn.textContent = "Request a demo";
         });
+    }
+    // Pricing request -> same intake as demo requests, marked as a pricing request
+    function submitPricingRequest(e) {
+      e.preventDefault();
+      var btn = document.getElementById("pr-btn"), st = document.getElementById("pr-status"), label = btn.textContent;
+      var parts = document.getElementById("pr-size").value.split("|");
+      var payload = { name: document.getElementById("pr-name").value.trim(), email: document.getElementById("pr-email").value.trim(),
+        company: document.getElementById("pr-org").value.trim(), role: parts[0], notes: "PRICING REQUEST. " + parts[1] };
+      btn.disabled = true; btn.textContent = "Sending..."; st.className = "status-banner"; st.textContent = "";
+      fetch("https://app.coradot.com/api/public/demo-request", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(payload) })
+        .then(function (res) { if (!res.ok) throw new Error("status " + res.status);
+          coradotTrack("generate_lead", { role: payload.role, kind: "pricing" });
+          st.className = "status-banner success"; st.textContent = "Request received. We will send pricing and walkthrough times to " + payload.email + " shortly.";
+          document.getElementById("pricing-request-form").reset(); })
+        .catch(function () { st.className = "status-banner error"; st.textContent = "We could not send your request just now. Please email hello@coradot.com and we will send your pricing right away."; })
+        .finally(function () { btn.disabled = false; btn.textContent = label; });
     }
   </script>
 </body>

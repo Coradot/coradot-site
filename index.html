@@ -618,14 +618,14 @@
     .mk-stats b{display:block;font-size:18px;margin-top:4px}
     .mk-note{margin-top:20px;background:rgba(245,244,239,.8);border:1px solid var(--border-subtle);border-radius:12px;padding:11px 14px;font-size:12px;font-weight:500}
     .mk-card a.link-underline{margin-top:18px;display:inline-block}
-    .mk-scope{background:#fff;border-top:1px solid var(--border-subtle);border-bottom:1px solid var(--border-subtle);padding:34px 0 30px}
-    .mk-scope-head{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;align-items:baseline;margin-bottom:18px}
+    .mk-scope{background:#fff;border-top:1px solid var(--border-subtle);border-bottom:1px solid var(--border-subtle);padding:20px 0 18px}
+    .mk-scope-head{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;align-items:baseline;margin-bottom:12px}
     .mk-scope-head .t{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--text-secondary)}
     .mk-scope-head .s{font-size:13px;color:var(--text-secondary)}
     .mk-marquee{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
-    .mk-track{display:flex;gap:10px;width:max-content;animation:mk-ltr 48s linear infinite}
+    .mk-track{display:flex;gap:10px;width:max-content;animation:mk-ltr 90s linear infinite}
     .mk-marquee:hover .mk-track{animation-play-state:paused}
-    .mk-chip{display:inline-flex;align-items:center;gap:8px;white-space:nowrap;border:1px solid var(--border-subtle);background:var(--bg-page);border-radius:999px;padding:9px 18px;font-size:14px;font-weight:600}
+    .mk-chip{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-width:150px;white-space:nowrap;border:1px solid var(--border-subtle);background:var(--bg-page);border-radius:999px;padding:5px 14px;font-size:13px;font-weight:600}
     .mk-chip em{font-style:normal;font-size:11px;font-weight:700;color:var(--green-primary);background:var(--green-tint);border-radius:6px;padding:2px 7px}
     .mk-chip.next{background:#fff;border-style:dashed;color:var(--text-secondary)}
     .mk-chip.next em{color:var(--text-secondary);background:var(--bg-alt)}
@@ -1212,7 +1212,7 @@
     var track = document.getElementById('mk-track');
     function chips(hidden) {
       return J.map(function (j) {
-        return '<span class="mk-chip' + (j[1] === 'next' ? ' next' : '') + '"' + (hidden ? ' aria-hidden="true"' : '') + '>' + j[0] + '</span>';
+        return '<span class="mk-chip' + (j[1] === 'next' ? ' next' : '') + '"' + (hidden ? ' aria-hidden="true"' : '') + '><em>' + j[0] + '</em></span>';
       }).join('');
     }
     track.innerHTML = chips(false) + chips(true) + chips(true) + chips(true);

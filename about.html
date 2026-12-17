@@ -1,7 +1,7 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
 <head>
-<meta charset="utf-8">
+  <meta charset="utf-8">
 <!-- Google Analytics 4 (G-LFZK9JT8XX): off for Global Privacy Control / Do Not Track; ads and Google signals off;
      page address sent without its query string except utm_ campaign tags -->
 <script>
@@ -28,8 +28,9 @@
 })();
 </script>
 
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>About Coradot: Transaction Management for Brokerages</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Coradot: Transaction Management for Brokerages</title>
 <meta name="description" content="Coradot is the AI-assisted transaction operating system for brokerages: Verified Authority forms, Cora AI field checks and broker review in one Stream.">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M25 8.5A11 11 0 1 0 25 23.5' fill='none' stroke='%231F2A24' stroke-width='2.6' stroke-linecap='round'/%3E%3Ccircle cx='25' cy='8.5' r='2.6' fill='%231E7A52'/%3E%3Ccircle cx='16' cy='16' r='2.6' fill='%231E7A52'/%3E%3Ccircle cx='25' cy='23.5' r='2.6' fill='%231F2A24'/%3E%3C/svg%3E">
 <link rel="canonical" href="https://coradot.com/about.html">
@@ -46,75 +47,534 @@
 <meta name="twitter:image" content="https://coradot.com/og-image.png">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="stylesheet" href="/styles.css">
+<!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'Inter', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              950: '#070E1A',
+              900: '#0B172A',
+              800: '#13233E',
+              700: '#1E3354',
+            },
+            verify: {
+              50: '#F0FDF9',
+              100: '#CCFBEF',
+              500: '#10B981',
+              600: '#0D9488',
+              700: '#0F766E',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    /* Subtle architectural grid background for hero & high-trust sections */
+    .bg-arch-grid {
+      background-size: 40px 40px;
+      background-image:
+        linear-gradient(to right, rgba(15, 23, 42, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(15, 23, 42, 0.04) 1px, transparent 1px);
+    }
+    .bg-arch-grid-dark {
+      background-size: 40px 40px;
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+    }
+    /* Custom focus/transition polish */
+    
+  </style>
 </head>
-<body>
-<header><div class="wrap">
-  <nav class="nav"><a class="logo" href="/">Coradot</a><div class="menu"><a href="/">Home</a><a href="/product.html">Product</a><a href="/pricing.html">Pricing</a><a href="/about.html" class="on">About</a><a href="/contact.html">Contact</a><a href="https://app.coradot.com/signin">Sign in</a><a class="cta" href="/#demo">Request a demo</a></div></nav>
-</div></header>
-<main>
-<section class="sec"><div class="wrap">
-  <p style="margin:0 0 14px;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#1E7A52">About Coradot</p>
-  <h1>Verified Authority for every real estate transaction.</h1>
-  <p class="lede">Coradot is the AI-assisted transaction operating system for brokerages. One governed workspace takes each deal from the signed agreement to the closing table, using only the forms your brokerage approved.</p>
-  <div class="grid" style="margin-top:28px">
-    <div class="box"><b>5-stage Stream workflow</b><p>A structured path from opening a Stream to closing the audited file.</p></div>
-    <div class="box"><b>Verified Authority form governance</b><p>Current, approved forms only, anchored to the rules your brokerage sets.</p></div>
-    <div class="box"><b>Cora AI field and signer checks</b><p>Finds empty fields and unsigned roles before the broker reviews the file.</p></div>
-    <div class="box"><b>$49 per completed side</b><p>Pricing that follows closed sides. Agents are never billed.</p></div>
-  </div>
-</div></section>
+<body class="bg-white text-slate-800 antialiased selection:bg-verify-100 selection:text-navy-900">
 
-<section class="sec alt"><div class="wrap">
-  <h2>Compliance needs clear rules, not guesswork.</h2>
-  <p class="lede">A general-purpose chatbot predicts the most likely next word. A real estate file depends on official forms, named roles and the broker's own rules. Coradot keeps the rules deterministic and uses AI only for checks you can verify.</p>
-  <div class="grid" style="margin-top:20px">
-    <div class="box"><b>Blank PDFs and generic chatbots</b>
-      <p style="margin-top:10px">Flat PDFs with no form version control.</p><p style="margin-top:10px">Prompts that can misstate a clause or a signing duty.</p><p style="margin-top:10px">Reviewers hunting for missing fields and unsigned roles at closing.</p><p style="margin-top:10px">Audit trails scattered across email, e-sign tools and folders.</p></div>
-    <div class="box" style="background:#fff;border:2px solid #1E7A52"><b style="color:#1E7A52">Coradot</b>
-      <p style="margin-top:10px">Forms your brokerage approved, at the current version.</p><p style="margin-top:10px">Rules that enforce who must sign and who must review.</p><p style="margin-top:10px">Cora AI points to empty fields; Coradot tracks every unsigned role.</p><p style="margin-top:10px">One Stream record for every file, ready for audit.</p></div>
-  </div>
-</div></section>
+  <!-- ====================================================================== -->
+  <!-- 1. NAVIGATION BAR                                                      -->
+  <!-- ====================================================================== -->
+  <header class="sticky top-0 z-40 w-full border-b border-slate-200/80 bg-white/95 backdrop-blur-md">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
+      <!-- Coradot Brand Mark -->
+      <a href="/" class="group flex items-center gap-2.5 focus:outline-none">
+        <div class="flex h-9 w-9 items-center justify-center rounded-xl bg-navy-900 shadow-sm transition-transform group-hover:scale-105">
+          <svg class="h-5 w-5 text-verify-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            <path d="m9 12 2 2 4-4" />
+          </svg>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-display text-lg font-bold tracking-tight text-navy-900 leading-none">Coradot</span>
+          <span class="text-[10px] font-semibold uppercase tracking-widest text-verify-700 mt-0.5">Verified Authority</span>
+        </div>
+      </a>
 
-<section class="sec"><div class="wrap">
-  <h2>How a Stream works</h2>
-  <p class="lede">Every deal moves through five stages, and nothing advances until the required forms, fields and signatures are accounted for.</p>
-  <div class="step"><i>1</i><div><b>Open a Stream</b><br><span style="color:#566259">Start with the property, the side you represent and the verified participants.</span></div></div>
-  <div class="step"><i>2</i><div><b>Use approved forms</b><br><span style="color:#566259">Pull the current forms your brokerage approved.</span></div></div>
-  <div class="step"><i>3</i><div><b>Track signing and unsigned roles</b><br><span style="color:#566259">Cora AI flags empty required fields while Coradot tracks every role that has not signed.</span></div></div>
-  <div class="step"><i>4</i><div><b>Broker review</b><br><span style="color:#566259">Managing brokers see structured exceptions and approve with full visibility.</span></div></div>
-  <div class="step"><i>5</i><div><b>Close the file</b><br><span style="color:#566259">Archive a locked, timestamped record for a flat $49 completed-side fee.</span></div></div>
-</div></section>
+      <!-- Desktop Navigation Links -->
+      <nav class="hidden items-center gap-8 md:flex" aria-label="Primary Navigation">
+        <a href="/" class="text-sm font-medium text-slate-600 transition-colors hover:text-navy-900">Home</a>
+        <a href="/product.html" class="text-sm font-medium text-slate-600 transition-colors hover:text-navy-900">Product</a>
+        <a href="/pricing.html" class="text-sm font-medium text-slate-600 transition-colors hover:text-navy-900">Pricing</a>
+        <a href="/about.html" class="relative text-sm font-semibold text-navy-900" aria-current="page">
+          About
+          <span class="absolute -bottom-[21px] left-0 right-0 h-0.5 rounded-full bg-verify-600"></span>
+        </a>
+        <a href="/guides.html" class="text-sm font-medium text-slate-600 transition-colors hover:text-navy-900">Guides</a>
+        <a href="/contact.html" class="text-sm font-medium text-slate-600 transition-colors hover:text-navy-900">Contact</a>
+        <a href="https://app.coradot.com/signin" class="text-sm font-medium text-slate-600 transition-colors hover:text-navy-900">Sign in</a>
+      </nav>
 
-<section class="sec alt"><div class="wrap">
-  <h2>What we believe</h2>
-  <div class="grid" style="margin-top:20px">
-    <div class="box"><b>The broker is in charge</b><p>Brokers decide which forms are used, who reviews what and when a file can move. The software enforces it.</p></div>
-    <div class="box"><b>The file is the truth</b><p>Status, signatures, deadlines and approvals live in the transaction itself, not in inboxes.</p></div>
-    <div class="box"><b>Records that hold up</b><p>Executed documents are locked, every action is attributable and every file ends with a complete record.</p></div>
-    <div class="box"><b>Respect for form authors</b><p>We work with official forms the way their owners intend, and brokerages keep their choice of how they work.</p></div>
-  </div>
-</div></section>
+      <!-- Desktop CTA Button -->
+      <div class="hidden items-center gap-3 md:flex">
+        <a href="/#demo" class="rounded-lg bg-navy-900 px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition-all hover:bg-navy-800 hover:shadow focus:outline-none focus:ring-2 focus:ring-verify-600 focus:ring-offset-2">Book a Demo</a>
+      </div>
 
-<section class="sec"><div class="wrap">
-  <h2>Built for independent brokerages</h2>
-  <p class="lede" style="margin-bottom:6px">Clear per-side pricing, structured broker review and audit readiness, without the weight of enterprise software.</p>
-  <p style="margin:22px 0 0"><a href="/product.html">How it works</a> &nbsp;&middot;&nbsp; <a href="/pricing.html">Pricing</a> &nbsp;&middot;&nbsp; <a href="/guides.html">Guides for brokerages</a></p>
-</div></section>
+      <!-- Mobile Menu Toggle -->
+      <button id="mobile-menu-btn" type="button" class="inline-flex items-center justify-center rounded-lg p-2 text-slate-600 hover:bg-slate-100 hover:text-navy-900 md:hidden" aria-label="Toggle Menu" aria-expanded="false">
+        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
 
-<section class="sec alt"><div class="wrap">
-  <h2>The company</h2>
-  <p class="lede" style="margin-bottom:6px">Coradot Technologies, Inc.</p>
-  <p style="margin:0;color:#566259">8 The Green, Ste R, Dover, DE 19901</p>
-  <p style="margin:16px 0 0"><a href="mailto:hello@coradot.com">hello@coradot.com</a></p>
-  <p style="margin-top:28px"><a class="btn" href="/#demo">Request a 15-minute walkthrough</a></p>
-</div></section>
-</main>
-<footer><div class="wrap"><div class="row">
-  <span>&copy; 2026 Coradot Technologies, Inc. &middot; 8 The Green, Ste R, Dover, DE 19901</span>
-  <span style="display:flex;gap:20px;flex-wrap:wrap"><a href="/guides.html">Guides</a><a href="https://app.coradot.com/legal#privacy">Privacy</a><a href="https://app.coradot.com/legal#terms">Terms</a><a href="https://www.linkedin.com/company/coradot">LinkedIn</a><a href="mailto:hello@coradot.com">hello@coradot.com</a></span>
-</div></div></footer>
+    <!-- Mobile Dropdown Navigation -->
+    <div id="mobile-menu" class="hidden border-t border-slate-200 bg-white px-4 pb-5 pt-3 md:hidden">
+      <div class="flex flex-col space-y-2">
+        <a href="/" class="rounded-lg px-3 py-2 text-base font-medium text-slate-600 hover:bg-slate-50 hover:text-navy-900">Home</a>
+        <a href="/product.html" class="rounded-lg px-3 py-2 text-base font-medium text-slate-600 hover:bg-slate-50 hover:text-navy-900">Product</a>
+        <a href="/pricing.html" class="rounded-lg px-3 py-2 text-base font-medium text-slate-600 hover:bg-slate-50 hover:text-navy-900">Pricing</a>
+        <a href="/about.html" class="rounded-lg bg-verify-50 px-3 py-2 text-base font-semibold text-verify-700" aria-current="page">About</a>
+        <a href="/guides.html" class="rounded-lg px-3 py-2 text-base font-medium text-slate-600 hover:bg-slate-50 hover:text-navy-900">Guides</a>
+        <a href="/contact.html" class="rounded-lg px-3 py-2 text-base font-medium text-slate-600 hover:bg-slate-50 hover:text-navy-900">Contact</a>
+        <a href="https://app.coradot.com/signin" class="rounded-lg px-3 py-2 text-base font-medium text-slate-600 hover:bg-slate-50 hover:text-navy-900">Sign in</a>
+        <a href="/#demo" class="mt-2 w-full rounded-lg bg-navy-900 px-4 py-3 text-center text-sm font-semibold text-white shadow-sm hover:bg-navy-800">Book a Demo</a>
+      </div>
+    </div>
+  </header>
 
-<script src="/menu.js" defer></script>
+  <main>
+    <!-- ====================================================================== -->
+    <!-- 2. HERO SECTION                                                        -->
+    <!-- ====================================================================== -->
+    <section class="relative overflow-hidden border-b border-slate-200 bg-slate-50 bg-arch-grid">
+      <!-- Subtle ambient accent -->
+      <div class="pointer-events-none absolute -top-24 right-0 h-96 w-96 rounded-full bg-verify-100/40 blur-3xl"></div>
+      <div class="pointer-events-none absolute bottom-0 left-0 h-72 w-72 rounded-full bg-blue-100/30 blur-3xl"></div>
+
+      <div class="relative mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-24 lg:px-8">
+        <div class="mx-auto max-w-4xl text-center">
+          <!-- Verification Badge -->
+          <div class="mb-6 inline-flex items-center gap-2 rounded-full border border-verify-600/20 bg-white px-4 py-1.5 text-xs font-semibold tracking-wide text-verify-700 shadow-sm">
+            <span class="h-2 w-2 rounded-full bg-verify-500"></span>
+            ABOUT CORADOT &bull; TRANSACTION GOVERNANCE OS
+          </div>
+
+          <h1 class="font-display text-3xl font-extrabold tracking-tight text-navy-900 sm:text-5xl lg:text-[3.35rem] lg:leading-[1.12]">
+            Built to Bring <span class="text-verify-700">Verified Authority</span> to Every Real Estate Transaction.
+          </h1>
+
+          <p class="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-slate-600 sm:text-lg">
+            Coradot is the AI-assisted residential real estate transaction operating system designed for brokerages who refuse to leave compliance to guesswork.
+          </p>
+        </div>
+
+        <!-- Crisp Key Metric / Pillar Strip -->
+        <div class="mt-14 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <div class="rounded-2xl border border-slate-200/90 bg-white p-5 shadow-sm transition-shadow hover:shadow-md">
+            <div class="flex items-center justify-between">
+              <span class="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-navy-900 text-xs font-bold text-white">01</span>
+              <svg class="h-5 w-5 text-verify-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+            </div>
+            <p class="mt-4 font-display text-base font-bold text-navy-900">5-Stage Stream Workflow</p>
+            <p class="mt-1 text-xs leading-relaxed text-slate-500">Structured lifecycle from opening a stream to closing the audited file.</p>
+          </div>
+
+          <div class="rounded-2xl border border-slate-200/90 bg-white p-5 shadow-sm transition-shadow hover:shadow-md">
+            <div class="flex items-center justify-between">
+              <span class="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-navy-900 text-xs font-bold text-white">02</span>
+              <svg class="h-5 w-5 text-verify-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+              </svg>
+            </div>
+            <p class="mt-4 font-display text-base font-bold text-navy-900">Verified Authority Form Governance</p>
+            <p class="mt-1 text-xs leading-relaxed text-slate-500">Current, approved forms anchored to the rules your brokerage sets.</p>
+          </div>
+
+          <div class="rounded-2xl border border-slate-200/90 bg-white p-5 shadow-sm transition-shadow hover:shadow-md">
+            <div class="flex items-center justify-between">
+              <span class="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-navy-900 text-xs font-bold text-white">03</span>
+              <svg class="h-5 w-5 text-verify-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+              </svg>
+            </div>
+            <p class="mt-4 font-display text-base font-bold text-navy-900">Cora AI Empty-Field &amp; Unsigned-Role Detection</p>
+            <p class="mt-1 text-xs leading-relaxed text-slate-500">Pinpoints missing entries and unsigned roles before broker review.</p>
+          </div>
+
+          <div class="rounded-2xl border border-slate-200/90 bg-white p-5 shadow-sm transition-shadow hover:shadow-md">
+            <div class="flex items-center justify-between">
+              <span class="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-verify-600 text-xs font-bold text-white">$49</span>
+              <svg class="h-5 w-5 text-verify-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z" />
+              </svg>
+            </div>
+            <p class="mt-4 font-display text-base font-bold text-navy-900">$49 Per-Side Stream Completions</p>
+            <p class="mt-1 text-xs leading-relaxed text-slate-500">Transparent, predictable pricing aligned with closed transaction sides.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================== -->
+    <!-- 3. OUR MISSION / THE PROBLEM WE SOLVE                                  -->
+    <!-- ====================================================================== -->
+    <section class="py-20 sm:py-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="mx-auto max-w-3xl text-center">
+          <p class="text-xs font-bold uppercase tracking-widest text-verify-700">Our Mission &amp; Architecture</p>
+          <h2 class="mt-3 font-display text-3xl font-bold tracking-tight text-navy-900 sm:text-4xl">
+            Real Estate Compliance Requires Deterministic Rules—Not Guesswork
+          </h2>
+          <p class="mt-4 text-base leading-relaxed text-slate-600">
+            Generic AI chatbots are probabilistic: they predict the most plausible next word. Real estate transactions rely on official forms, strict role accountability, and the broker’s own rules. Coradot separates deterministic legal governance from AI assistance so brokerages never rely on blank PDFs or vague chatbots.
+          </p>
+        </div>
+
+        <!-- Side-by-Side Comparison Matrix -->
+        <div class="mt-14 grid grid-cols-1 gap-8 lg:grid-cols-2">
+          <!-- Left Card: Probabilistic / Generic Tools -->
+          <div class="rounded-2xl border border-slate-200 bg-slate-50 p-7 sm:p-9">
+            <div class="flex items-center gap-3">
+              <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-slate-200 text-slate-600">
+                <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="font-display text-lg font-bold text-slate-800">Generic AI &amp; Blank-PDF Tools</h3>
+                <p class="text-xs font-medium text-slate-500">Probabilistic &amp; unstructured workflows</p>
+              </div>
+            </div>
+
+            <ul class="mt-7 space-y-4">
+              <li class="flex items-start gap-3">
+                <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-slate-200 text-slate-500">
+                  <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                  </svg>
+                </span>
+                <span class="text-sm leading-relaxed text-slate-600">Rely on <strong class="font-semibold text-slate-800">blank, flat PDFs</strong> with no built-in governance or form version control.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-slate-200 text-slate-500">
+                  <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                  </svg>
+                </span>
+                <span class="text-sm leading-relaxed text-slate-600">Use <strong class="font-semibold text-slate-800">vague chatbot prompts</strong> that can hallucinate clauses or misstate signing obligations.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-slate-200 text-slate-500">
+                  <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                  </svg>
+                </span>
+                <span class="text-sm leading-relaxed text-slate-600">Leave broker compliance reviewers hunting manually for <strong class="font-semibold text-slate-800">missing fields and unsigned roles</strong> at closing.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-slate-200 text-slate-500">
+                  <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                  </svg>
+                </span>
+                <span class="text-sm leading-relaxed text-slate-600">Fragmented audit trails across email threads, standalone e-sign tools, and folders.</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Right Card: Coradot Deterministic Legal-Rules Engine -->
+          <div class="relative overflow-hidden rounded-2xl border-2 border-verify-600/30 bg-white p-7 shadow-lg shadow-navy-900/5 sm:p-9">
+            <div class="absolute right-0 top-0 rounded-bl-xl bg-verify-600 px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-white">
+              Coradot Standard
+            </div>
+
+            <div class="flex items-center gap-3">
+              <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-navy-900 text-verify-500">
+                <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="font-display text-lg font-bold text-navy-900">Deterministic Legal-Rules Engine</h3>
+                <p class="text-xs font-medium text-verify-700">Verified Authority &amp; role accountability</p>
+              </div>
+            </div>
+
+            <ul class="mt-7 space-y-4">
+              <li class="flex items-start gap-3">
+                <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-verify-100 text-verify-700">
+                  <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                  </svg>
+                </span>
+                <span class="text-sm leading-relaxed text-slate-700">Built around <strong class="font-semibold text-navy-900">the forms your brokerage approved</strong>, at their current versions.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-verify-100 text-verify-700">
+                  <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                  </svg>
+                </span>
+                <span class="text-sm leading-relaxed text-slate-700">Deterministic rules enforce <strong class="font-semibold text-navy-900">strict role accountability</strong> across buyers, sellers, agents, and brokers.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-verify-100 text-verify-700">
+                  <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                  </svg>
+                </span>
+                <span class="text-sm leading-relaxed text-slate-700"><strong class="font-semibold text-navy-900">Cora AI</strong> focuses tightly on verifiable checks: flagging empty fields while Coradot tracks unsigned roles.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-verify-100 text-verify-700">
+                  <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                  </svg>
+                </span>
+                <span class="text-sm leading-relaxed text-slate-700">One unified <strong class="font-semibold text-navy-900">Stream ledger</strong> delivering audit-ready files at every closing.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================== -->
+    <!-- 4. HOW CORADOT WORKS (5-STAGE STREAM WORKFLOW)                         -->
+    <!-- ====================================================================== -->
+    <section class="border-y border-slate-200 bg-navy-900 bg-arch-grid-dark py-20 text-white sm:py-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col justify-between gap-6 md:flex-row md:items-end">
+          <div class="max-w-2xl">
+            <p class="text-xs font-bold uppercase tracking-widest text-verify-500">How Coradot Works</p>
+            <h2 class="mt-3 font-display text-3xl font-bold tracking-tight text-white sm:text-4xl">
+              The 5-Stage Stream Workflow
+            </h2>
+            <p class="mt-3 text-base leading-relaxed text-slate-300">
+              Every residential deal moves through five disciplined, auditable stages inside Coradot—ensuring nothing advances until required forms, fields, and signatures are accounted for.
+            </p>
+          </div>
+          <div class="inline-flex shrink-0 items-center gap-2 rounded-xl border border-white/15 bg-white/5 px-4 py-2.5 text-xs font-medium text-slate-200">
+            <span class="h-2 w-2 rounded-full bg-verify-500"></span>
+            Honest AI Scope: Detects empty fields &amp; tracks unsigned roles
+          </div>
+        </div>
+
+        <!-- 5-Stage Horizontal Process Diagram (Responsive Grid/Stack) -->
+        <div class="relative mt-14">
+          <!-- Connector line for desktop -->
+          <div class="pointer-events-none absolute left-0 right-0 top-9 hidden h-0.5 bg-gradient-to-r from-verify-500/20 via-verify-500/60 to-verify-500/20 lg:block"></div>
+
+          <div class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-5">
+            <!-- Stage 1 -->
+            <div class="relative rounded-2xl border border-white/10 bg-navy-800/80 p-6 transition-colors hover:border-verify-500/40">
+              <div class="relative z-10 flex h-12 w-12 items-center justify-center rounded-xl border border-verify-500/40 bg-navy-900 font-display text-lg font-bold text-verify-500 shadow-inner">
+                01
+              </div>
+              <h3 class="mt-5 font-display text-lg font-bold text-white">Open a Stream</h3>
+              <p class="mt-2 text-sm leading-relaxed text-slate-300">
+                Initialize the transaction with property details, representation side, and verified participant roles.
+              </p>
+            </div>
+
+            <!-- Stage 2 -->
+            <div class="relative rounded-2xl border border-white/10 bg-navy-800/80 p-6 transition-colors hover:border-verify-500/40">
+              <div class="relative z-10 flex h-12 w-12 items-center justify-center rounded-xl border border-verify-500/40 bg-navy-900 font-display text-lg font-bold text-verify-500 shadow-inner">
+                02
+              </div>
+              <h3 class="mt-5 font-display text-lg font-bold text-white">Use Approved Forms</h3>
+              <p class="mt-2 text-sm leading-relaxed text-slate-300">
+                Pull the current forms your brokerage approved, governed by Verified Authority rules.
+              </p>
+            </div>
+
+            <!-- Stage 3 -->
+            <div class="relative rounded-2xl border border-verify-500/50 bg-navy-800 p-6 ring-1 ring-verify-500/20">
+              <div class="relative z-10 flex h-12 w-12 items-center justify-center rounded-xl bg-verify-600 font-display text-lg font-bold text-white shadow-sm">
+                03
+              </div>
+              <h3 class="mt-5 font-display text-lg font-bold text-white">Track Signing &amp; Unsigned Roles</h3>
+              <p class="mt-2 text-sm leading-relaxed text-slate-200">
+                Cora AI flags empty required fields while Coradot continuously tracks unsigned roles across every document.
+              </p>
+            </div>
+
+            <!-- Stage 4 -->
+            <div class="relative rounded-2xl border border-white/10 bg-navy-800/80 p-6 transition-colors hover:border-verify-500/40">
+              <div class="relative z-10 flex h-12 w-12 items-center justify-center rounded-xl border border-verify-500/40 bg-navy-900 font-display text-lg font-bold text-verify-500 shadow-inner">
+                04
+              </div>
+              <h3 class="mt-5 font-display text-lg font-bold text-white">Broker Review</h3>
+              <p class="mt-2 text-sm leading-relaxed text-slate-300">
+                Managing brokers review structured exceptions and approve compliance with full visibility before closing.
+              </p>
+            </div>
+
+            <!-- Stage 5 -->
+            <div class="relative rounded-2xl border border-white/10 bg-navy-800/80 p-6 transition-colors hover:border-verify-500/40">
+              <div class="relative z-10 flex h-12 w-12 items-center justify-center rounded-xl border border-verify-500/40 bg-navy-900 font-display text-lg font-bold text-verify-500 shadow-inner">
+                05
+              </div>
+              <h3 class="mt-5 font-display text-lg font-bold text-white">Close the File</h3>
+              <p class="mt-2 text-sm leading-relaxed text-slate-300">
+                Archive the completed, timestamped transaction record at a flat $49 per-side Stream completion fee.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================== -->
+    <!-- 6. BUILT FOR OPEN COMPETITION & INDUSTRY PARTNERSHIPS                  -->
+    <!-- ====================================================================== -->
+    <section class="border-t border-slate-200 bg-slate-50 py-20 sm:py-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-center">
+          <div class="lg:col-span-5">
+            <p class="text-xs font-bold uppercase tracking-widest text-verify-700">Built for Brokerages</p>
+            <h2 class="mt-3 font-display text-3xl font-bold tracking-tight text-navy-900 sm:text-4xl">
+              Built for Open Competition &amp; Industry Alignment
+            </h2>
+            <p class="mt-4 text-base leading-relaxed text-slate-600">
+              Coradot respects the authority of official form creators and champions choice for brokerages that want modern compliance without vendor lock-in.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:col-span-7">
+            <!-- Form Authors Card -->
+            <div class="rounded-2xl border border-slate-200 bg-white p-7 shadow-sm">
+              <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-verify-50 text-verify-700">
+                <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+                </svg>
+              </div>
+              <h3 class="mt-5 font-display text-lg font-bold text-navy-900">Respect for Form Authors</h3>
+              <p class="mt-2 text-sm leading-relaxed text-slate-600">We work with official forms the way their owners intend, and brokerages keep their freedom to choose how they work.</p>
+            </div>
+
+            <!-- Independent Brokerages Card -->
+            <div class="rounded-2xl border border-slate-200 bg-white p-7 shadow-sm">
+              <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-navy-900/5 text-navy-900">
+                <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z" />
+                </svg>
+              </div>
+              <h3 class="mt-5 font-display text-lg font-bold text-navy-900">Independent Brokerages</h3>
+              <p class="mt-2 text-sm leading-relaxed text-slate-600">
+                Purpose-built for independent brokerages seeking transparent $49 per-side Stream completions, structured broker review, and crisp audit readiness without bloated enterprise software.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================== -->
+    <!-- 7. CTA SECTION                                                         -->
+    <!-- ====================================================================== -->
+    <section class="py-16 sm:py-20">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="relative overflow-hidden rounded-3xl bg-navy-900 px-6 py-14 text-center shadow-xl sm:px-12 sm:py-16">
+          <div class="pointer-events-none absolute -left-24 -top-24 h-72 w-72 rounded-full bg-verify-600/20 blur-3xl"></div>
+          <div class="pointer-events-none absolute -bottom-24 -right-24 h-72 w-72 rounded-full bg-blue-500/15 blur-3xl"></div>
+
+          <div class="relative mx-auto max-w-2xl">
+            <h2 class="font-display text-3xl font-bold tracking-tight text-white sm:text-4xl">
+              Ready to bring Verified Authority to your brokerage?
+            </h2>
+
+            <!-- Contact Details Strip -->
+            <div class="mt-6 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-sm font-medium text-slate-300">
+              <a href="mailto:hello@coradot.com" class="transition-colors hover:text-white">hello@coradot.com</a>
+              <span class="hidden text-slate-600 sm:inline">|</span>
+              <span>Coradot Technologies, Inc. &bull; 8 The Green, Ste R, Dover, DE 19901</span>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="mt-9 flex flex-col items-center justify-center gap-4 sm:flex-row">
+              <a href="/#demo" class="w-full rounded-xl bg-verify-600 px-6 py-3.5 text-center text-sm font-semibold text-white shadow-sm transition-all hover:bg-verify-500 focus:outline-none focus:ring-2 focus:ring-verify-400 focus:ring-offset-2 focus:ring-offset-navy-900 sm:w-auto">
+                Request a 15-Minute Walkthrough
+              </a>
+              <a href="/pricing.html" class="w-full rounded-xl border border-white/25 bg-white/5 px-6 py-3.5 text-center text-sm font-semibold text-white transition-all hover:bg-white/10 focus:outline-none focus:ring-2 focus:ring-white/40 sm:w-auto">
+                See Pricing
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ====================================================================== -->
+  <!-- 8. FOOTER                                                              -->
+  <!-- ====================================================================== -->
+  <footer class="border-t border-slate-200 bg-white">
+    <div class="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
+      <div class="flex flex-col items-center justify-between gap-6 md:flex-row">
+        <!-- Brand & Copyright -->
+        <div class="flex flex-col items-center gap-2 text-center md:items-start md:text-left">
+          <div class="flex items-center gap-2">
+            <div class="flex h-7 w-7 items-center justify-center rounded-lg bg-navy-900">
+              <svg class="h-4 w-4 text-verify-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                <path d="m9 12 2 2 4-4" />
+              </svg>
+            </div>
+            <span class="font-display text-base font-bold text-navy-900">Coradot</span>
+          </div>
+          <p class="text-xs text-slate-500">
+            &copy; 2026 Coradot Technologies, Inc. &middot; 8 The Green, Ste R, Dover, DE 19901
+          </p>
+        </div>
+
+        <!-- Footer Navigation -->
+        <nav class="flex flex-wrap items-center justify-center gap-6 text-sm font-medium text-slate-600" aria-label="Footer Navigation">
+          <a href="/" class="transition-colors hover:text-navy-900">Home</a>
+          <a href="/about.html" class="font-semibold text-navy-900">About</a>
+          <a href="/guides.html" class="transition-colors hover:text-navy-900">Guides</a>
+          <a href="/contact.html" class="transition-colors hover:text-navy-900">Contact</a>
+          <span class="text-slate-300">|</span>
+          <a href="https://app.coradot.com/legal#privacy" class="text-xs text-slate-500 transition-colors hover:text-navy-900">Privacy Policy</a>
+          <a href="https://app.coradot.com/legal#terms" class="text-xs text-slate-500 transition-colors hover:text-navy-900">Terms of Service</a>
+          <a href="https://www.linkedin.com/company/coradot" class="text-xs text-slate-500 transition-colors hover:text-navy-900">LinkedIn</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu toggle
+    const mobileBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileBtn.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.contains('hidden');
+      mobileMenu.classList.toggle('hidden');
+      mobileBtn.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+    });
+
+  </script>
 </body>
 </html>

@@ -563,7 +563,92 @@
       }
       .nav-links { display: none; }
     }
-  </style>
+  
+    /* ===== Homepage lower sections (ported from design mockup) ===== */
+    .mk-eyebrow{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--green-primary);margin-bottom:10px}
+    .mk-table-wrap{margin-top:36px;overflow-x:auto;border:1px solid var(--border-subtle);border-radius:var(--radius-lg);background:var(--bg-card);box-shadow:var(--shadow-card)}
+    .mk-table{width:100%;min-width:680px;border-collapse:collapse;text-align:left;font-size:15px}
+    .mk-table th{padding:16px 22px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--text-secondary);background:var(--bg-alt);border-bottom:1px solid var(--border-subtle)}
+    .mk-table th.us{background:var(--green-primary);color:#fff}
+    .mk-table td{padding:16px 22px;border-bottom:1px solid var(--border-subtle);vertical-align:top;color:var(--text-secondary)}
+    .mk-table tr:last-child td{border-bottom:0}
+    .mk-table td:first-child{font-weight:700;color:var(--text-primary);width:20%}
+    .mk-table td.us{background:rgba(231,240,236,.55);color:var(--text-primary);font-weight:500}
+    .mk-steps{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:36px}
+    .mk-step{text-align:left;background:rgba(245,244,239,.55);border:1px solid var(--border-subtle);border-radius:var(--radius-lg);padding:18px;font:inherit;color:inherit;transition:all .2s}
+    .mk-step:hover{background:var(--bg-page)}
+    .mk-step.on{border:2px solid var(--green-primary);background:var(--bg-page);padding:17px}
+    .mk-step .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+    .mk-step .n{width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;background:#fff;border:1px solid var(--border-subtle);color:var(--text-primary)}
+    .mk-step.on .n{background:var(--green-primary);border-color:var(--green-primary);color:#fff}
+    .mk-step .badge{font-size:11px;font-weight:600;color:var(--green-primary);display:none}
+    .mk-step.on .badge{display:inline}
+    .mk-step h3{font-size:15px;font-weight:700;margin-bottom:6px}
+    .mk-step p{font-size:13px;color:var(--text-secondary);line-height:1.5}
+    .mk-detail{margin-top:20px;background:var(--bg-page);border:1px solid var(--border-subtle);border-radius:var(--radius-lg);padding:28px;display:grid;grid-template-columns:2fr 1fr;gap:28px;align-items:center}
+    .mk-detail .lab{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--green-primary)}
+    .mk-detail h4{font-size:21px;margin:8px 0}
+    .mk-detail p.d{font-size:15px;color:var(--text-secondary);line-height:1.6}
+    .mk-detail ul{list-style:none;margin-top:14px;display:grid;gap:9px}
+    .mk-detail li{display:flex;gap:10px;font-size:14px}
+    .mk-detail li i{font-style:normal;flex:0 0 18px;height:18px;border-radius:50%;background:var(--green-tint);color:var(--green-primary);font-size:10px;font-weight:700;display:flex;align-items:center;justify-content:center;margin-top:2px}
+    .mk-out{background:#fff;border:1px solid var(--border-subtle);border-radius:var(--radius-md);padding:20px;box-shadow:var(--shadow-card)}
+    .mk-out small{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--text-secondary)}
+    .mk-out b{display:block;font-size:17px;margin:12px 0 8px}
+    .mk-out .pill{display:inline-block;background:var(--green-tint);color:var(--green-primary);font-size:12px;font-weight:600;padding:4px 10px;border-radius:6px}
+    .mk-out .ft{display:flex;justify-content:space-between;margin-top:16px;padding-top:12px;border-top:1px solid var(--border-subtle);font-size:12px;color:var(--text-secondary)}
+    .mk-roles-head{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:flex-end}
+    .mk-tabs{display:inline-flex;gap:6px;background:rgba(234,232,223,.8);border:1px solid var(--border-subtle);border-radius:12px;padding:6px}
+    .mk-tabs button{border:0;background:transparent;border-radius:8px;padding:8px 14px;font-size:12px;font-weight:500;color:var(--text-secondary)}
+    .mk-tabs button.on{background:#fff;color:var(--text-primary);font-weight:600;box-shadow:var(--shadow-card)}
+    .mk-bento{margin-top:36px;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+    .mk-card{background:#fff;border:1px solid var(--border-subtle);border-radius:var(--radius-lg);padding:28px;box-shadow:var(--shadow-card);display:flex;flex-direction:column;justify-content:space-between;transition:all .3s}
+    .mk-card.dark{background:#141816;border-color:#141816;color:#fff;grid-column:span 2}
+    .mk-card.wide{grid-column:span 3}
+    .mk-card.dim{opacity:.35;transform:scale(.99)}
+    .mk-card.ring{box-shadow:0 0 0 2px var(--green-primary)}
+    .mk-tag{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:4px 12px;border-radius:999px;background:var(--green-tint);color:var(--green-primary)}
+    .mk-card.dark .mk-tag{background:rgba(255,255,255,.1);color:#6ee7b7}
+    .mk-card h3{font-size:21px;margin:14px 0 8px}
+    .mk-card p{font-size:14px;line-height:1.6;color:var(--text-secondary)}
+    .mk-card.dark p{color:#d4d4d0}
+    .mk-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:26px}
+    .mk-stats div{border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.05);border-radius:12px;padding:14px}
+    .mk-stats small{display:block;font-size:11px;color:#a3a3a0}
+    .mk-stats b{display:block;font-size:18px;margin-top:4px}
+    .mk-note{margin-top:20px;background:rgba(245,244,239,.8);border:1px solid var(--border-subtle);border-radius:12px;padding:11px 14px;font-size:12px;font-weight:500}
+    .mk-card a.link-underline{margin-top:18px;display:inline-block}
+    .mk-scope{background:#fff;border-top:1px solid var(--border-subtle);border-bottom:1px solid var(--border-subtle);padding:34px 0 30px}
+    .mk-scope-head{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;align-items:baseline;margin-bottom:18px}
+    .mk-scope-head .t{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--text-secondary)}
+    .mk-scope-head .s{font-size:13px;color:var(--text-secondary)}
+    .mk-marquee{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+    .mk-track{display:flex;gap:10px;width:max-content;animation:mk-ltr 48s linear infinite}
+    .mk-marquee:hover .mk-track{animation-play-state:paused}
+    .mk-chip{display:inline-flex;align-items:center;gap:8px;white-space:nowrap;border:1px solid var(--border-subtle);background:var(--bg-page);border-radius:999px;padding:9px 18px;font-size:14px;font-weight:600}
+    .mk-chip em{font-style:normal;font-size:11px;font-weight:700;color:var(--green-primary);background:var(--green-tint);border-radius:6px;padding:2px 7px}
+    .mk-chip.next{background:#fff;border-style:dashed;color:var(--text-secondary)}
+    .mk-chip.next em{color:var(--text-secondary);background:var(--bg-alt)}
+    @keyframes mk-ltr{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+    @media (prefers-reduced-motion:reduce){.mk-track{animation:none;flex-wrap:wrap;width:auto;justify-content:center}.mk-track [aria-hidden="true"]{display:none}}
+    .mk-cta{margin:0;padding:64px 0;background:#fff}
+    .mk-cta-box{position:relative;overflow:hidden;background:var(--green-primary);color:#fff;text-align:center;border-radius:24px;padding:60px 28px;box-shadow:var(--shadow-elevated)}
+    .mk-cta-box .tag{display:inline-block;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.1);border-radius:999px;padding:5px 14px;font-size:12px;font-weight:600;color:#d1fae5}
+    .mk-cta-box h2{color:#fff;margin:18px 0 12px}
+    .mk-cta-box p{color:#d1fae5;max-width:560px;margin:0 auto}
+    .mk-cta-row{margin-top:30px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+    .mk-btn-w{background:#fff;color:var(--green-primary);border-radius:999px;padding:14px 28px;font-weight:700;font-size:14px}
+    .mk-btn-o{border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.1);color:#fff;border-radius:999px;padding:14px 28px;font-weight:600;font-size:14px}
+    @media(max-width:900px){.mk-steps{grid-template-columns:1fr 1fr}.mk-detail{grid-template-columns:1fr}.mk-bento{grid-template-columns:1fr}.mk-card.dark,.mk-card.wide{grid-column:auto}.mk-stats{grid-template-columns:1fr}}
+    .mk-icard{transition:all .2s}
+    .mk-icard:hover{transform:translateY(-2px);border-color:rgba(27,94,67,.35);box-shadow:var(--shadow-elevated)}
+    .mk-ico{width:40px;height:40px;border-radius:12px;border:1px solid var(--border-subtle);background:#fff;color:var(--text-primary);display:flex;align-items:center;justify-content:center;box-shadow:var(--shadow-card);margin-bottom:16px;transition:color .2s}
+    .mk-icard:hover .mk-ico{color:var(--green-primary)}
+    .mk-ico svg{width:20px;height:20px}
+    a.card.mk-guide{position:relative;padding-right:48px}
+    a.card.mk-guide::after{content:"\2192";position:absolute;right:20px;top:20px;color:var(--green-primary);transition:transform .2s}
+    a.card.mk-guide:hover::after{transform:translateX(4px)}
+</style>
 </head>
 <body>
 
@@ -613,7 +698,7 @@
         <!-- Interactive sample Stream (sample data) -->
         <div class="stream-preview" aria-label="Sample Stream workspace">
           <div class="sp-head">
-            <div class="sp-top"><span>Coradot / Streams / Buyer</span><span class="cora-live">Cora active</span></div>
+            <div class="sp-top"><span>Active transactions</span><span class="cora-live">On track</span></div>
             <b>4140 Parker Rd, Washington, DC</b>
             <small>Sample Stream #408 · Buyer side · Supervised · Step 4 of 5</small>
             <div class="sp-bar" role="img" aria-label="Step 4 of 5"><i></i></div>
@@ -640,121 +725,51 @@
 
     <section class="alt">
       <div class="container">
+        <div class="mk-eyebrow">Why deals stall</div>
         <h2>Transaction information lives in too many places.</h2>
-        <p class="lead">When agreements, versions, and approvals sit in separate folders and inboxes, compliance issues surface after the fact.</p>
+        <p class="lead">When forms, approvals and deadlines sit in disconnected folders and email threads, compliance risk builds quietly until closing week.</p>
         <div class="grid-4">
-          <div class="card">
-            <h3>Outdated forms</h3>
-            <p>Pulled from local folders, not the brokerage's approved set.</p>
-          </div>
-          <div class="card">
-            <h3>Late surprises</h3>
-            <p>Missed signatures and contract dates surface too late.</p>
-          </div>
-          <div class="card">
-            <h3>Oversight after the fact</h3>
-            <p>Brokers see problems once they've formed.</p>
-          </div>
-          <div class="card">
-            <h3>Status you can't trust</h3>
-            <p>It lives in inboxes, not the file.</p>
-          </div>
+          <div class="card mk-icard"><div class="mk-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7v10a2 2 0 002 2h14a2 2 0 002-2V9a2 2 0 00-2-2h-6l-2-2H5a2 2 0 00-2 2z"/></svg></div><h3>Outdated forms</h3><p>Pulled from local folders, not the brokerage's current approved set.</p></div>
+          <div class="card mk-icard"><div class="mk-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg></div><h3>Late surprises</h3><p>Unsigned roles, empty disclosure fields and contingency dates surface too late.</p></div>
+          <div class="card mk-icard"><div class="mk-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 12a3 3 0 11-6 0 3 3 0 016 0zM2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/></svg></div><h3>Oversight after the fact</h3><p>Managing brokers find problems after flawed documents are already executed.</p></div>
+          <div class="card mk-icard"><div class="mk-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg></div><h3>Status you can't trust</h3><p>Critical dates and approvals sit in inboxes instead of the transaction record.</p></div>
         </div>
       </div>
     </section>
 
-    <section>
+    <section id="compare">
       <div class="container">
+        <div class="mk-eyebrow">Why Agreement-to-Close wins</div>
         <h2>Infrastructure, not a chatbot.</h2>
-        <p class="lead">AI can read a document. It cannot decide who has authority to approve it, which version is the valid one, or what has to happen before a transaction moves forward. Coradot is the structure that does.</p>
-        <div class="grid-4">
-          <div class="card">
-            <h3>Built around your market</h3>
-            <p>Each file follows the rules, dates and forms of its state, not a generic template.</p>
-          </div>
-          <div class="card">
-            <h3>Every role, one file</h3>
-            <p>Agents, brokers, buyers, sellers and the other parties each complete the forms that are theirs.</p>
-          </div>
-          <div class="card">
-            <h3>Authority is explicit</h3>
-            <p>A purchase file does not open until the broker approves the buyer agreement, and ratified terms are locked.</p>
-          </div>
-          <div class="card">
-            <h3>A record you can stand behind</h3>
-            <p>Who signed, who approved and when, kept on the file from start to close.</p>
-          </div>
-        </div>
-        <p class="lead" style="margin-top:28px">Cora, the assistant inside Coradot, answers questions about a file and flags what needs attention. The rules, dates and approvals are not left to a chatbot.</p>
-      </div>
-    </section>
-    <section id="who">
-      <div class="container">
-        <h2>Who Coradot is for</h2>
-        <p class="lead">One workspace for everyone who takes part in a brokerage's transactions.</p>
-        <div class="grid-3">
-          <div class="card">
-            <h3>Brokers and brokerages</h3>
-            <p style="margin-bottom: 18px;">Watch every active file, catch problems early and step in before closing. Approval gates, form governance, explained exceptions and licence oversight.</p>
-            <a href="https://app.coradot.com/signin" class="link-underline" onclick="coradotTrack('login_click', { role: 'broker' })">Sign in to the Broker OS &rarr;</a>
-          </div>
-          <div class="card">
-            <h3>Agents and teams</h3>
-            <p style="margin-bottom: 18px;">Manage listings and purchases in one organized workspace. Complete approved forms, coordinate signatures, track deadlines and keep clients informed, without juggling disconnected tools.</p>
-            <a href="https://app.coradot.com/signin" class="link-underline" onclick="coradotTrack('login_click', { role: 'agent' })">Sign in to your workspace &rarr;</a>
-          </div>
-          <div class="card">
-            <h3>Transaction coordinators</h3>
-            <p style="margin-bottom: 0;">Keep delegated files moving: documents, signatures and deadlines in one place, with the agent and broker working from the same record.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="alt">
-      <div class="container">
-        <h2>One operating system. Every transaction.</h2>
-        <p class="lead">The brokerage sets the rules, Coradot structures the work, agents run the transaction, and everyone works from the same record.</p>
-        <div class="grid-4">
-          <div class="card"><h3>Consistent procedure</h3><p>The same steps and approvals on every file, across every agent and team.</p></div>
-          <div class="card"><h3>Less duplicated work</h3><p>One file in place of scattered spreadsheets, inboxes and disconnected tools.</p></div>
-          <div class="card"><h3>Gaps caught early</h3><p>Missing documents, signatures and open items surface before closing, not after.</p></div>
-          <div class="card"><h3>Always the current form</h3><p>Forms stay on the current version published by their owner, with effective dates respected.</p></div>
+        <p class="lead">AI copilots can skim a flattened PDF after the fact. They cannot enforce who has authority to approve it, which form version is valid, or lock ratified terms. Coradot is the structure that does.</p>
+        <div class="mk-table-wrap">
+          <table class="mk-table">
+            <thead><tr><th>Capability</th><th>AI-copilot tools</th><th class="us">Coradot</th></tr></thead>
+            <tbody>
+              <tr><td>Core engine</td><td>Reads flat PDFs after the fact and guesses at fields.</td><td class="us">Rules, roles and broker gates are enforced as the file moves.</td></tr>
+              <tr><td>Compliance timing</td><td>Review happens after documents are already signed and emailed.</td><td class="us">Supervision before execution: the file does not advance until required items are in.</td></tr>
+              <tr><td>Form provenance</td><td>Accepts any local PDF with no version check.</td><td class="us">Forms come from your brokerage's approved set, tied to effective dates.</td></tr>
+              <tr><td>The AI's role</td><td>A chatbot summarizes risk and guesses at what is missing.</td><td class="us">Cora flags empty fields and unsigned roles, works from your file, and says when she can't verify something.</td></tr>
+              <tr><td>The record</td><td>Documents scattered across email threads and folders.</td><td class="us">One Stream record: executed documents locked, every approval attributed.</td></tr>
+            </tbody>
+          </table>
         </div>
       </div>
     </section>
 
     <section id="how-it-works" class="alt">
       <div class="container">
+        <div class="mk-eyebrow">End-to-end Stream lifecycle</div>
         <h2>From signed agreement to closing, in five steps</h2>
-        <p class="lead">Every buyer-side or seller-side transaction follows an enforced sequence with broker checkpoints built in.</p>
-        <div class="grid-5">
-          <div class="card">
-            <span class="step-num">1</span>
-            <h3>Open a Stream</h3>
-            <p>One Stream per side of the deal, opened from the signed listing or purchase agreement.</p>
-          </div>
-          <div class="card">
-            <span class="step-num">2</span>
-            <h3>Use approved forms</h3>
-            <p>Only the current versions your brokerage approved, with a checklist that follows the state, transaction type and property type.</p>
-          </div>
-          <div class="card">
-            <span class="step-num">3</span>
-            <h3>Sign in one place</h3>
-            <p>Signatures are built in and tied to the file, with every signer and the order they signed in recorded.</p>
-          </div>
-          <div class="card">
-            <span class="step-num">4</span>
-            <h3>Broker review</h3>
-            <p>Approve, flag or hold at the checkpoints that matter while the deal is moving.</p>
-          </div>
-          <div class="card">
-            <span class="step-num">5</span>
-            <h3>Close with a full record</h3>
-            <p>Executed documents are locked, every approval and action is attributed, and each file ends with a completion certificate.</p>
-          </div>
+        <p class="lead">Every buyer-side or seller-side transaction follows an enforced sequence with broker checkpoints built in. Click a stage to see what happens.</p>
+        <div class="mk-steps" id="mk-steps" role="tablist" aria-label="Five steps of a Stream">
+          <button type="button" class="mk-step on" data-s="1"><div class="top"><span class="n">1</span><span class="badge">Active</span></div><h3>1. Open a Stream</h3><p>One Stream per side, opened from the signed agreement.</p></button>
+          <button type="button" class="mk-step" data-s="2"><div class="top"><span class="n">2</span><span class="badge">Active</span></div><h3>2. Use approved forms</h3><p>Only the current versions your brokerage approved.</p></button>
+          <button type="button" class="mk-step" data-s="3"><div class="top"><span class="n">3</span><span class="badge">Active</span></div><h3>3. Sign in one place</h3><p>Built-in signatures tied to roles and order.</p></button>
+          <button type="button" class="mk-step" data-s="4"><div class="top"><span class="n">4</span><span class="badge">Active</span></div><h3>4. Broker review</h3><p>Approve, flag or hold at the checkpoints that matter.</p></button>
+          <button type="button" class="mk-step" data-s="5"><div class="top"><span class="n">5</span><span class="badge">Active</span></div><h3>5. Close with a full record</h3><p>Locked documents and a completion certificate.</p></button>
         </div>
+        <div class="mk-detail" id="mk-detail" aria-live="polite"></div>
         <div style="margin-top: 24px; display: flex; gap: 20px;">
           <a href="#product" class="link-underline" data-route="product">See how a Stream runs</a>
           <a href="#pricing" class="link-underline" data-route="pricing">Request pricing</a>
@@ -762,30 +777,88 @@
       </div>
     </section>
 
-    <section>
+    <section id="who">
       <div class="container">
+        <div class="mk-roles-head">
+          <div>
+            <div class="mk-eyebrow">Built for everyone in the deal</div>
+            <h2 style="margin-bottom:0">Calm clarity for every role.</h2>
+          </div>
+          <div class="mk-tabs" id="mk-tabs" role="tablist" aria-label="Filter roles">
+            <button type="button" class="on" data-r="all">All roles</button>
+            <button type="button" data-r="brokers">Brokers</button>
+            <button type="button" data-r="agents">Agents &amp; coordinators</button>
+          </div>
+        </div>
+        <div class="mk-bento">
+          <article class="mk-card dark" data-role="brokers">
+            <div>
+              <span class="mk-tag">Managing brokers</span>
+              <h3>Review exceptions, not every page</h3>
+              <p>Coradot surfaces unsigned roles, empty required fields and blocked approval gates before closing day, with an audit trail behind every action. Watch every active file, step in early, and keep approval gates, form governance and licence oversight in one place.</p>
+              <a href="https://app.coradot.com/signin" class="link-underline" style="color:#6ee7b7" onclick="coradotTrack('login_click', { role: 'broker' })">Sign in to the Broker OS &rarr;</a>
+            </div>
+            <div class="mk-stats" aria-label="Sample broker view">
+              <div><small>Exception queue</small><b style="color:#fcd34d">3 to review</b></div>
+              <div><small>Approved gates</small><b style="color:#6ee7b7">18 files</b></div>
+              <div><small>Sample view</small><b>Illustration</b></div>
+            </div>
+          </article>
+          <article class="mk-card" data-role="agents">
+            <div>
+              <span class="mk-tag">Agents &amp; teams</span>
+              <h3>Guided checklists, less rework</h3>
+              <p>Open a listing or purchase Stream with the right approved forms, built-in e-signatures and visible deadlines, without juggling disconnected tools.</p>
+              <a href="https://app.coradot.com/signin" class="link-underline" onclick="coradotTrack('login_click', { role: 'agent' })">Sign in to your workspace &rarr;</a>
+            </div>
+            <div class="mk-note">&#10003; Empty fields flagged before broker submit</div>
+          </article>
+          <article class="mk-card wide" data-role="agents">
+            <div>
+              <span class="mk-tag">Transaction coordinators</span>
+              <h3>Delegated files, one shared record</h3>
+              <p>Keep delegated files moving: documents, signatures and deadlines in one place, with the agent and broker working from the same record.</p>
+            </div>
+            <div class="mk-note">&#10003; Role-scoped permissions and shared deadlines</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="mk-scope" aria-label="Supported compliance scope">
+      <div class="container">
+        <div class="mk-scope-head">
+          <span class="t">Supported compliance scope</span>
+          <span class="s">More jurisdictions are added as each state's forms are enabled.</span>
+        </div>
+      </div>
+      <div class="mk-marquee"><div class="mk-track" id="mk-track"></div></div>
+    </section>
+
+    <section class="alt">
+      <div class="container">
+        <div class="mk-eyebrow">Playbooks &amp; checklists</div>
         <h2>Guides for brokerages</h2>
-        <p class="lead">Practical standards for brokerage compliance, deadline management, and auditable transaction files.</p>
+        <p class="lead">Practical standards for brokerage compliance, deadline management and auditable transaction files.</p>
         <div class="grid-3">
-          <div class="card">
-            <h3>Real estate transaction management for brokerages</h3>
-            <p>What a brokerage's process should cover, step by step, from signed agreement to a locked file.</p>
-          </div>
-          <div class="card">
-            <h3>Broker compliance and file review checklist</h3>
-            <p>What to check on every listing and purchase file, from the signed agreement to commission.</p>
-          </div>
-          <div class="card">
-            <h3>Tracking contract deadlines and contingencies</h3>
-            <p>What starts the clock and a routine that keeps every deadline current.</p>
-          </div>
-          <div class="card">
-            <h3>E-signatures and document packages</h3>
-            <p>What to require so every executed file is complete, provable and easy to review.</p>
-          </div>
-          <div class="card">
-            <h3>Keep agents, lenders and title aligned</h3>
-            <p>One directory, shared facts and logged messages, from contract to closing.</p>
+          <a class="card mk-guide" href="/guides.html"><h3>Real estate transaction management for brokerages</h3><p>What a brokerage's process should cover, step by step, from signed agreement to a locked file.</p></a>
+          <a class="card mk-guide" href="/guides.html"><h3>Broker compliance and file review checklist</h3><p>What to check on every listing and purchase file, from the signed agreement to commission.</p></a>
+          <a class="card mk-guide" href="/guides.html"><h3>Tracking contract deadlines and contingencies</h3><p>What starts the clock and a routine that keeps every deadline current.</p></a>
+          <a class="card mk-guide" href="/guides.html"><h3>E-signatures and document packages</h3><p>What to require so every executed file is complete, provable and easy to review.</p></a>
+          <a class="card mk-guide" href="/guides.html"><h3>Keep agents, lenders and title aligned</h3><p>One directory, shared facts and logged messages, from contract to closing.</p></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="mk-cta">
+      <div class="container">
+        <div class="mk-cta-box">
+          <span class="tag">Agreement-to-Close Brokerage OS</span>
+          <h2>Bring verified authority to every deal.</h2>
+          <p>See Coradot running on your brokerage's own approved forms, signing roles and broker review gates.</p>
+          <div class="mk-cta-row">
+            <a href="#demo" class="mk-btn-w" data-route="demo">Request a demo</a>
+            <a href="#compare" class="mk-btn-o">Compare with AI copilots</a>
           </div>
         </div>
       </div>
@@ -1110,6 +1183,55 @@
         .catch(function () { st.className = "status-banner error"; st.textContent = "We could not send your request just now. Please email hello@coradot.com and we will send your pricing right away."; })
         .finally(function () { btn.disabled = false; btn.textContent = label; });
     }
+  </script>
+
+  <script>
+  (function () {
+    var L = {
+      1: ['Step 1 of 5 \u2022 Stream opened','One Stream opened from the signed agreement','The signed listing or buyer agreement anchors key dates, assigns role permissions and keeps buyer-side and seller-side records separate.',['One file per side of the deal, not folders and spreadsheets','Effective date, contingencies and closing date recorded from the start','Role-based access for agent, coordinator, managing broker and other parties'],'Sample Stream opened','Active & supervised'],
+      2: ['Step 2 of 5 \u2022 Approved forms','Checklists that follow the state, property type and policy','Agents pull the current version of each form your brokerage approved, so old local copies stay out of the file.',['Current form versions, with effective dates respected','Checklist follows state, transaction type and property type','Conditional disclosures surface when they apply'],'Form set loaded','4 of 4 approved'],
+      3: ['Step 3 of 5 \u2022 Built-in signatures','Signing bound to the right roles, in order','Coradot Signature keeps envelopes inside the Stream, records signer order, and flags unsigned roles and empty required fields before the file moves on.',['Signing order recorded across buyers, sellers and brokers','Empty fields flagged before routing to the next gate','Document hash and event record attached to every envelope'],'Signature envelope','Roles in order'],
+      4: ['Step 4 of 5 \u2022 Broker review','Checkpoints while the deal is moving','Managing brokers review exceptions in minutes: approve clean files, flag empty fields, or hold a file until issues are resolved.',['Exception queue shows only what needs attention','Ratified terms locked against silent edits','Override notes kept for compliance review'],'Broker approval gate','Exception flagged'],
+      5: ['Step 5 of 5 \u2022 Closing record','A sealed file with a completion certificate','At close, every executed document, approval, timestamp and signature record locks into one audit-ready file.',['Executed terms locked','Every user action and broker approval attributed','Completion certificate kept with the file'],'Completion certificate','Sealed']
+    };
+    var steps = document.querySelectorAll('#mk-steps .mk-step'), det = document.getElementById('mk-detail');
+    function show(n) {
+      steps.forEach(function (b) { b.classList.toggle('on', +b.getAttribute('data-s') === n); });
+      var d = L[n];
+      det.innerHTML = '<div><div class="lab">' + d[0] + '</div><h4>' + d[1] + '</h4><p class="d">' + d[2] + '</p><ul>' +
+        d[3].map(function (c) { return '<li><i>&#10003;</i><span>' + c + '</span></li>'; }).join('') +
+        '</ul></div><div class="mk-out"><small>Stream output (sample)</small><b>' + d[4] + '</b><span class="pill">' + d[5] +
+        '</span><div class="ft"><span>Governed by Cora</span><span>Record kept</span></div></div>';
+    }
+    steps.forEach(function (b) { b.addEventListener('click', function () { show(+b.getAttribute('data-s')); }); });
+    show(1);
+
+    var tabs = document.querySelectorAll('#mk-tabs button'), cards = document.querySelectorAll('.mk-card');
+    tabs.forEach(function (t) { t.addEventListener('click', function () {
+      var r = t.getAttribute('data-r');
+      tabs.forEach(function (x) { x.classList.toggle('on', x === t); });
+      cards.forEach(function (c) {
+        var hit = r === 'all' || c.getAttribute('data-role') === r;
+        c.classList.toggle('dim', !hit);
+        c.classList.toggle('ring', hit && r !== 'all');
+      });
+    }); });
+
+    // Supported compliance scope. status: 'live' = forms enabled now; 'next' = being added.
+    // To list another jurisdiction, add a line here.
+    var J = [
+      ['District of Columbia','DC','live'], ['Maryland','MD','live'], ['Virginia','VA','live'],
+      ['Texas','TX','live'], ['Colorado','CO','live'], ['Louisiana','LA','live'],
+      ['Oklahoma','OK','live'], ['Utah','UT','live'], ['Wisconsin','WI','live']
+    ];
+    var track = document.getElementById('mk-track');
+    function chips(hidden) {
+      return J.map(function (j) {
+        return '<span class="mk-chip' + (j[2] === 'next' ? ' next' : '') + '"' + (hidden ? ' aria-hidden="true"' : '') + '><em>' + j[1] + '</em>' + j[0] + '</span>';
+      }).join('');
+    }
+    track.innerHTML = chips(false) + chips(true) + chips(true) + chips(true);
+  })();
   </script>
 </body>
 </html>

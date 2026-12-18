@@ -649,32 +649,16 @@
     a.card.mk-guide::after{content:"\2192";position:absolute;right:20px;top:20px;color:var(--green-primary);transition:transform .2s}
     a.card.mk-guide:hover::after{transform:translateX(4px)}
 </style>
+<link rel="stylesheet" href="/site-chrome.css">
 </head>
 <body>
 
   <!-- Navigation -->
-  <header>
-    <div class="container nav-inner">
-      <a href="#home" class="brand" data-route="home">
-        <span class="brand-mark">C</span>
-        <span>Coradot</span>
-      </a>
-
-      <nav class="nav-links" aria-label="Primary">
-        <a href="#home" class="nav-link active" data-route="home">Home</a>
-        <a href="#product" class="nav-link" data-route="product">Product</a>
-        <a href="#pricing" class="nav-link" data-route="pricing">Pricing</a>
-        <a href="/about.html" class="nav-link">About</a>
-        <a href="/guides.html" class="nav-link">Guides</a>
-        <a href="#contact" class="nav-link" data-route="contact">Contact</a>
-      </nav>
-
-      <div class="nav-actions">
-        <a href="https://app.coradot.com/signin" class="btn btn-ghost" onclick="coradotTrack('login_click', { location: 'header' })">Sign in</a>
-        <a href="#demo" class="btn btn-dark" data-route="demo">Request access</a>
-      </div>
-    </div>
-  </header>
+  <!-- site-chrome:header --><div class="sc-header" role="banner"><div class="sc-in">
+  <a class="sc-brand" href="/"><span class="sc-mark">C</span><span>Coradot</span></a>
+  <nav class="sc-nav" id="sc-nav" aria-label="Primary"><a href="/">Home</a><a href="/product.html">Product</a><a href="/#pricing">Pricing</a><a href="/about.html">About</a><a href="/guides.html">Guides</a><a href="/contact.html">Contact</a></nav>
+  <div class="sc-act"><a class="sc-ghost" href="https://app.coradot.com/signin" onclick="window.coradotTrack&&coradotTrack('login_click',{location:'header'})">Sign in</a><a class="sc-cta" href="/#demo">Request access</a><button type="button" class="sc-btn" id="sc-btn" aria-expanded="false" aria-controls="sc-nav">Menu</button></div>
+</div></div><!-- /site-chrome:header -->
 
   <!-- VIEW: HOME -->
   <main id="view-home" class="view active">
@@ -772,7 +756,7 @@
           <button type="button" class="mk-step" data-s="5"><div class="top"><span class="n">5</span><span class="badge">Active</span></div><h3>5. Close with a full record</h3><p>Locked documents and a completion certificate.</p></button>
         </div>
         <div style="margin-top: 24px; display: flex; gap: 20px;">
-          <a href="#product" class="link-underline" data-route="product">See how a Stream runs</a>
+          <a href="/product.html" class="link-underline">See how a Stream runs</a>
           <a href="#pricing" class="link-underline" data-route="pricing">Request pricing</a>
         </div>
       </div>
@@ -851,79 +835,6 @@
   </main>
 
   <!-- VIEW: PRODUCT -->
-  <main id="view-product" class="view">
-    <section>
-      <div class="container">
-        <span class="eyebrow">Product Capabilities</span>
-        <h1>Built for broker control from agreement to close.</h1>
-        <p class="lead">
-          Coradot enforces brokerage policies directly inside the workflow—combining jurisdictional checklists,
-          approved forms, tamper-evident signatures, and private portals for clients, title, and vendors.
-        </p>
-
-        <div class="grid-2" style="margin-top: 32px;">
-          <div class="card">
-            <h3>Transactions (Streams)</h3>
-            <p style="margin-bottom: 12px;">One governed file per buyer-side or seller-side transaction, with sections, forms, deadlines, and an attributed owner.</p>
-            <ul style="padding-left: 18px; font-size: 14px; color: var(--text-secondary);">
-              <li>Checklists resolved by state, county, transaction kind, and property type</li>
-              <li>Forms from the publisher's own library, in the wording the publisher issued</li>
-              <li>Calculated deadline dates with email reminders to agent and client</li>
-              <li>Contingency tracking, and coordinators who act only within what the agent delegates</li>
-            </ul>
-          </div>
-
-          <div class="card">
-            <h3>Broker Governance &amp; Gates</h3>
-            <p style="margin-bottom: 12px;">The broker stays in control of every step, every form, and every signature—nothing a non-broker does can approve its own work.</p>
-            <ul style="padding-left: 18px; font-size: 14px; color: var(--text-secondary);">
-              <li>Broker approval of the buyer agreement required before a purchase Stream opens</li>
-              <li>Firm form selection: choose approved versions and add custom brokerage forms</li>
-              <li>Roster and licensing checks: jurisdictions open only when licences are active</li>
-              <li>Ratified terms are locked, so later changes are recorded as changes</li>
-            </ul>
-          </div>
-
-          <div class="card">
-            <h3>Forms &amp; Coradot Signature</h3>
-            <p style="margin-bottom: 12px;">Envelopes with consent, field placement, signing by link, a completion certificate, and a tamper-evident record of every signing event.</p>
-            <ul style="padding-left: 18px; font-size: 14px; color: var(--text-secondary);">
-              <li>Fillable forms are completed on the publisher's own published form</li>
-              <li>Agents complete disclosures inside the file, with required items checked</li>
-              <li>SHA-256 final document hash and completion certificate on every envelope</li>
-            </ul>
-          </div>
-
-          <div class="card">
-            <h3>Client, Title, Association &amp; Vendor Portals</h3>
-            <p style="margin-bottom: 12px;">Keep every party aligned without giving outside participants unrestricted access to internal brokerage files.</p>
-            <ul style="padding-left: 18px; font-size: 14px; color: var(--text-secondary);">
-              <li><strong>My Transaction:</strong> Private client page for steps, messages, and shared documents</li>
-              <li><strong>Title &amp; Lender Portal:</strong> Private link delivering the verified file package</li>
-              <li><strong>Condo &amp; Association Upload:</strong> Request and receive association docs onto the file</li>
-              <li><strong>Vendor Workspace:</strong> Accept jobs and submit invoices</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="card" style="margin-top: 28px;">
-          <h3>Where Coradot works today</h3>
-          <p>Jurisdictional checklists and form libraries are available in these jurisdictions. Which forms are available varies by state, so ask us about yours.</p>
-          <div class="state-pills">
-            <span class="state-pill">District of Columbia</span>
-            <span class="state-pill">Maryland</span>
-            <span class="state-pill">Virginia</span>
-            <span class="state-pill">Texas</span>
-            <span class="state-pill">Colorado</span>
-            <span class="state-pill">Louisiana</span>
-            <span class="state-pill">Oklahoma</span>
-            <span class="state-pill">Utah</span>
-            <span class="state-pill">Wisconsin</span>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
 
   <!-- VIEW: PRICING -->
   <main id="view-pricing" class="view">
@@ -1042,28 +953,16 @@
   </main>
 
   <!-- Footer -->
-  <footer>
-    <div class="container footer-inner">
-      <div>
-        <strong>Coradot</strong> · Supervised real estate transaction management
-      </div>
-      <nav class="footer-links" aria-label="Footer">
-        <a href="#product" data-route="product">Product</a>
-        <a href="#pricing" data-route="pricing">Pricing</a>
-        <a href="/about.html">About</a>
-        <a href="#contact" data-route="contact">Contact</a>
-        <a href="/guides.html">Guides</a>
-        <a href="mailto:hello@coradot.com?subject=Form%20publishers">For form publishers</a>
-      </nav>
-      <div>
-        <a href="mailto:hello@coradot.com" class="link-underline" onclick="coradotTrack('contact_click', { location: 'footer' })">hello@coradot.com</a>
-      </div>
-    </div>
-  </footer>
+  <!-- site-chrome:footer --><div class="sc-footer" role="contentinfo"><div class="sc-fin">
+  <div><strong>Coradot</strong> · Supervised real estate transaction management</div>
+  <nav class="sc-fnav" aria-label="Footer"><a href="/product.html">Product</a><a href="/#pricing">Pricing</a><a href="/about.html">About</a><a href="/guides.html">Guides</a><a href="/contact.html">Contact</a><a href="https://app.coradot.com/legal#privacy">Privacy</a><a href="https://app.coradot.com/legal#terms">Terms</a><a href="https://www.linkedin.com/company/coradot">LinkedIn</a><a href="mailto:hello@coradot.com?subject=Form%20publishers">For form publishers</a></nav>
+  <a class="sc-fmail" href="mailto:hello@coradot.com">hello@coradot.com</a>
+</div></div><!-- /site-chrome:footer -->
 
   <script>
     // Hash-based multi-view router for GitHub Pages (coradot.com)
-    var validViews = ["home", "product", "pricing", "about", "contact", "demo"];
+    if (window.location.hash === "#product") { window.location.replace("/product.html"); }
+    var validViews = ["home", "pricing", "about", "contact", "demo"];
 
     function navigateTo(route) {
       var target = validViews.indexOf(route) !== -1 ? route : "home";
@@ -1198,5 +1097,6 @@
     track.innerHTML = chips(false) + chips(true) + chips(true) + chips(true);
   })();
   </script>
+<script src="/site-chrome.js" defer></script>
 </body>
 </html>

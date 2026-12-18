@@ -47,46 +47,44 @@
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/site-chrome.css">
+<style>
+.pgrid{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid #DEDCD3;border-radius:16px;overflow:hidden;background:#DEDCD3;gap:1px}
+.pc{background:#F5F4EF;padding:26px 24px 28px}
+.pk{font-size:11px;font-weight:600;letter-spacing:.14em;color:#767C77;text-transform:uppercase;margin-bottom:34px}
+.pc h3{font-size:21px;line-height:1.2;margin:0 0 8px;font-weight:600;color:#181A18}
+.pc p{margin:0;font-size:14px;line-height:1.5;color:#535854}
+@media(max-width:1000px){.pgrid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.pgrid{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
-<header><div class="wrap">
-  <nav class="nav"><a class="logo" href="/">Coradot</a><div class="menu"><a href="/">Home</a><a href="/product.html" class="on">Product</a><a href="/pricing.html">Pricing</a><a href="/about.html">About</a><a href="/contact.html">Contact</a><a href="https://app.coradot.com/signin">Sign in</a><a class="cta" href="/#demo">Request a demo</a></div></nav>
-</div></header>
+<!-- site-chrome:header --><div class="sc-header" role="banner"><div class="sc-in">
+  <a class="sc-brand" href="/"><span class="sc-mark">C</span><span>Coradot</span></a>
+  <nav class="sc-nav" id="sc-nav" aria-label="Primary"><a href="/">Home</a><a href="/product.html">Product</a><a href="/#pricing">Pricing</a><a href="/about.html">About</a><a href="/guides.html">Guides</a><a href="/contact.html">Contact</a></nav>
+  <div class="sc-act"><a class="sc-ghost" href="https://app.coradot.com/signin" onclick="window.coradotTrack&&coradotTrack('login_click',{location:'header'})">Sign in</a><a class="sc-cta" href="/#demo">Request access</a><button type="button" class="sc-btn" id="sc-btn" aria-expanded="false" aria-controls="sc-nav">Menu</button></div>
+</div></div><!-- /site-chrome:header -->
 <main>
 <section class="sec"><div class="wrap">
   <h1>From signed agreement to close.</h1>
   <p class="lede">One Stream per side of the deal. Coradot keeps the forms, signatures, deadlines and approvals in a single file your broker can see.</p>
-  <div class="step"><i>1</i><div><b>Open a Stream</b><br><span style="color:#566259">Start from the signed listing or purchase agreement.</span></div></div><div class="step"><i>2</i><div><b>Use approved forms</b><br><span style="color:#566259">Only the current versions your brokerage approved.</span></div></div><div class="step"><i>3</i><div><b>Sign in one place</b><br><span style="color:#566259">Signatures built in and tied to the file.</span></div></div><div class="step"><i>4</i><div><b>Broker review</b><br><span style="color:#566259">Approve, flag or hold at the checkpoints that matter.</span></div></div><div class="step"><i>5</i><div><b>Close with a full record</b><br><span style="color:#566259">Locked documents, every approval, every action.</span></div></div>
-</div></section>
-<section class="sec alt"><div class="wrap">
-  <h2>Built around how a brokerage actually works.</h2>
-  <div class="grid" style="margin-top:20px">
-    <div class="box"><b>Brokers &amp; brokerages</b><p>Watch every active file, catch problems early, step in before closing. Approval gates, form governance, explained exceptions and license oversight.</p></div>
-    <div class="box"><b>Agents &amp; teams</b><p>A clear path through each listing and purchase. Listing and purchase Streams, built-in signatures, visible deadlines and transaction-coordinator handoff.</p></div>
-  </div>
-</div></section>
-<section class="sec"><div class="wrap">
-  <h2>Built for records that have to hold up.</h2>
-  <div class="grid" style="margin-top:20px">
-    <div class="box"><b>Locked when executed</b><p>Changes go through new documents or amendments.</p></div>
-    <div class="box"><b>Attributable</b><p>An audit trail plus a tamper-evident completion certificate.</p></div>
-    <div class="box"><b>Role-based access</b><p>Each person sees what their role allows.</p></div>
-    <div class="box"><b>Cora cites sources</b><p>And tells you when she can't verify something.</p></div>
-  </div>
+  <div class="pgrid" style="margin-top:32px"><div class="pc"><div class="pk">01 / FORMS</div><h3>Approved forms</h3><p>Only the current versions your brokerage approved.</p></div><div class="pc"><div class="pk">02 / STREAMS</div><h3>One Stream per side</h3><p>Buyer and seller side, each tracked from start to close.</p></div><div class="pc"><div class="pk">03 / SIGNATURES</div><h3>Built-in signatures</h3><p>Signing tied to roles and order, inside the file.</p></div><div class="pc"><div class="pk">04 / DEADLINES</div><h3>Deadlines and contingencies</h3><p>Dates worked out from the contract and shown on the file.</p></div><div class="pc"><div class="pk">05 / REVIEW</div><h3>Broker review</h3><p>Approve, flag or hold at the checkpoints that matter.</p></div><div class="pc"><div class="pk">06 / CORA</div><h3>Cora</h3><p>Answers from your file and says when she can't verify something.</p></div><div class="pc"><div class="pk">07 / PARTIES</div><h3>Title and lender</h3><p>Send the file to title and lender from the Stream.</p></div><div class="pc"><div class="pk">08 / ROLES</div><h3>Roles and access</h3><p>Each person sees what their role allows.</p></div><div class="pc"><div class="pk">09 / RECORD</div><h3>Closing record</h3><p>Locked documents, every approval attributed, completion certificate.</p></div></div>
+  <p style="margin-top:32px"><a class="btn" href="/#demo">Request a demo</a></p>
 </div></section>
 <section class="sec alt"><div class="wrap">
   <h2>Good questions</h2>
   <details><summary>Is Coradot a CRM or an e-signature tool?</summary><p>Neither alone. It runs the full transaction, with signatures built in.</p></details>
   <details><summary>Can agents change our forms?</summary><p>No. Brokers control which forms are available.</p></details>
   <details><summary>How does onboarding work?</summary><p>We set up your brokerage, approved forms, roles and review points, then add your agents.</p></details>
-  <p style="margin-top:24px"><a class="btn" href="/#demo">Request a demo</a></p>
 </div></section>
 </main>
-<footer><div class="wrap"><div class="row">
-  <span>&copy; 2026 Coradot Technologies, Inc. &middot; 8 The Green, Ste R, Dover, DE 19901</span>
-  <span style="display:flex;gap:20px;flex-wrap:wrap"><a href="/guides.html">Guides</a><a href="https://app.coradot.com/legal#privacy">Privacy</a><a href="https://app.coradot.com/legal#terms">Terms</a><a href="https://www.linkedin.com/company/coradot">LinkedIn</a><a href="mailto:hello@coradot.com">hello@coradot.com</a></span>
-</div></div></footer>
+<!-- site-chrome:footer --><div class="sc-footer" role="contentinfo"><div class="sc-fin">
+  <div><strong>Coradot</strong> · Supervised real estate transaction management</div>
+  <nav class="sc-fnav" aria-label="Footer"><a href="/product.html">Product</a><a href="/#pricing">Pricing</a><a href="/about.html">About</a><a href="/guides.html">Guides</a><a href="/contact.html">Contact</a><a href="https://app.coradot.com/legal#privacy">Privacy</a><a href="https://app.coradot.com/legal#terms">Terms</a><a href="https://www.linkedin.com/company/coradot">LinkedIn</a><a href="mailto:hello@coradot.com?subject=Form%20publishers">For form publishers</a></nav>
+  <a class="sc-fmail" href="mailto:hello@coradot.com">hello@coradot.com</a>
+</div></div><!-- /site-chrome:footer -->
 
-<script src="/menu.js" defer></script>
+
+<script src="/site-chrome.js" defer></script>
 </body>
 </html>

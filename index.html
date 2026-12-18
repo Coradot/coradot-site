@@ -666,11 +666,9 @@
       <div class="container hero-grid">
         <div>
           <span class="eyebrow sc" style="display:inline-flex;align-items:center;gap:9px"><span class="live-dot" aria-hidden="true"></span>Transaction Governance OS</span>
-          <h1>Every transaction, supervised start to finish.</h1>
-          <p style="font-size:19px;font-weight:600;color:var(--green-primary);margin:0 0 14px">Transaction governance, from agreement to close, designed for real estate supervision.</p>
+          <h1>Real estate transactions, supervised from start to finish.</h1>
           <p class="lead">
-            Approved forms, signatures, deadlines and broker oversight in one governed workspace.
-            Cora works from your brokerage's own forms and policies, and flags what she can't verify.
+            Your brokerage&rsquo;s approved forms, policies, and broker approvals in one Stream. Tell agents to Ask Cora first&mdash;and step in only when a human decision matters.
           </p>
           <div class="hero-subcopy">
             <strong>A Stream</strong> is one transaction file, from signed agreement to close, with every form, deadline and approval in one place.
@@ -684,7 +682,7 @@
         <!-- Interactive sample Stream (sample data) -->
         <div class="stream-preview" aria-label="Sample Stream workspace">
           <div class="sp-head">
-            <div class="sp-top"><span>Active transactions</span><span class="cora-live">On track</span></div>
+            <div class="sp-top"><span>Active transactions</span><span style="display:inline-flex;gap:8px"><span class="cora-live">&#10022; Cora</span><span class="cora-live">On track</span></span></div>
             <b>4140 Parker Rd, Washington, DC</b>
             <small>Sample Stream #408 · Buyer side · Supervised · Step 4 of 5</small>
             <div class="sp-bar" role="img" aria-label="Step 4 of 5"><i></i></div>
@@ -702,7 +700,7 @@
               <div class="sp-gate ok">Opened<small>Forms in use</small></div>
               <div class="sp-gate ok">Forms set<small>4 of 4 approved</small></div>
               <div class="sp-gate warn">Signatures<small>1 initial needed</small></div>
-              <div class="sp-gate">Broker gate<small>Waiting</small></div>
+              <div class="sp-gate">Broker approval<small>Waiting</small></div>
             </div>
           </div>
         </div>
@@ -727,14 +725,14 @@
       <div class="container">
         <div class="mk-eyebrow">What makes Coradot different</div>
         <h2>Two approaches to the same deal.</h2>
-        <p class="lead">AI-assistant platforms start from the document: they read what comes in and help draft and check it. Coradot starts from the brokerage's rules: approved forms, broker gates and a locked record, with Cora working inside that structure.</p>
+        <p class="lead">AI-assistant platforms start from the document: they read what comes in and help draft and check it. Coradot starts from the brokerage's rules: approved forms, broker approvals and a locked record, with Cora working inside that structure.</p>
         <div class="mk-table-wrap">
           <table class="mk-table">
             <thead><tr><th>Dimension</th><th class="us">Coradot</th><th>AI-assistant platforms</th></tr></thead>
             <tbody>
               <tr><td>Core engine</td><td class="us">Explicit rules built on your brokerage's approved forms. Cora assists inside that structure.</td><td>AI reads unstructured inputs such as voice notes, emails and scanned PDFs to draft, pre-fill and check a deal.</td></tr>
               <tr><td>Form source</td><td class="us">Forms come from your brokerage's approved set, tied to effective dates.</td><td>Works across incoming third-party documents and handwritten changes.</td></tr>
-              <tr><td>Authority and gates</td><td class="us">A purchase Stream cannot be opened until the broker approves the buyer agreement. The file does not advance until required items are in, and ratified terms are locked.</td><td>Flags rule issues and routes files to a back-office review queue.</td></tr>
+              <tr><td>Authority and approvals</td><td class="us">A purchase Stream cannot be opened until the broker approves the buyer agreement. The file does not advance until required items are in, and ratified terms are locked.</td><td>Flags rule issues and routes files to a back-office review queue.</td></tr>
               <tr><td>Role of the AI</td><td class="us">Cora flags empty fields and unsigned roles in your file. Rules, dates and approvals stay explicit and human-governed.</td><td>An assistant that drafts, fills defaults and automates much of the review.</td></tr>
               <tr><td>The record</td><td class="us">One Stream record: executed documents locked, every approval attributed in signing order, completion certificate kept with the file.</td><td>Review logs and queue status.</td></tr>
               <tr><td>Business model</td><td class="us">Per-Stream pricing for brokerages. Offers preferred title, lender and insurance partners inside the workflow. <a href="#pricing" data-route="pricing" class="link-underline">Request pricing</a>.</td><td>Pricing by quote.</td></tr>
@@ -781,7 +779,7 @@
             <div>
               <span class="mk-tag">Managing brokers</span>
               <h3>Review open items, not every page</h3>
-              <p>Coradot surfaces unsigned roles, empty required fields and blocked approval gates before closing day, with an audit trail behind every action. Watch every active file, step in early, and keep approval gates, form governance and license oversight in one place. When questions arise during a deal, simply ask Cora.</p>
+              <p>Coradot surfaces unsigned roles, empty required fields and blocked approvals before closing day, with an audit trail behind every action. Watch every active file, step in early, and keep approval gates, form governance and license oversight in one place. When questions arise during a deal, simply ask Cora.</p>
               <a href="https://app.coradot.com/signin" class="link-underline" style="color:#6ee7b7" onclick="coradotTrack('login_click', { role: 'broker' })">Sign in to the Broker OS &rarr;</a>
             </div>
             <div class="mk-stats" aria-label="Sample broker view">
@@ -825,7 +823,7 @@
         <div class="mk-cta-box">
           <span class="tag">Transaction Governance OS</span>
           <h2>Bring verified authority to every deal.</h2>
-          <p>See Coradot running on your brokerage's own approved forms, signing roles and broker review gates.</p>
+          <p>See Coradot running on your brokerage's own approved forms, signing roles and broker review points.</p>
           <div class="mk-cta-row">
             <a href="#demo" class="mk-btn-w" data-route="demo">Request a demo</a>
             <a href="#compare" class="mk-btn-o">See how it differs</a>
@@ -865,28 +863,6 @@
   </main>
 
   <!-- VIEW: ABOUT -->
-  <main id="view-about" class="view">
-    <section>
-      <div class="container">
-        <span class="eyebrow">About Coradot</span>
-        <h1>Transaction governance designed for real estate supervision.</h1>
-        <p class="lead">
-          Brokerages carry legal and regulatory responsibility for every listing and purchase file, yet most transaction tools
-          treat oversight as an afterthought once documents are already signed.
-        </p>
-        <div class="grid-2">
-          <div class="card">
-            <h3>Supervision by design</h3>
-            <p>Coradot structures every buyer and seller side as a governed Stream. Checklists match the exact jurisdiction and property type, buyer agreements need broker approval before a purchase workflow opens, and ratified terms are protected from silent edits.</p>
-          </div>
-          <div class="card">
-            <h3>Verifiable records</h3>
-            <p>Coradot Signature seals every envelope with a SHA-256 document hash, tamper-evident event chain, and completion certificate.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
 
   <!-- VIEW: CONTACT -->
   <main id="view-contact" class="view">
@@ -917,7 +893,7 @@
       <div class="container">
         <span class="eyebrow">Request access</span>
         <h1>See how a governed Stream runs.</h1>
-        <p class="lead">Tell us about your brokerage and we will set up your workspace and walk through live Streams, broker approval gates and jurisdictional checklists.</p>
+        <p class="lead">Tell us about your brokerage and we will set up your workspace and walk through live Streams, broker approvals and jurisdictional checklists.</p>
 
         <div class="form-card">
           <form id="demo-request-form" onsubmit="submitDemoRequest(event)">
@@ -963,7 +939,8 @@
   <script>
     // Hash-based multi-view router for GitHub Pages (coradot.com)
     if (window.location.hash === "#product") { window.location.replace("/product.html"); }
-    var validViews = ["home", "pricing", "about", "contact", "demo"];
+    if (window.location.hash === "#about") { window.location.replace("/about.html"); }
+    var validViews = ["home", "pricing", "contact", "demo"];
 
     function navigateTo(route) {
       var target = validViews.indexOf(route) !== -1 ? route : "home";
@@ -1000,10 +977,10 @@
 
     // Sample Stream on the home page: click an item to see how it is supervised
     var SP = {
-      flag: { tag: 'Signature check', flag: true, t: 'Jurisdictional Disclosure Addendum', d: 'Buyer #2 initials are missing on Section C (page 2). The broker gate cannot be cleared until they are added. Cora flagged this for broker review.' },
+      flag: { tag: 'Signature check', flag: true, t: 'Jurisdictional Disclosure Addendum', d: 'Buyer #2 initials are missing on Section C (page 2). Broker approval cannot be given until they are added. Cora flagged this for broker review.' },
       rep: { tag: 'Approved', t: 'DC Buyer Representation Agreement · v2026.2', d: 'The current version from your brokerage\u2019s approved form set, in use on this file.' },
       contract: { tag: 'Ratified · terms locked', t: 'GCAAR Regional Sales Contract', d: 'Ratified. The terms are locked, so any later change is recorded as a change.' },
-      env: { tag: '3 of 3 signed', t: 'Coradot Signature envelope', d: 'Every signer and the order they signed in are kept with the file, with a SHA-256 record chain.' }
+      env: { tag: '3 of 3 signed', t: 'Coradot Signature envelope', d: 'Every signer and the order they signed in are kept with the file, with a tamper-evident record.' }
     };
     function showSp(k) {
       var x = SP[k], el = document.getElementById('sp-detail');

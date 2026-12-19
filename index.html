@@ -360,6 +360,10 @@
     .sp-detail .tag { display: inline-block; font-size: 11px; font-weight: 700; padding: 3px 10px; border-radius: 999px; margin-bottom: 8px; background: var(--green-tint); color: var(--green-primary); }
     .sp-detail .tag.flag { background: var(--amber-bg); color: var(--amber-text); }
     .sp-detail b { display: block; font-size: 15.5px; margin-bottom: 4px; }
+    .sp-att { display: inline-flex; align-items: center; gap: 6px; margin-top: 12px; padding: 7px 12px; border: 1px solid var(--border-subtle); border-radius: 8px; background: #fff; font-size: 13px; font-weight: 600; color: var(--green-primary); }
+    .sp-acts { display: flex; gap: 8px; margin-top: 12px; }
+    .sp-act { padding: 7px 12px; border-radius: 10px; border: 1px solid var(--border-subtle); background: #fff; font-size: 12.5px; font-weight: 600; }
+    .sp-act.p { background: var(--green-primary); color: #fff; border-color: var(--green-primary); }
     .sp-detail p { font-size: 14px; color: var(--text-secondary); margin: 0; line-height: 1.55; }
     .sp-gates { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
     .sp-gate { border: 1px solid var(--border-subtle); border-radius: 10px; padding: 10px 6px; text-align: center; font-size: 12px; font-weight: 600; color: var(--text-secondary); background: #FCFBF9; }
@@ -603,6 +607,7 @@
     .mk-tabs button.on{background:#fff;color:var(--text-primary);font-weight:600;box-shadow:var(--shadow-card)}
     .mk-bento{margin-top:36px;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
     .mk-card{background:#fff;border:1px solid var(--border-subtle);border-radius:var(--radius-lg);padding:28px;box-shadow:var(--shadow-card);display:flex;flex-direction:column;justify-content:space-between;transition:all .3s}
+    .mk-card:not(.dark){justify-content:flex-start}
     .mk-card.dark{background:#141816;border-color:#141816;color:#fff;grid-column:span 2}
     .mk-card.wide{grid-column:span 3}
     .mk-card.dim{opacity:.35;transform:scale(.99)}
@@ -617,6 +622,10 @@
     .mk-stats small{display:block;font-size:11px;color:#a3a3a0}
     .mk-stats b{display:block;font-size:18px;margin-top:4px}
     .mk-note{margin-top:20px;background:rgba(245,244,239,.8);border:1px solid var(--border-subtle);border-radius:12px;padding:11px 14px;font-size:12px;font-weight:500}
+    .mk-note[hidden]{display:none}
+    .ig{display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;margin-left:6px;padding:0;border:1.5px solid var(--text-secondary);border-radius:50%;background:transparent;color:var(--text-secondary);font:700 11px/1 Georgia,serif;font-style:italic;vertical-align:2px;cursor:pointer}
+    .ig:hover,.ig:focus-visible,.ig[aria-expanded=true]{color:var(--green-primary);border-color:var(--green-primary)}
+    .ig:focus-visible{outline:3px solid var(--green-primary);outline-offset:2px}
     .mk-card a.link-underline{margin-top:18px;display:inline-block}
     .mk-scope{background:#fff;border-top:1px solid var(--border-subtle);border-bottom:1px solid var(--border-subtle);padding:20px 0 18px}
     .mk-scope-head{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;align-items:baseline;margin-bottom:12px}
@@ -684,16 +693,14 @@
           <div class="sp-head">
             <div class="sp-top"><span>Active transactions</span><span style="display:inline-flex;gap:8px"><span class="cora-live">&#10022; Cora</span><span class="cora-live">On track</span></span></div>
             <b>4140 Parker Rd, Washington, DC</b>
-            <small>Sample Stream #408 · Buyer side · Supervised · Step 4 of 5</small>
-            <div class="sp-bar" role="img" aria-label="Step 4 of 5"><i></i></div>
+            <small>Sample Stream #408 · Buyer side · Step 4 of 5</small>
           </div>
           <div class="sp-body">
             <div class="sp-hint">Click an item to see how it is supervised</div>
             <div class="sp-chips" id="sp-chips">
-              <button type="button" class="sp-chip flag on" data-k="flag">Signature check: initials missing</button>
+              <button type="button" class="sp-chip flag on" data-k="flag">Signature check</button>
               <button type="button" class="sp-chip" data-k="rep">Buyer Representation Agreement</button>
               <button type="button" class="sp-chip" data-k="contract">Sales Contract</button>
-              <button type="button" class="sp-chip" data-k="env">Signature envelope</button>
             </div>
             <div class="sp-detail" id="sp-detail" aria-live="polite"></div>
             <div class="sp-gates">
@@ -732,7 +739,7 @@
             <tbody>
               <tr><td>Core engine</td><td class="us">Explicit rules built on your brokerage's approved forms. Cora assists inside that structure.</td><td>AI reads unstructured inputs such as voice notes, emails and scanned PDFs to draft, pre-fill and check a deal.</td></tr>
               <tr><td>Form source</td><td class="us">Forms come from your brokerage's approved set, tied to effective dates.</td><td>Works across incoming third-party documents and handwritten changes.</td></tr>
-              <tr><td>Authority and approvals</td><td class="us">A purchase Stream cannot be opened until the broker approves the buyer agreement. The file does not advance until required items are in, and ratified terms are locked.</td><td>Flags rule issues and routes files to a back-office review queue.</td></tr>
+              <tr><td>Authority and approvals</td><td class="us">In a purchase Stream, the other forms wait until the broker approves the buyer agency agreement. The file does not advance until required items are in, and approved terms are locked.</td><td>Flags rule issues and routes files to a back-office review queue.</td></tr>
               <tr><td>Role of the AI</td><td class="us">Cora flags empty fields and unsigned roles in your file. Rules, dates and approvals stay explicit and human-governed.</td><td>An assistant that drafts, fills defaults and automates much of the review.</td></tr>
               <tr><td>The record</td><td class="us">One Stream record: executed documents locked, every approval attributed in signing order, completion certificate kept with the file.</td><td>Review logs and queue status.</td></tr>
               <tr><td>Business model</td><td class="us">Per-Stream pricing for brokerages. Offers preferred title, lender and insurance partners inside the workflow. <a href="#pricing" data-route="pricing" class="link-underline">Request pricing</a>.</td><td>Pricing by quote.</td></tr>
@@ -795,7 +802,6 @@
               <p>Open a listing or purchase Stream with the right approved forms, built-in e-signatures and visible deadlines, without juggling disconnected tools.</p>
               <a href="https://app.coradot.com/signin" class="link-underline" onclick="coradotTrack('login_click', { role: 'agent' })">Sign in to your workspace &rarr;</a>
             </div>
-            <div class="mk-note">&#10003; Empty fields flagged before broker submit</div>
           </article>
           <article class="mk-card wide" data-role="agents">
             <div>
@@ -803,7 +809,6 @@
               <h3>Delegated files, one shared record</h3>
               <p>Keep delegated files moving: documents, signatures and deadlines in one place, with the agent and broker working from the same record.</p>
             </div>
-            <div class="mk-note">&#10003; Role-scoped permissions and shared deadlines</div>
           </article>
         </div>
       </div>
@@ -977,14 +982,13 @@
 
     // Sample Stream on the home page: click an item to see how it is supervised
     var SP = {
-      flag: { tag: 'Signature check', flag: true, t: 'Jurisdictional Disclosure Addendum', d: 'Buyer #2 initials are missing on Section C (page 2). Broker approval cannot be given until they are added. Cora flagged this for broker review.' },
+      flag: { tag: 'Signature check', flag: true, t: 'Jurisdictional Disclosure Addendum', d: 'Buyer (Pat Chen) has not signed yet: 1 signature and 1 set of initials. Broker approval cannot be given until everyone has signed.', acts: 'return' },
       rep: { tag: 'Approved', t: 'DC Buyer Representation Agreement · v2026.2', d: 'The current version from your brokerage\u2019s approved form set, in use on this file.' },
-      contract: { tag: 'Ratified · terms locked', t: 'GCAAR Regional Sales Contract', d: 'Ratified. The terms are locked, so any later change is recorded as a change.' },
-      env: { tag: '3 of 3 signed', t: 'Coradot Signature envelope', d: 'Every signer and the order they signed in are kept with the file, with a tamper-evident record.' }
+      contract: { tag: 'Waiting for you', t: 'GCAAR Regional Sales Contract', d: '', att: 'GCAAR Regional Sales Contract (signed).pdf', acts: true }
     };
     function showSp(k) {
       var x = SP[k], el = document.getElementById('sp-detail');
-      el.innerHTML = '<span class="tag' + (x.flag ? ' flag' : '') + '">' + x.tag + '</span><b>' + x.t + '</b><p>' + x.d + '</p>';
+      el.innerHTML = '<span class="tag' + (x.flag ? ' flag' : '') + '">' + x.tag + '</span><b>' + x.t + '</b><p>' + x.d + '</p>' + (x.att ? '<span class="sp-att"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5l-8.6 8.6a5 5 0 01-7.1-7.1l8.6-8.6a3.4 3.4 0 014.8 4.8l-8.6 8.6a1.7 1.7 0 01-2.4-2.4l7.9-7.9"/></svg>' + x.att + '</span>' : '') + (x.acts ? '<div class="sp-acts">' + (x.acts === 'return' ? '' : '<span class="sp-act p">Approve</span>') + '<span class="sp-act">Return to agent</span></div>' : '');
       document.querySelectorAll('#sp-chips .sp-chip').forEach(function (c) { c.classList.toggle('on', c.getAttribute('data-k') === k); });
     }
     document.getElementById('sp-chips').addEventListener('click', function (e) { var b = e.target.closest('.sp-chip'); if (b) showSp(b.getAttribute('data-k')); });
@@ -1076,5 +1080,7 @@
   })();
   </script>
 <script src="/site-chrome.js" defer></script>
+<script>
+</script>
 </body>
 </html>

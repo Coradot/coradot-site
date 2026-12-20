@@ -657,7 +657,42 @@
     a.card.mk-guide{position:relative;padding-right:48px}
     a.card.mk-guide::after{content:"\2192";position:absolute;right:20px;top:20px;color:var(--green-primary);transition:transform .2s}
     a.card.mk-guide:hover::after{transform:translateX(4px)}
-</style>
+.sp-fl .meta{display:flex;flex-wrap:wrap;gap:6px 12px;margin-top:8px;font-size:11.5px;color:#64748B}
+.sp-fl .meta b{font-weight:600;color:#475569}
+.sp-fl.done{background:#F0FDF9;border-color:#99F6E4}
+.sp-fl.done .t span{color:#0F766E;border-color:#99F6E4}
+.sp-act.n{background:#fff}
+.sp-sig{border:1px solid #E2E8F0;border-radius:14px;padding:12px 14px;background:#F8FAFC;margin-bottom:8px;font-size:13px}
+.sp-sig b{display:block;font-size:14px}
+.sp-sig p{margin:4px 0 0;color:#475569;line-height:1.5}
+.sp-note{font-size:12.5px;color:#475569;margin:8px 0 0}
+.stream-preview details.sp-dd{margin:0 0 16px!important;padding:0!important;border:0!important;background:none!important;box-shadow:none!important;border-radius:0!important}
+.sp-dd summary{list-style:none;display:flex;align-items:center;gap:8px;cursor:pointer;font-size:11.5px;letter-spacing:.07em;text-transform:uppercase;font-weight:700;margin-bottom:10px;color:#0B172A}
+.sp-dd summary::-webkit-details-marker{display:none}
+.sp-dd .cnt{font-style:normal;background:#FEF5E7;color:#8A5300;border:1px solid #F0D9A8;border-radius:999px;padding:1px 9px;letter-spacing:0;font-size:12px}
+.sp-dd .chev{margin-left:auto;width:8px;height:8px;border-right:2px solid #64748B;border-bottom:2px solid #64748B;transform:rotate(45deg);transition:transform .15s;margin-right:4px}
+.sp-dd:not([open]) .chev{transform:rotate(-45deg)}
+.sp-dd:not([open]) summary{margin-bottom:0}
+  .sp-sec { margin-bottom: 16px; } .sp-sec:last-child { margin-bottom: 0; }
+.sp-sec h4 { display: flex; justify-content: space-between; font-size: 11.5px; letter-spacing: .07em; text-transform: uppercase; font-weight: 700; margin: 0 0 10px; }
+.sp-sec h4 span { color: var(--green-primary); letter-spacing: 0; text-transform: none; }
+.sp-steps { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+.sp-st { border: 1px solid var(--border-subtle); border-radius: 12px; padding: 8px 4px; text-align: center; font-size: 11px; line-height: 1.25; color: var(--text-muted); background: #fff; }
+.sp-st small { display: block; font-size: 10px; margin-bottom: 2px; }
+.sp-st.done { background: var(--bg-page); color: var(--text-secondary); }
+.sp-st.cur { background: var(--green-tint); border-color: var(--green-primary); color: var(--green-primary); font-weight: 700; }
+.sp-fl { border: 1px solid #F0D9A8; background: var(--amber-bg); border-radius: 14px; padding: 12px 14px; margin-bottom: 8px; }
+.sp-fl .t { display: flex; justify-content: space-between; gap: 8px; align-items: flex-start; }
+.sp-fl .t b { font-size: 14px; }
+.sp-fl .t span { font-size: 10.5px; text-transform: uppercase; font-weight: 700; background: #fff; border-radius: 6px; padding: 2px 7px; border: 1px solid #F0D9A8; color: var(--amber-text); white-space: nowrap; }
+.sp-fl p { font-size: 13px; color: var(--text-secondary); margin: 6px 0 0; line-height: 1.5; }
+.sp-fm { display: flex; justify-content: space-between; gap: 10px; padding: 9px 0; border-bottom: 1px solid #EFEDE4; font-size: 13px; }
+.sp-fm:last-child { border-bottom: 0; }
+.sp-fm b { display: block; font-weight: 600; } .sp-fm small { font-size: 11.5px; color: var(--text-muted); }
+.sp-tag { border-radius: 8px; padding: 2px 8px; font-size: 12px; font-weight: 600; background: var(--green-tint); color: var(--green-primary); align-self: flex-start; white-space: nowrap; }
+.sp-tag.w { background: var(--amber-bg); color: var(--amber-text); }
+@media (max-width: 520px) { .sp-st { font-size: 9.5px; padding: 6px 2px; } .sp-fl .t { flex-direction: column; } }
+  </style>
 <link rel="stylesheet" href="/site-chrome.css">
 <link rel="stylesheet" href="/lattice.css">
 </head>
@@ -689,29 +724,63 @@
           </div>
         </div>
 
-        <!-- Interactive sample Stream (sample data) -->
+        <!-- Sample Stream (sample data) -->
         <div class="stream-preview" aria-label="Sample Stream workspace">
           <div class="sp-head">
             <div class="sp-top"><span>Active transactions</span><span style="display:inline-flex;gap:8px"><span class="cora-live">&#10022; Cora</span><span class="cora-live">On track</span></span></div>
             <b>4140 Parker Rd, Washington, DC</b>
-            <small>Sample Stream #408 · Buyer side · Step 4 of 5</small>
+            <small>Sample Stream #408 &middot; Buyer side &middot; Step 4 of 5</small>
           </div>
           <div class="sp-body">
-            <div class="sp-hint">Click an item to see how it is supervised</div>
-            <div class="sp-chips" id="sp-chips">
-              <button type="button" class="sp-chip flag on" data-k="flag">Signature check</button>
-              <button type="button" class="sp-chip" data-k="rep">Buyer Representation Agreement</button>
-              <button type="button" class="sp-chip" data-k="contract">Sales Contract</button>
+            <div class="sp-sec">
+              <h4>Coradot 5-Step Supervision Lifecycle</h4>
+              <div class="sp-steps">
+                <div class="sp-st done"><small>&#10003; Done</small>Open Stream</div>
+                <div class="sp-st done"><small>&#10003; Done</small>Approved Forms</div>
+                <div class="sp-st done"><small>&#10003; Done</small>Sign in One Place</div>
+                <div class="sp-st cur"><small>Current</small>Broker Review</div>
+                <div class="sp-st"><small>Step 5</small>Close &amp; Lock</div>
+              </div>
             </div>
-            <div class="sp-detail" id="sp-detail" aria-live="polite"></div>
-            <div class="sp-gates">
-              <div class="sp-gate ok">Opened<small>Forms in use</small></div>
-              <div class="sp-gate ok">Forms set<small>4 of 4 approved</small></div>
-              <div class="sp-gate warn">Signatures<small>1 initial needed</small></div>
-              <div class="sp-gate">Broker approval<small>Waiting</small></div>
+
+            <details class="sp-dd" open>
+              <summary><span>Flags</span><i class="cnt">6</i><i class="chev" aria-hidden="true"></i></summary>
+              <div class="sp-fl" id="f1">
+                <div class="t"><b>Jurisdictional Disclosure Addendum</b><span>Agent + Broker</span></div>
+                <p>Cora could not confirm the initials on page 2.</p>
+                <div class="meta"><span><b>Source:</b> Jurisdictional Disclosure Addendum, initials line</span><span><b>Clear:</b> agent or broker</span></div>
+                <div class="sp-acts"><button type="button" class="sp-act p" data-clear>Clear</button><button type="button" class="sp-act n" data-nudge>Nudge agent</button></div>
+              </div>
+            </details>
+
+            <details class="sp-dd" open>
+              <summary><span>Awaiting your approval</span><i class="cnt">3</i><i class="chev" aria-hidden="true"></i></summary>
+              <div class="sp-fl">
+                <div class="t"><b>GCAAR Regional Sales Contract</b><span>Document</span></div>
+                <span class="sp-att"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5l-8.6 8.6a5 5 0 01-7.1-7.1l8.6-8.6a3.4 3.4 0 014.8 4.8l-8.6 8.6a1.7 1.7 0 01-2.4-2.4l7.9-7.9"/></svg>GCAAR Regional Sales Contract (signed).pdf</span>
+                <div class="sp-acts"><span class="sp-act p">Approve</span><span class="sp-act">Return to agent</span></div>
+              </div>
+            </details>
+
+            <div class="sp-sec">
+              <h4>Approved Form Checklist<span>DC &middot; GCAAR</span></h4>
+              <div class="sp-fm"><div><b>DC Buyer Representation Agreement</b><small>Version v2026.2</small></div><span class="sp-tag">Broker approved</span></div>
+              <div class="sp-fm"><div><b>GCAAR Regional Sales Contract</b><small>Version v2026.2</small></div><span class="sp-tag">Executed</span></div>
+              <div class="sp-fm"><div><b>Jurisdictional Disclosure Addendum</b><small>Version v2026.2</small></div><span class="sp-tag w">Awaiting approval</span></div>
             </div>
           </div>
         </div>
+        <script>
+        (function(){
+          var card=document.querySelector('.stream-preview');
+          var cnt=card.querySelector('.sp-dd .cnt');
+          card.querySelector('[data-clear]').onclick=function(){
+            var el=document.getElementById('f1');el.classList.add('done');
+            el.querySelector('.t span').textContent='Cleared by broker';
+            el.querySelector('.sp-acts').remove();cnt.textContent='5';};
+          card.querySelector('[data-nudge]').onclick=function(){this.textContent='Nudged';this.disabled=true;};
+        })();
+        </script>
       </div>
     </section>
 
@@ -981,19 +1050,6 @@
       if (validViews.indexOf(initial) !== -1) navigateTo(initial);
     }
 
-    // Sample Stream on the home page: click an item to see how it is supervised
-    var SP = {
-      flag: { tag: 'Signature check', flag: true, t: 'Jurisdictional Disclosure Addendum', d: 'Buyer (Pat Chen) has not signed yet: 1 signature and 1 set of initials. Broker approval cannot be given until everyone has signed.' },
-      rep: { tag: 'Approved', t: 'DC Buyer Representation Agreement · v2026.2', d: 'The current version from your brokerage\u2019s approved form set, in use on this file.' },
-      contract: { tag: 'Waiting for you', t: 'GCAAR Regional Sales Contract', d: '', att: 'GCAAR Regional Sales Contract (signed).pdf', acts: true }
-    };
-    function showSp(k) {
-      var x = SP[k], el = document.getElementById('sp-detail');
-      el.innerHTML = '<span class="tag' + (x.flag ? ' flag' : '') + '">' + x.tag + '</span><b>' + x.t + '</b><p>' + x.d + '</p>' + (x.att ? '<span class="sp-att"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5l-8.6 8.6a5 5 0 01-7.1-7.1l8.6-8.6a3.4 3.4 0 014.8 4.8l-8.6 8.6a1.7 1.7 0 01-2.4-2.4l7.9-7.9"/></svg>' + x.att + '</span>' : '') + (x.acts ? '<div class="sp-acts">' + (x.acts === 'return' ? '' : '<span class="sp-act p">Approve</span>') + '<span class="sp-act">Return to agent</span></div>' : '');
-      document.querySelectorAll('#sp-chips .sp-chip').forEach(function (c) { c.classList.toggle('on', c.getAttribute('data-k') === k); });
-    }
-    document.getElementById('sp-chips').addEventListener('click', function (e) { var b = e.target.closest('.sp-chip'); if (b) showSp(b.getAttribute('data-k')); });
-    showSp('flag');
 
     // Live Demo Request Submission -> POST https://app.coradot.com/api/public/demo-request
     function submitDemoRequest(e) {

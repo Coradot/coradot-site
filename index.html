@@ -679,8 +679,10 @@
 .sp-steps { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
 .sp-st { border: 1px solid var(--border-subtle); border-radius: 12px; padding: 8px 4px; text-align: center; font-size: 11px; line-height: 1.25; color: var(--text-muted); background: #fff; }
 .sp-st small { display: block; font-size: 10px; margin-bottom: 2px; }
-.sp-st.done { background: var(--bg-page); color: var(--text-secondary); }
-.sp-st.cur { background: var(--green-tint); border-color: var(--green-primary); color: var(--green-primary); font-weight: 700; }
+.sp-st.g { background: var(--green-tint); border-color: var(--green-primary); color: var(--green-primary); }
+.sp-st.y { background: var(--amber-bg); border-color: #D9A441; color: var(--amber-text); }
+.sp-st.r { background: #FDECEC; border-color: #D64545; color: #A12626; }
+.sp-st.cur { font-weight: 700; box-shadow: 0 0 0 2px rgba(217,164,65,.35); }
 .sp-fl { border: 1px solid #F0D9A8; background: var(--amber-bg); border-radius: 14px; padding: 12px 14px; margin-bottom: 8px; }
 .sp-fl .t { display: flex; justify-content: space-between; gap: 8px; align-items: flex-start; }
 .sp-fl .t b { font-size: 14px; }
@@ -729,16 +731,16 @@
           <div class="sp-head">
             <div class="sp-top"><span class="cora-live">&#10022; Cora</span><span class="cora-live" style="background:rgba(245,181,61,.16);border-color:#D9A441;color:#FCD34D">Flagged &middot; 6 items</span></div>
             <b>4140 Parker Rd, Washington, DC</b>
-            <small>Stream #408 &middot; Buyer side &middot; Step 4 of 5</small>
+            <small>Stream #408 &middot; Buyer side</small>
           </div>
           <div class="sp-body">
             <div class="sp-sec">
               <h4>Coradot 5-Step Supervision Lifecycle</h4>
               <div class="sp-steps">
-                <div class="sp-st done"><small>&#10003; Done</small>Open Stream</div>
-                <div class="sp-st done"><small>&#10003; Done</small>Approved Forms</div>
-                <div class="sp-st done"><small>&#10003; Done</small>Sign in One Place</div>
-                <div class="sp-st cur"><small>Current</small>Broker Review</div>
+                <div class="sp-st g">Open Stream</div>
+                <div class="sp-st g">Approved Forms</div>
+                <div class="sp-st g">Sign in One Place</div>
+                <div class="sp-st y cur">Broker Review</div>
                 <div class="sp-st"><small>Step 5</small>Close &amp; Lock</div>
               </div>
             </div>
@@ -853,7 +855,6 @@
               <a href="https://app.coradot.com/signin" class="link-underline" style="color:#5EEAD4" onclick="coradotTrack('login_click', { role: 'broker' })">Sign in to the Broker OS &rarr;</a>
             </div>
             <div class="mk-stats" aria-label="Sample broker view">
-              <div><small>Active transactions</small><b>46</b></div>
               <div><small>Open items</small><b style="color:#fcd34d">5 to clear</b></div>
               <div><small>Awaiting approval</small><b style="color:#5EEAD4">2 files</b></div>
             </div>

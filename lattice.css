@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap');
+/* Lattice look shared with the About page: 40px grid, soft teal and blue glows, navy and teal,
+   Plus Jakarta headings, white rounded cards. Linked last on every page except About (which carries it inline). */
+html{background:#F8FAFC}
+body{
+  background-color:#F8FAFC!important;
+  background-image:linear-gradient(to right,rgba(15,23,42,.04) 1px,transparent 1px),linear-gradient(to bottom,rgba(15,23,42,.04) 1px,transparent 1px)!important;
+  background-size:40px 40px!important;
+  color:#1E293B;
+}
+body::before{
+  content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:
+    radial-gradient(circle 360px at 100% 0,rgba(204,251,239,.6),transparent 72%),
+    radial-gradient(circle 300px at 0 100%,rgba(219,234,254,.55),transparent 72%);
+}
+::selection{background:#CCFBEF;color:#0B172A}
+h1,h2,h3{font-family:"Plus Jakarta Sans",Inter,system-ui,sans-serif;color:#0B172A;letter-spacing:-.02em}
+h1,h2{font-weight:800}
+a{color:#0F766E}
+.sec.alt{background:transparent;border-top:1px solid #E2E8F0;border-bottom:1px solid #E2E8F0}
+section.alt,section[class*="alt"]{background-color:transparent}
+
+/* cards: separate white tiles with hairline border and soft shadow, like About */
+.box,.step,details,.helps,a.card,.card,.sec:not(.alt) a.card{
+  background:#fff!important;border:1px solid rgba(226,232,240,.9);border-radius:16px;box-shadow:0 1px 2px rgba(15,23,42,.05);
+  transition:box-shadow .18s ease;
+}
+.box:hover,a.card:hover,.card:hover{box-shadow:0 4px 12px -2px rgba(15,23,42,.1)}
+.pgrid{gap:16px!important;border:0!important;background:transparent!important;overflow:visible!important}
+.pc{background:#fff!important;border:1px solid rgba(226,232,240,.9);border-radius:16px;box-shadow:0 1px 2px rgba(15,23,42,.05);transition:box-shadow .18s ease}
+.pc:hover{box-shadow:0 4px 12px -2px rgba(15,23,42,.1)}
+.pk{color:#0F766E!important}
+.step i{color:#0F766E}
+
+/* eyebrow badges: white pill, teal hairline, green dot */
+.eyebrow,.mk-eyebrow.pill{background:#fff!important;border:1px solid rgba(13,148,136,.2);box-shadow:0 1px 2px rgba(15,23,42,.05);color:#0F766E!important}
+
+/* buttons */
+.btn{background:#0F766E;border-radius:12px;box-shadow:0 1px 2px rgba(15,23,42,.08)}
+.btn:hover{background:#0D9488}
+.credit{border-radius:24px}
+table{border-radius:16px;border:1px solid #E2E8F0}
+th{background:#0B172A}
+td,th{border-bottom-color:#E2E8F0}

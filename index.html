@@ -692,6 +692,8 @@
 .sp-tag { border-radius: 8px; padding: 2px 8px; font-size: 12px; font-weight: 600; background: var(--green-tint); color: var(--green-primary); align-self: flex-start; white-space: nowrap; }
 .sp-tag.w { background: var(--amber-bg); color: var(--amber-text); }
 @media (max-width: 520px) { .sp-st { font-size: 9.5px; padding: 6px 2px; } .sp-fl .t { flex-direction: column; } }
+  .sp-corafoot{display:flex;justify-content:flex-end;margin-top:14px}
+.sp-cora{display:inline-flex;align-items:center;gap:8px;background:#0B172A;color:#fff;font-size:13px;font-weight:600;padding:9px 16px 9px 10px;border-radius:999px;box-shadow:0 6px 18px rgba(11,23,42,.28)}
   </style>
 <link rel="stylesheet" href="/site-chrome.css">
 <link rel="stylesheet" href="/lattice.css">
@@ -725,11 +727,11 @@
         </div>
 
         <!-- Sample Stream (sample data) -->
-        <div class="stream-preview" aria-label="Sample Stream workspace">
+        <div class="stream-preview" aria-label="Stream workspace">
           <div class="sp-head">
-            <div class="sp-top"><span>Active transactions</span><span style="display:inline-flex;gap:8px"><span class="cora-live">&#10022; Cora</span><span class="cora-live">On track</span></span></div>
+            <div class="sp-top"><span>Active transactions</span><span class="cora-live">On track</span></div>
             <b>4140 Parker Rd, Washington, DC</b>
-            <small>Sample Stream #408 &middot; Buyer side &middot; Step 4 of 5</small>
+            <small>Stream #408 &middot; Buyer side &middot; Step 4 of 5</small>
           </div>
           <div class="sp-body">
             <div class="sp-sec">
@@ -761,6 +763,7 @@
                 <div class="sp-acts"><span class="sp-act p">Approve</span><span class="sp-act">Return to agent</span></div>
               </div>
             </details>
+            <div class="sp-corafoot"><span class="sp-cora"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#0D9488"/><path d="M8 10h8M8 14h5" stroke="white" stroke-width="2" stroke-linecap="round"/><circle cx="17" cy="14" r="1.5" fill="white"/></svg>Ask Cora</span></div>
           </div>
         </div>
         <script>
@@ -1001,6 +1004,7 @@
   <!-- site-chrome:footer --><div class="sc-footer" role="contentinfo"><div class="sc-fin">
   <div><strong>Coradot</strong> · Supervised real estate transaction management</div>
   <nav class="sc-fnav" aria-label="Footer"><a href="/product.html">Product</a><a href="/#pricing">Pricing</a><a href="/about.html">About</a><a href="/guides.html">Guides</a><a href="/contact.html">Contact</a><a href="https://app.coradot.com/legal#privacy">Privacy</a><a href="https://app.coradot.com/legal#terms">Terms</a><a href="https://www.linkedin.com/company/coradot">LinkedIn</a><a href="mailto:hello@coradot.com?subject=Form%20publishers">For form publishers</a></nav>
+  <a class="sc-fmail" href="tel:+17032783347">703-278-3347</a>
   <a class="sc-fmail" href="mailto:hello@coradot.com">hello@coradot.com</a>
 </div></div><!-- /site-chrome:footer -->
 

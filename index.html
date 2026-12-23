@@ -703,7 +703,7 @@
   <!-- Navigation -->
   <!-- site-chrome:header --><div class="sc-header" role="banner"><div class="sc-in">
   <a class="sc-brand" href="/"><span class="sc-mark">C</span><span>Coradot</span></a>
-  <nav class="sc-nav" id="sc-nav" aria-label="Primary"><a href="/">Home</a><a href="/product.html">Product</a><a href="/#pricing">Pricing</a><a href="/about.html">About</a><a href="/guides.html">Guides</a><a href="/contact.html">Contact</a></nav>
+  <nav class="sc-nav" id="sc-nav" aria-label="Primary"><a href="/">Home</a><a href="/product.html">Product</a><a href="/#demo">Pricing</a><a href="/about.html">About</a><a href="/guides.html">Guides</a><a href="/contact.html">Contact</a></nav>
   <div class="sc-act"><a class="sc-ghost" href="https://app.coradot.com/signin" onclick="window.coradotTrack&&coradotTrack('login_click',{location:'header'})">Sign in</a><a class="sc-cta" href="/#demo">Request access</a><button type="button" class="sc-btn" id="sc-btn" aria-expanded="false" aria-controls="sc-nav">Menu</button></div>
 </div></div><!-- /site-chrome:header -->
 
@@ -718,7 +718,7 @@
             <strong>A Stream</strong> is one transaction file, from signed agreement to close, with every form, deadline and approval in one place.
           </div>
           <div class="hero-cta-row">
-            <a href="#demo" class="btn btn-primary" data-route="demo">Request a demo</a>
+            <a href="#demo" class="btn btn-primary" data-route="demo">Request access</a>
             <a href="#how-it-works" class="link-underline">See how it works</a>
           </div>
         </div>
@@ -803,7 +803,7 @@
               <tr><td>Authority and approvals</td><td class="us">In a purchase Stream, the other forms wait until the broker approves the buyer agency agreement. The file does not advance until required items are in, and approved terms are locked.</td><td>Flags rule issues and routes files to a back-office review queue.</td></tr>
               <tr><td>Role of the AI</td><td class="us">Cora flags empty fields and unsigned roles in your file. Rules, dates and approvals stay explicit and human-governed.</td><td>An assistant that drafts, fills defaults and automates much of the review.</td></tr>
               <tr><td>The record</td><td class="us">One Stream record: executed documents locked, every approval attributed in signing order, completion certificate kept with the file.</td><td>Review logs and queue status.</td></tr>
-              <tr><td>Business model</td><td class="us">Per-Stream pricing for brokerages. Offers preferred title, lender and insurance partners inside the workflow. <a href="#pricing" data-route="pricing" class="link-underline">Request pricing</a>.</td><td>Pricing by quote.</td></tr>
+              <tr><td>Business model</td><td class="us">Per-Stream pricing for brokerages. Offers preferred title, lender and insurance partners inside the workflow. <a href="#demo" data-route="demo" class="link-underline">Request access</a>.</td><td>Pricing by quote.</td></tr>
             </tbody>
           </table>
         </div>
@@ -824,7 +824,7 @@
         </div>
         <div style="margin-top: 24px; display: flex; gap: 20px;">
           <a href="/product.html" class="link-underline">See how a Stream runs</a>
-          <a href="#pricing" class="link-underline" data-route="pricing">Request pricing</a>
+          <a href="#demo" class="link-underline" data-route="demo">Request access</a>
         </div>
       </div>
     </section>
@@ -890,7 +890,7 @@
           <h2>Bring verified authority to every deal.</h2>
           <p>See Coradot running on your brokerage's own approved forms, signing roles and broker review points.</p>
           <div class="mk-cta-row">
-            <a href="#demo" class="mk-btn-w" data-route="demo">Request a demo</a>
+            <a href="#demo" class="mk-btn-w" data-route="demo">Request access</a>
             <a href="#compare" class="mk-btn-o">See how it differs</a>
           </div>
         </div>
@@ -899,33 +899,6 @@
   </main>
 
   <!-- VIEW: PRODUCT -->
-
-  <!-- VIEW: PRICING -->
-  <main id="view-pricing" class="view">
-    <section>
-      <div class="container">
-        <span class="eyebrow">Brokerage pricing</span>
-        <h1>Request brokerage pricing &amp; a demo.</h1>
-        <p class="lead">Pricing is set for your brokerage and your states. Tell us about your organization and we will send your pricing and walk you through a live Stream configured with your brokerage&rsquo;s forms.</p>
-        <div class="form-card">
-          <form id="pricing-request-form" onsubmit="submitPricingRequest(event)">
-            <div class="form-group"><label for="pr-name">Full name *</label><input type="text" id="pr-name" required placeholder="Jordan Mercer" /></div>
-            <div class="form-group"><label for="pr-email">Work email *</label><input type="email" id="pr-email" required placeholder="jordan@mercerrealty.com" /></div>
-            <div class="form-group"><label for="pr-org">Brokerage or organization *</label><input type="text" id="pr-org" required placeholder="Mercer Realty Group" /></div>
-            <div class="form-group"><label for="pr-size">Organization type &amp; size *</label>
-              <select id="pr-size" required>
-                <option value="broker_owner|Brokerage, 10 to 50 agents">Brokerage — 10 to 50 agents</option>
-                <option value="broker_owner|Brokerage, 51 to 250 agents">Brokerage — 51 to 250 agents</option>
-                <option value="broker_owner|Brokerage, 250+ agents">Brokerage — 250+ agents</option>
-                <option value="agent_team|Real estate team or transaction coordinator">Real Estate Team / Transaction Coordinator</option>
-              </select></div>
-            <button type="submit" id="pr-btn" class="btn btn-primary" style="width: 100%;">Request pricing &amp; schedule walkthrough</button>
-            <div id="pr-status" class="status-banner" role="status"></div>
-          </form>
-        </div>
-      </div>
-    </section>
-  </main>
 
   <!-- VIEW: ABOUT -->
 
@@ -997,7 +970,7 @@
   <!-- Footer -->
   <!-- site-chrome:footer --><div class="sc-footer" role="contentinfo"><div class="sc-fin">
   <div><strong>Coradot</strong> · Supervised real estate transaction management</div>
-  <nav class="sc-fnav" aria-label="Footer"><a href="/product.html">Product</a><a href="/#pricing">Pricing</a><a href="/about.html">About</a><a href="/guides.html">Guides</a><a href="/contact.html">Contact</a><a href="https://app.coradot.com/legal#privacy">Privacy</a><a href="https://app.coradot.com/legal#terms">Terms</a><a href="https://www.linkedin.com/company/coradot">LinkedIn</a><a href="mailto:hello@coradot.com?subject=Form%20publishers">For form publishers</a></nav>
+  <nav class="sc-fnav" aria-label="Footer"><a href="/product.html">Product</a><a href="/#demo">Pricing</a><a href="/about.html">About</a><a href="/guides.html">Guides</a><a href="/contact.html">Contact</a><a href="https://app.coradot.com/legal#privacy">Privacy</a><a href="https://app.coradot.com/legal#terms">Terms</a><a href="https://www.linkedin.com/company/coradot">LinkedIn</a><a href="mailto:hello@coradot.com?subject=Form%20publishers">For form publishers</a></nav>
   <a class="sc-fmail" href="tel:+17032783347">703-278-3347</a>
   <a class="sc-fmail" href="mailto:hello@coradot.com">hello@coradot.com</a>
 </div></div><!-- /site-chrome:footer -->
@@ -1006,9 +979,11 @@
     // Hash-based multi-view router for GitHub Pages (coradot.com)
     if (window.location.hash === "#product") { window.location.replace("/product.html"); }
     if (window.location.hash === "#about") { window.location.replace("/about.html"); }
-    var validViews = ["home", "pricing", "contact", "demo"];
+    var validViews = ["home", "contact", "demo"];
+    function routeAlias(r) { return r === "pricing" ? "demo" : r; }
 
     function navigateTo(route) {
+      route = routeAlias(route);
       var target = validViews.indexOf(route) !== -1 ? route : "home";
       validViews.forEach(function (v) {
         var el = document.getElementById("view-" + v);
@@ -1033,12 +1008,12 @@
 
     window.addEventListener("hashchange", function () {
       var hash = window.location.hash.replace("#", "");
-      if (validViews.indexOf(hash) !== -1) navigateTo(hash);
+      if (validViews.indexOf(routeAlias(hash)) !== -1) navigateTo(hash);
     });
 
     if (window.location.hash) {
       var initial = window.location.hash.replace("#", "");
-      if (validViews.indexOf(initial) !== -1) navigateTo(initial);
+      if (validViews.indexOf(routeAlias(initial)) !== -1) navigateTo(initial);
     }
 
 
@@ -1080,22 +1055,6 @@
           btn.disabled = false;
           btn.textContent = "Request access";
         });
-    }
-    // Pricing request -> same intake as demo requests, marked as a pricing request
-    function submitPricingRequest(e) {
-      e.preventDefault();
-      var btn = document.getElementById("pr-btn"), st = document.getElementById("pr-status"), label = btn.textContent;
-      var parts = document.getElementById("pr-size").value.split("|");
-      var payload = { name: document.getElementById("pr-name").value.trim(), email: document.getElementById("pr-email").value.trim(),
-        company: document.getElementById("pr-org").value.trim(), role: parts[0], notes: "PRICING REQUEST. " + parts[1] };
-      btn.disabled = true; btn.textContent = "Sending..."; st.className = "status-banner"; st.textContent = "";
-      fetch("https://app.coradot.com/api/public/demo-request", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(payload) })
-        .then(function (res) { if (!res.ok) throw new Error("status " + res.status);
-          coradotTrack("generate_lead", { role: payload.role, kind: "pricing" });
-          st.className = "status-banner success"; st.textContent = "Request received. We will send pricing and walkthrough times to " + payload.email + " shortly.";
-          document.getElementById("pricing-request-form").reset(); })
-        .catch(function () { st.className = "status-banner error"; st.textContent = "We could not send your request just now. Please email hello@coradot.com and we will send your pricing right away."; })
-        .finally(function () { btn.disabled = false; btn.textContent = label; });
     }
   </script>
 

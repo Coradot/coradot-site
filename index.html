@@ -662,6 +662,7 @@
 .sp-fl.done{background:#F0FDF9;border-color:#99F6E4}
 .sp-fl.done .t span{color:#0F766E;border-color:#99F6E4}
 .sp-act.n{background:#fff}
+.stream-preview{pointer-events:none;user-select:none}
 .sp-sig{border:1px solid #E2E8F0;border-radius:14px;padding:12px 14px;background:#F8FAFC;margin-bottom:8px;font-size:13px}
 .sp-sig b{display:block;font-size:14px}
 .sp-sig p{margin:4px 0 0;color:#475569;line-height:1.5}
@@ -747,7 +748,7 @@
               <div class="sp-fl" id="f1">
                 <div class="t"><b>Jurisdictional Disclosure Addendum</b><span>Agent + Broker</span></div>
                 <p>Cora could not confirm the initials on page 2.</p>
-                <div class="sp-acts"><button type="button" class="sp-act p" data-clear>Clear</button><button type="button" class="sp-act n" data-nudge>Nudge agent</button></div>
+                <div class="sp-acts"><span class="sp-act p">Clear</span><span class="sp-act n">Nudge agent</span></div>
               </div>
             </details>
 
@@ -761,17 +762,6 @@
             </details>
           </div>
         </div>
-        <script>
-        (function(){
-          var card=document.querySelector('.stream-preview');
-          var cnt=card.querySelector('.sp-dd .cnt');
-          card.querySelector('[data-clear]').onclick=function(){
-            var el=document.getElementById('f1');el.classList.add('done');
-            el.querySelector('.t span').textContent='Cleared by broker';
-            el.querySelector('.sp-acts').remove();cnt.textContent='5';};
-          card.querySelector('[data-nudge]').onclick=function(){this.textContent='Nudged';this.disabled=true;};
-        })();
-        </script>
       </div>
     </section>
 
